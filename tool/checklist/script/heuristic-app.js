@@ -726,7 +726,7 @@ function renderChecklist() {
             <h4>
               <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"></path></svg>              Tại sao điều này quan trọng?
             </h4>
-            <p style="color:var(--main-colors-foreground-f700); padding-left: 20px;">${item.why}</p>
+            <p style="color:var(--main-colors-foreground-f-500-main); padding-left: 20px;">${item.why}</p>
           </div>
       `;
     }
@@ -842,7 +842,9 @@ function renderChecklist() {
       btn.addEventListener('click', (e) => {
         e.stopPropagation(); // Ngăn sự kiện click lan ra ngoài thẻ card làm thay đổi focus
 
-        const newStatus = btn.getAttribute('data-status');
+        const clickedStatus = btn.getAttribute('data-status');
+        const currentStatus = state[item.itemId] || 'unselected';
+        const newStatus = (currentStatus === clickedStatus) ? 'unselected' : clickedStatus;
 
         // Cập nhật dữ liệu
         state[item.itemId] = newStatus;
@@ -858,7 +860,9 @@ function renderChecklist() {
 
         // Cập nhật trạng thái active trên các nút
         btns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
+        if (newStatus !== 'unselected') {
+          btn.classList.add('active');
+        }
 
         // Cập nhật màu viền & nền thẻ
         card.classList.remove('card-done', 'card-todo', 'card-na');

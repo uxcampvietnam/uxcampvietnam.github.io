@@ -1,1258 +1,1258 @@
 [
-    {
+  {
+    "id": 1,
+    "name": "Automate unwanted workload",
+    "criteria": [
+      {
         "id": 1,
-        "name": "Automate unwanted workload",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Tự động hóa các tác vụ lặp đi lặp lại để tiết kiệm thời gian cho user.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 2,
-                "title": "Đưa các chức năng dùng nhiều ra ngoài để truy cập nhanh với ít lượt click nhất.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 3,
-                "title": "Dùng autocomplete/autofill hiệu quả cho các trường thông tin cơ bản (email, địa chỉ, lịch sử tìm kiếm).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 4,
-                "title": "Thiết lập mặc định thông minh cho các tùy chọn phổ biến nhất.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 5,
-                "title": "Cá nhân hóa giao diện dựa trên hành vi và tùy chọn của user.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 6,
-                "title": "Tự động tính toán các con số phức tạp (thuế, phí giao hàng, mã giảm giá).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 7,
-                "title": "Tự động ẩn/hiển thị các trường form linh hoạt dựa trên dữ liệu user vừa nhập.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 8,
-                "title": "Ghi nhớ các tùy chọn cá nhân của user cho lần sử dụng sau.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 9,
-                "title": "Tự động gửi email/thông báo đẩy ngay khi có cập nhật quan trọng hoặc hoàn tất giao dịch.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 10,
-                "title": "Gợi ý thông minh (sản phẩm liên quan, tự động sửa từ khóa tìm kiếm sai).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            }
-        ]
-    },
-    {
+        "title": "Tự động hóa các tác vụ lặp đi lặp lại để tiết kiệm thời gian cho user.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Tự động hóa các tác vụ lặp đi lặp lại để tiết kiệm thời gian cho user..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
         "id": 2,
-        "name": "Reduce primary memory load",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Thiết kế các nút bấm và thông tin cốt lõi nổi bật, dễ phân biệt bằng mắt.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 2,
-                "title": "Cấu trúc nội dung phân cấp rõ ràng (dùng tiêu đề, danh sách dạng bullet).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 3,
-                "title": "Dùng chữ đậm, màu sắc tương phản và biểu tượng giúp quét nhanh nội dung.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 4,
-                "title": "Tránh viết các đoạn văn dài; chia nhỏ thông tin thành các khối nội dung ngắn.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 5,
-                "title": "Nhóm các mục liên quan trực quan để user dễ nhận biết.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 6,
-                "title": "Thiết kế nút CTA (Kêu gọi hành động) nổi bật nhất trên trang.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 7,
-                "title": "Bố trí layout theo quy luật đọc hình chữ F hoặc chữ Z của mắt.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 8,
-                "title": "Đặt menu và icon điều hướng ở các vị trí tiêu chuẩn quen thuộc.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 9,
-                "title": "Đặt thanh tìm kiếm ở vị trí dễ thấy và dễ truy cập nhất.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 10,
-                "title": "Sử dụng hiệu ứng hover, shadow hoặc chuyển màu tinh tế để biểu thị phần tử có thể click.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            }
-        ]
-    },
-    {
+        "title": "Đưa các chức năng dùng nhiều ra ngoài để truy cập nhanh với ít lượt click nhất.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Đưa các chức năng dùng nhiều ra ngoài để truy cập nhanh với ít lượt click nhất.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: đưa các chức năng dùng nhiều ra ngoài để truy cập nhanh với ít lượt click nhất..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Đưa các chức năng dùng nhiều ra ngoài để truy cập nhanh với ít lượt click nhất.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Đưa các chức năng dùng nhiều ra ngoài để truy cập nhanh với ít lượt click nhất.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
         "id": 3,
-        "name": "Minimize cognitive load",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Phản hồi trực quan tức thì ngay khi user click nút hoặc submit form.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 2,
-                "title": "Viết thông báo lỗi cụ thể, dễ hiểu và hướng dẫn cách sửa lỗi chi tiết.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 3,
-                "title": "Hiển thị thông báo thành công rõ ràng sau khi user hoàn thành task quan trọng.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 4,
-                "title": "Cung cấp tooltip hoặc help text nội tuyến cho các trường nhập liệu phức tạp.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 5,
-                "title": "Validate thông tin và báo lỗi ngay khi user đang gõ thay vì đợi submit form.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 6,
-                "title": "Hiển thị popup confirm trước khi thực hiện hành động nguy hiểm không thể hoàn tác.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 7,
-                "title": "Nhất quán hệ thống màu sắc cho thông báo trạng thái (xanh lá = thành công, đỏ = lỗi).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 8,
-                "title": "Chỉ dùng placeholder làm ví dụ minh họa, không dùng thay thế cho label của trường.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 9,
-                "title": "Đảm bảo mọi phần tử click được (button, link, card) hiển thị rõ tính năng click.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 10,
-                "title": "Hiển thị skeleton loader hoặc thanh tiến trình nếu trang tải nội dung chậm.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            }
-        ]
-    },
-    {
+        "title": "Dùng autocomplete/autofill hiệu quả cho các trường thông tin cơ bản (email, địa chỉ, lịch sử tìm kiếm).",
+        "desc": "",
+        "why": "Tìm kiếm không ra kết quả mà quăng ra màn hình trắng trơn làm user tưởng app không có hàng và bỏ sang sàn khác mua.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Dùng autocomplete/autofill hiệu quả cho các trường thông tin cơ bản (email, địa chỉ, lịch sử tìm kiếm)..",
+          "Khi không có kết quả, gợi ý các từ khóa gần đúng hoặc hiển thị danh mục sản phẩm phổ biến.",
+          "Hỗ trợ tìm kiếm chịu lỗi chính tả (ví dụ: gõ 'sámung' vẫn tìm được 'Samsung')."
+        ],
+        "do": "Hiện thông báo: 'Không tìm thấy áo sơ mi caro đỏ. Bạn thử xem các mẫu áo sơ mi khác bên dưới nhé!' kèm 4 gợi ý.",
+        "dont": "Màn hình trắng xóa kèm chữ đỏ cộc lốc '0 items found' và không có bất kỳ nút nào để quay lại."
+      },
+      {
         "id": 4,
-        "name": "Integrate information",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 2,
-                "title": "Dùng biểu đồ hoặc đồ thị trực quan để tóm tắt các tập dữ liệu lớn.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 3,
-                "title": "Highlight hoặc dùng mã màu cho các chỉ số quan trọng cần lưu ý.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 4,
-                "title": "Thiết kế Dashboard hiển thị toàn bộ chỉ số cốt lõi ngay khi truy cập.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 5,
-                "title": "Nhóm dữ liệu logic trên cùng một màn hình thay vì chia nhỏ sang nhiều trang.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 6,
-                "title": "Cho phép click vào số liệu tóm tắt để xem chi tiết bên trong.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 7,
-                "title": "Cung cấp ngữ cảnh so sánh cho các con số (ví dụ: '+10% so với tuần trước').",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 8,
-                "title": "Hỗ trợ phân trang (pagination) hoặc thu gọn bảng dài để dễ điều hướng.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 9,
-                "title": "Tối ưu hiển thị bảng biểu và dữ liệu lớn trên màn hình di động.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            },
-            {
-                "id": 10,
-                "title": "Đặt thông tin đối chiếu (như giá trước và sau giảm) song song thay vì ở hai trang khác nhau.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp tính năng autocomplete (autofill) các thông tin cơ bản từ hồ sơ user.",
-                    "Tự động tính toán các giá trị tổng, thuế, hoặc chuyển đổi đơn vị tiền tệ thời gian thực.",
-                    "Gộp các nguồn dữ liệu có liên quan vào cùng một UI thay vì bắt user mở nhiều tab."
-                ],
-                "do": "autocomplete tỉnh/thành phố và quận/huyện tương ứng ngay khi user nhập mã bưu chính.",
-                "dont": "Bắt user tự tính nhẩm số tiền được giảm giá dựa trên mã code rồi gõ tay kết quả vào ô thanh toán."
-            }
-        ]
-    },
-    {
+        "title": "Thiết lập mặc định thông minh cho các tùy chọn phổ biến nhất.",
+        "desc": "",
+        "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Thiết lập mặc định thông minh cho các tùy chọn phổ biến nhất..",
+          "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
+          "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+        ],
+        "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
+        "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+      },
+      {
         "id": 5,
-        "name": "Context-sensitive display",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Chủ động ẩn các thông tin chưa cần thiết để giữ giao diện sạch sẽ.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng khoảng trắng (whitespace) rộng rãi để phân tách các khối nội dung và tạo nhịp thở thị giác.",
-                    "Ứng dụng nguyên lý hiển thị lũy tiến (progressive disclosure) để ẩn bớt chức năng nâng cao khi chưa cần.",
-                    "Sử dụng hệ thống lưới (grid layout) gọn gàng để căn chỉnh cấu trúc UI."
-                ],
-                "do": "Trang chủ tìm kiếm của Google chỉ có duy nhất ô tìm kiếm và hai nút bấm chính giữa màn hình trắng sạch.",
-                "dont": "Nhồi nhét đầy các banner quảng cáo nhấp nháy, tin tức chạy chữ và popup khuyến mãi đè lên bài viết chính."
-            },
-            {
-                "id": 2,
-                "title": "Cá nhân hóa nội dung hiển thị theo vị trí, sở thích hoặc trạng thái của user.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng khoảng trắng (whitespace) rộng rãi để phân tách các khối nội dung và tạo nhịp thở thị giác.",
-                    "Ứng dụng nguyên lý hiển thị lũy tiến (progressive disclosure) để ẩn bớt chức năng nâng cao khi chưa cần.",
-                    "Sử dụng hệ thống lưới (grid layout) gọn gàng để căn chỉnh cấu trúc UI."
-                ],
-                "do": "Trang chủ tìm kiếm của Google chỉ có duy nhất ô tìm kiếm và hai nút bấm chính giữa màn hình trắng sạch.",
-                "dont": "Nhồi nhét đầy các banner quảng cáo nhấp nháy, tin tức chạy chữ và popup khuyến mãi đè lên bài viết chính."
-            },
-            {
-                "id": 3,
-                "title": "Ẩn hoặc disable các tính năng không khả dụng ở ngữ cảnh hiện tại.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng khoảng trắng (whitespace) rộng rãi để phân tách các khối nội dung và tạo nhịp thở thị giác.",
-                    "Ứng dụng nguyên lý hiển thị lũy tiến (progressive disclosure) để ẩn bớt chức năng nâng cao khi chưa cần.",
-                    "Sử dụng hệ thống lưới (grid layout) gọn gàng để căn chỉnh cấu trúc UI."
-                ],
-                "do": "Trang chủ tìm kiếm của Google chỉ có duy nhất ô tìm kiếm và hai nút bấm chính giữa màn hình trắng sạch.",
-                "dont": "Nhồi nhét đầy các banner quảng cáo nhấp nháy, tin tức chạy chữ và popup khuyến mãi đè lên bài viết chính."
-            },
-            {
-                "id": 4,
-                "title": "Chỉ hiển thị tooltip khi thực sự cần giải thích, tránh lạm dụng gây rối mắt.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng khoảng trắng (whitespace) rộng rãi để phân tách các khối nội dung và tạo nhịp thở thị giác.",
-                    "Ứng dụng nguyên lý hiển thị lũy tiến (progressive disclosure) để ẩn bớt chức năng nâng cao khi chưa cần.",
-                    "Sử dụng hệ thống lưới (grid layout) gọn gàng để căn chỉnh cấu trúc UI."
-                ],
-                "do": "Trang chủ tìm kiếm của Google chỉ có duy nhất ô tìm kiếm và hai nút bấm chính giữa màn hình trắng sạch.",
-                "dont": "Nhồi nhét đầy các banner quảng cáo nhấp nháy, tin tức chạy chữ và popup khuyến mãi đè lên bài viết chính."
-            },
-            {
-                "id": 5,
-                "title": "Cung cấp hướng dẫn nhanh (tour hướng dẫn) cho user mới truy cập lần đầu.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng khoảng trắng (whitespace) rộng rãi để phân tách các khối nội dung và tạo nhịp thở thị giác.",
-                    "Ứng dụng nguyên lý hiển thị lũy tiến (progressive disclosure) để ẩn bớt chức năng nâng cao khi chưa cần.",
-                    "Sử dụng hệ thống lưới (grid layout) gọn gàng để căn chỉnh cấu trúc UI."
-                ],
-                "do": "Trang chủ tìm kiếm của Google chỉ có duy nhất ô tìm kiếm và hai nút bấm chính giữa màn hình trắng sạch.",
-                "dont": "Nhồi nhét đầy các banner quảng cáo nhấp nháy, tin tức chạy chữ và popup khuyến mãi đè lên bài viết chính."
-            },
-            {
-                "id": 6,
-                "title": "Thay đổi giao diện hoặc gợi ý dựa trên các hành động trước đó của user.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng khoảng trắng (whitespace) rộng rãi để phân tách các khối nội dung và tạo nhịp thở thị giác.",
-                    "Ứng dụng nguyên lý hiển thị lũy tiến (progressive disclosure) để ẩn bớt chức năng nâng cao khi chưa cần.",
-                    "Sử dụng hệ thống lưới (grid layout) gọn gàng để căn chỉnh cấu trúc UI."
-                ],
-                "do": "Trang chủ tìm kiếm của Google chỉ có duy nhất ô tìm kiếm và hai nút bấm chính giữa màn hình trắng sạch.",
-                "dont": "Nhồi nhét đầy các banner quảng cáo nhấp nháy, tin tức chạy chữ và popup khuyến mãi đè lên bài viết chính."
-            },
-            {
-                "id": 7,
-                "title": "Sử dụng progressive disclosure (chỉ hiển thị chi tiết khi user click xem thêm).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng khoảng trắng (whitespace) rộng rãi để phân tách các khối nội dung và tạo nhịp thở thị giác.",
-                    "Ứng dụng nguyên lý hiển thị lũy tiến (progressive disclosure) để ẩn bớt chức năng nâng cao khi chưa cần.",
-                    "Sử dụng hệ thống lưới (grid layout) gọn gàng để căn chỉnh cấu trúc UI."
-                ],
-                "do": "Trang chủ tìm kiếm của Google chỉ có duy nhất ô tìm kiếm và hai nút bấm chính giữa màn hình trắng sạch.",
-                "dont": "Nhồi nhét đầy các banner quảng cáo nhấp nháy, tin tức chạy chữ và popup khuyến mãi đè lên bài viết chính."
-            },
-            {
-                "id": 8,
-                "title": "Loại bỏ hoàn toàn quảng cáo hoặc menu gây xao nhãng trong các luồng quan trọng (như thanh toán).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng khoảng trắng (whitespace) rộng rãi để phân tách các khối nội dung và tạo nhịp thở thị giác.",
-                    "Ứng dụng nguyên lý hiển thị lũy tiến (progressive disclosure) để ẩn bớt chức năng nâng cao khi chưa cần.",
-                    "Sử dụng hệ thống lưới (grid layout) gọn gàng để căn chỉnh cấu trúc UI."
-                ],
-                "do": "Trang chủ tìm kiếm của Google chỉ có duy nhất ô tìm kiếm và hai nút bấm chính giữa màn hình trắng sạch.",
-                "dont": "Nhồi nhét đầy các banner quảng cáo nhấp nháy, tin tức chạy chữ và popup khuyến mãi đè lên bài viết chính."
-            },
-            {
-                "id": 9,
-                "title": "Ưu tiên xếp hạng kết quả tìm kiếm theo mức độ liên quan tốt nhất.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng khoảng trắng (whitespace) rộng rãi để phân tách các khối nội dung và tạo nhịp thở thị giác.",
-                    "Ứng dụng nguyên lý hiển thị lũy tiến (progressive disclosure) để ẩn bớt chức năng nâng cao khi chưa cần.",
-                    "Sử dụng hệ thống lưới (grid layout) gọn gàng để căn chỉnh cấu trúc UI."
-                ],
-                "do": "Trang chủ tìm kiếm của Google chỉ có duy nhất ô tìm kiếm và hai nút bấm chính giữa màn hình trắng sạch.",
-                "dont": "Nhồi nhét đầy các banner quảng cáo nhấp nháy, tin tức chạy chữ và popup khuyến mãi đè lên bài viết chính."
-            },
-            {
-                "id": 10,
-                "title": "Ẩn các lựa chọn không liên quan (ví dụ: không hiển thị chọn đơn vị vận chuyển đối với sản phẩm số).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng khoảng trắng (whitespace) rộng rãi để phân tách các khối nội dung và tạo nhịp thở thị giác.",
-                    "Ứng dụng nguyên lý hiển thị lũy tiến (progressive disclosure) để ẩn bớt chức năng nâng cao khi chưa cần.",
-                    "Sử dụng hệ thống lưới (grid layout) gọn gàng để căn chỉnh cấu trúc UI."
-                ],
-                "do": "Trang chủ tìm kiếm của Google chỉ có duy nhất ô tìm kiếm và hai nút bấm chính giữa màn hình trắng sạch.",
-                "dont": "Nhồi nhét đầy các banner quảng cáo nhấp nháy, tin tức chạy chữ và popup khuyến mãi đè lên bài viết chính."
-            }
-        ]
-    },
-    {
+        "title": "Cá nhân hóa giao diện dựa trên hành vi và tùy chọn của user.",
+        "desc": "",
+        "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cá nhân hóa giao diện dựa trên hành vi và tùy chọn của user..",
+          "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
+          "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+        ],
+        "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
+        "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+      },
+      {
         "id": 6,
-        "name": "Visual clarity and flow",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Hướng dẫn user rõ ràng qua từng bước của quy trình làm việc nhiều bước.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 2,
-                "title": "Đánh số thứ tự các bước trong quy trình dài để user biết mình đang ở đâu.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 3,
-                "title": "Dùng tín hiệu trực quan (mũi tên, highlight) để định hướng sự chú ý của mắt.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 4,
-                "title": "Hiển thị chỉ báo tiến trình (progress bar) khi thực hiện các tác vụ mất thời gian (upload file).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 5,
-                "title": "Gợi ý rõ ràng bước tiếp theo cần làm sau khi user hoàn thành task hiện tại.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 6,
-                "title": "Thiết kế hiệu ứng chuyển trang mượt mà, tránh chuyển đổi đột ngột gây mất định hướng.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 7,
-                "title": "Sử dụng walkthrough hướng dẫn nhanh giao diện cho user mới.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 8,
-                "title": "Highlight rõ thanh điều hướng hiện tại để user luôn biết vị trí của mình.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 9,
-                "title": "Đặt tên nút hành động rõ ràng về chức năng tiếp theo (ví dụ: 'Đi đến thanh toán').",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 10,
-                "title": "Sử dụng breadcrumbs trong các quy trình duyệt web nhiều cấp.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            }
-        ]
-    },
-    {
+        "title": "Tự động tính toán các con số phức tạp (thuế, phí giao hàng, mã giảm giá).",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Tự động tính toán các con số phức tạp (thuế, phí giao hàng, mã giảm giá)..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
         "id": 7,
-        "name": "Reduce workload",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Thiết kế các icon và UI element quen thuộc, dễ hiểu ngay lập tức.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 2,
-                "title": "Loại bỏ hoàn toàn các tính năng dư thừa làm loãng giao diện.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 3,
-                "title": "Hiển thị trực quan thông tin cần dùng thay vì bắt user nhớ lại thông tin từ trang trước.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 4,
-                "title": "Giới hạn số lượng lựa chọn hiển thị cùng lúc để user dễ đưa ra quyết định nhanh.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 5,
-                "title": "Giải thích ngắn gọn cho các tính năng lạ hoặc thuật ngữ chuyên sâu.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 6,
-                "title": "Chia các luồng công việc phức tạp thành các nhiệm vụ nhỏ dễ xử lý.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 7,
-                "title": "Thiết kế giao diện sao cho user không cần ghi nhớ thông tin giữa các màn hình.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 8,
-                "title": "Ứng dụng AI hoặc tự động điền để giảm tối đa công sức nhập tay của user.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 9,
-                "title": "Cung cấp cổng trợ giúp nhanh ngay cạnh các tác vụ phức tạp.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 10,
-                "title": "Tự động điền trước các thông tin đã biết (tên, email, địa chỉ đăng ký) vào form.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            }
-        ]
-    },
-    {
+        "title": "Tự động ẩn/hiển thị các trường form linh hoạt dựa trên dữ liệu user vừa nhập.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Tự động ẩn/hiển thị các trường form linh hoạt dựa trên dữ liệu user vừa nhập..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
         "id": 8,
-        "name": "Readability and clarity",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Đảm bảo cỡ chữ đủ lớn để đọc rõ ràng (tối thiểu 16px trên mobile).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 2,
-                "title": "Thiết lập khoảng cách dòng (line-height) hợp lý (tối thiểu 1.5 lần cỡ chữ).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 3,
-                "title": "Sử dụng màu chữ có độ tương phản cao với nền (tránh chữ xám nhạt trên nền trắng).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 4,
-                "title": "Sử dụng thống nhất một bộ phông chữ (font family) trên toàn bộ các trang.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 5,
-                "title": "Không giấu thông tin quan trọng bên trong các khối văn bản dài.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 6,
-                "title": "Chia các đoạn văn dài thành các câu ngắn hoặc gạch đầu dòng dễ đọc.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 7,
-                "title": "Phân biệt rõ ràng tiêu đề (heading), tiêu đề phụ (subheading) và nội dung.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 8,
-                "title": "Thiết kế style của link khác biệt hoàn toàn so với văn bản thông thường (ví dụ: đổi màu, gạch chân).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 9,
-                "title": "Đảm bảo text hiển thị tốt và tự co giãn chuẩn trên mọi kích thước màn hình.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            },
-            {
-                "id": 10,
-                "title": "Viết nội dung đơn giản, ngắn gọn, dễ hiểu đối với đại đa số user.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng cỡ chữ và độ đậm nhạt (font-weight) khác nhau để phân biệt rõ tiêu đề và nội dung thường.",
-                    "Căn chỉnh văn bản gọn gàng, sử dụng danh sách dạng gạch đầu dòng để chia nhỏ các ý chính.",
-                    "Đảm bảo khoảng cách dòng (line-height) rộng rãi, dễ đọc, không bị dính chữ."
-                ],
-                "do": "Sử dụng tiêu đề cỡ chữ 24px in đậm, kết hợp với các đoạn văn ngắn 14px có khoảng cách dòng 1.5.",
-                "dont": "Trình bày một khối văn bản dài dằng dặc không có tiêu đề phụ, không có khoảng cách đoạn và cỡ chữ quá nhỏ."
-            }
-        ]
-    },
-    {
+        "title": "Ghi nhớ các tùy chọn cá nhân của user cho lần sử dụng sau.",
+        "desc": "",
+        "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Ghi nhớ các tùy chọn cá nhân của user cho lần sử dụng sau..",
+          "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
+          "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+        ],
+        "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
+        "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+      },
+      {
         "id": 9,
-        "name": "Consistency",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Đặt thanh điều hướng ở cùng một vị trí cố định trên tất cả các trang.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 2,
-                "title": "Nhất quán về kiểu dáng của nút bấm, icon và phông chữ trên toàn app.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 3,
-                "title": "Đồng nhất thiết kế cho các thông báo trạng thái (thành công, lỗi, cảnh báo).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 4,
-                "title": "Đặt các nút hành động ở vị trí cố định quen thuộc (ví dụ: nút chính bên phải, nút phụ bên trái).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            }
-        ]
-    },
-    {
+        "title": "Tự động gửi email/thông báo đẩy ngay khi có cập nhật quan trọng hoặc hoàn tất giao dịch.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Tự động gửi email/thông báo đẩy ngay khi có cập nhật quan trọng hoặc hoàn tất giao dịch..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
         "id": 10,
-        "name": "User control",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Hỗ trợ Undo nhanh cho các thao tác lỡ tay xóa hoặc sửa dữ liệu.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 2,
-                "title": "Cho phép user tự do tùy chỉnh cài đặt tài khoản và giao diện dễ dàng.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 3,
-                "title": "Cho phép user tắt tính năng tự động và chuyển sang thao tác thủ công khi muốn.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 4,
-                "title": "Tự động lưu (autosave) dữ liệu biểu mẫu quan trọng để tránh mất bài khi mất kết nối.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 5,
-                "title": "Cho phép user khôi phục dữ liệu đã xóa hoặc reset cài đặt về mặc định.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 6,
-                "title": "Cung cấp cho user quyền quản lý bảo mật và chia sẻ dữ liệu cá nhân rõ ràng.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 7,
-                "title": "Luôn có nút Hủy (Cancel) hoặc Thoát (Exit) rõ ràng để thoát luồng làm việc bất cứ lúc nào.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 8,
-                "title": "Cho phép user xem trước (preview) kết quả trước khi nhấn nút xác nhận cuối cùng.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            }
-        ]
-    }
+        "title": "Gợi ý thông minh (sản phẩm liên quan, tự động sửa từ khóa tìm kiếm sai).",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Gợi ý thông minh (sản phẩm liên quan, tự động sửa từ khóa tìm kiếm sai)..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Reduce primary memory load",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Thiết kế các nút bấm và thông tin then chốt nổi bật, dễ phân biệt bằng mắt.",
+        "desc": "",
+        "why": "Nút bấm quá bé hoặc đặt sát sạt nhau trên mobile khiến ngón tay bấm trượt liên tục, gây bực mình và dễ kích hoạt nhầm tính năng.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Thiết kế các nút bấm và thông tin then chốt nổi bật, dễ phân biệt bằng mắt..",
+          "Thiết kế vùng chạm (touch target) tối thiểu 44x44px cho mọi nút bấm, icon và link trên điện thoại.",
+          "Đặt khoảng cách giữa 2 nút bấm cạnh nhau tối thiểu 10-12px để không bị bấm nhầm nút bên cạnh."
+        ],
+        "do": "Nút 'Đặt hàng' nằm cố định ở đáy màn hình điện thoại với chiều cao 48px, bấm bằng ngón cái cực nhạy.",
+        "dont": "Hai nút 'Chấp nhận' và 'Từ chối' bé tí xíu 18px nằm dính sát vào nhau, bấm ngón tay hay bị trúng nhầm."
+      },
+      {
+        "id": 2,
+        "title": "Cấu trúc nội dung phân cấp rõ ràng (dùng tiêu đề, danh sách dạng bullet).",
+        "desc": "",
+        "why": "Nội dung dàn trải thành một khối đặc quánh không phân cấp làm mắt user không có điểm tựa để quét nhanh thông tin.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cấu trúc nội dung phân cấp rõ ràng (dùng tiêu đề, danh sách dạng bullet)..",
+          "Gom các trường thông tin có cùng nghiệp vụ vào từng thẻ Card riêng biệt có tiêu đề rõ ràng.",
+          "Sử dụng phân cấp tiêu đề chuẩn (H1 cho tên trang, H2 cho từng nhóm lớn, H3 cho mục con)."
+        ],
+        "do": "Trang thanh toán chia làm 3 card riêng: 1. Thông tin giao hàng, 2. Phương thức thanh toán, 3. Tóm tắt đơn hàng.",
+        "dont": "Mọi dòng chữ đều dùng chung một cỡ font 14px đen sì từ trên xuống dưới, không có tiêu đề phân biệt."
+      },
+      {
+        "id": 3,
+        "title": "Dùng chữ đậm, màu sắc tương phản và biểu tượng giúp quét nhanh nội dung.",
+        "desc": "",
+        "why": "Dùng icon tự chế kỳ dị hoặc thiếu nhãn giải thích khiến user đoán mò tính năng, bấm nhầm nút hoặc bỏ qua công cụ quan trọng.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Dùng chữ đậm, màu sắc tương phản và biểu tượng giúp quét nhanh nội dung..",
+          "Chỉ dùng icon chuẩn quốc tế (kính lúp cho Tìm kiếm, bánh răng cho Cài đặt, giỏ hàng cho Mua sắm).",
+          "Kèm theo nhãn chữ (label) bên dưới hoặc cạnh icon trừ khi icon đó đã quá phổ biến toàn cầu."
+        ],
+        "do": "Icon giỏ hàng có số đếm badge đỏ '3' bên góc trên và đổi sang màu đậm khi đang mở giỏ.",
+        "dont": "Dùng icon hình tia chớp cho tính năng tìm kiếm nhanh làm user tưởng là nút nạp năng lượng hay tăng tốc."
+      },
+      {
+        "id": 4,
+        "title": "Tránh viết các đoạn văn dài; chia nhỏ thông tin thành các khối nội dung ngắn.",
+        "desc": "",
+        "why": "Nội dung dàn trải thành một khối đặc quánh không phân cấp làm mắt user không có điểm tựa để quét nhanh thông tin.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Tránh viết các đoạn văn dài; chia nhỏ thông tin thành các khối nội dung ngắn..",
+          "Gom các trường thông tin có cùng nghiệp vụ vào từng thẻ Card riêng biệt có tiêu đề rõ ràng.",
+          "Sử dụng phân cấp tiêu đề chuẩn (H1 cho tên trang, H2 cho từng nhóm lớn, H3 cho mục con)."
+        ],
+        "do": "Trang thanh toán chia làm 3 card riêng: 1. Thông tin giao hàng, 2. Phương thức thanh toán, 3. Tóm tắt đơn hàng.",
+        "dont": "Mọi dòng chữ đều dùng chung một cỡ font 14px đen sì từ trên xuống dưới, không có tiêu đề phân biệt."
+      },
+      {
+        "id": 5,
+        "title": "Nhóm các mục liên quan trực quan để user dễ nhận biết.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Nhóm các mục liên quan trực quan để user dễ nhận biết.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: nhóm các mục liên quan trực quan để user dễ nhận biết..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Nhóm các mục liên quan trực quan để user dễ nhận biết.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Nhóm các mục liên quan trực quan để user dễ nhận biết.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 6,
+        "title": "Thiết kế nút CTA (Kêu gọi hành động) nổi bật nhất trên trang.",
+        "desc": "",
+        "why": "Nút bấm không đổi màu khi rê chuột hoặc không có hiệu ứng nhấn chìm làm user phân vân không biết nút có ăn lệnh hay không.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Thiết kế nút CTA (Kêu gọi hành động) nổi bật nhất trên trang..",
+          "Khai báo rõ 5 trạng thái cho mọi nút: Default, Hover (sáng lên), Active (nhấn chìm), Focus (viền sáng), Disabled (mờ).",
+          "Nút CTA chính (Primary) phải có màu sắc tương phản nổi bật nhất màn hình để dẫn dắt hành động."
+        ],
+        "do": "Nút 'Đăng ký ngay' đổi màu đậm hơn khi rê chuột và lún nhẹ xuống 1px khi nhấn phím, tạo cảm giác bấm cơ học rất thật.",
+        "dont": "Nút bấm trơ như một bức ảnh vẽ, rê chuột hay bấm vào không hề có bất kỳ phản hồi đổi màu nào."
+      },
+      {
+        "id": 7,
+        "title": "Bố trí layout theo quy luật đọc hình chữ F hoặc chữ Z của mắt.",
+        "desc": "",
+        "why": "Nội dung dàn trải thành một khối đặc quánh không phân cấp làm mắt user không có điểm tựa để quét nhanh thông tin.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Bố trí layout theo quy luật đọc hình chữ F hoặc chữ Z của mắt..",
+          "Gom các trường thông tin có cùng nghiệp vụ vào từng thẻ Card riêng biệt có tiêu đề rõ ràng.",
+          "Sử dụng phân cấp tiêu đề chuẩn (H1 cho tên trang, H2 cho từng nhóm lớn, H3 cho mục con)."
+        ],
+        "do": "Trang thanh toán chia làm 3 card riêng: 1. Thông tin giao hàng, 2. Phương thức thanh toán, 3. Tóm tắt đơn hàng.",
+        "dont": "Mọi dòng chữ đều dùng chung một cỡ font 14px đen sì từ trên xuống dưới, không có tiêu đề phân biệt."
+      },
+      {
+        "id": 8,
+        "title": "Đặt menu và icon điều hướng ở các vị trí tiêu chuẩn quen thuộc.",
+        "desc": "",
+        "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Đặt menu và icon điều hướng ở các vị trí tiêu chuẩn quen thuộc..",
+          "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
+          "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+        ],
+        "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
+        "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+      },
+      {
+        "id": 9,
+        "title": "Đặt thanh tìm kiếm ở vị trí dễ thấy và dễ truy cập nhất.",
+        "desc": "",
+        "why": "Tìm kiếm không ra kết quả mà quăng ra màn hình trắng trơn làm user tưởng app không có hàng và bỏ sang sàn khác mua.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Đặt thanh tìm kiếm ở vị trí dễ thấy và dễ truy cập nhất..",
+          "Khi không có kết quả, gợi ý các từ khóa gần đúng hoặc hiển thị danh mục sản phẩm phổ biến.",
+          "Hỗ trợ tìm kiếm chịu lỗi chính tả (ví dụ: gõ 'sámung' vẫn tìm được 'Samsung')."
+        ],
+        "do": "Hiện thông báo: 'Không tìm thấy áo sơ mi caro đỏ. Bạn thử xem các mẫu áo sơ mi khác bên dưới nhé!' kèm 4 gợi ý.",
+        "dont": "Màn hình trắng xóa kèm chữ đỏ cộc lốc '0 items found' và không có bất kỳ nút nào để quay lại."
+      },
+      {
+        "id": 10,
+        "title": "Sử dụng hiệu ứng hover, shadow hoặc chuyển màu tinh tế để biểu thị phần tử có thể click.",
+        "desc": "",
+        "why": "Nút bấm không đổi màu khi rê chuột hoặc không có hiệu ứng nhấn chìm làm user phân vân không biết nút có ăn lệnh hay không.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Sử dụng hiệu ứng hover, shadow hoặc chuyển màu tinh tế để biểu thị phần tử có thể click..",
+          "Khai báo rõ 5 trạng thái cho mọi nút: Default, Hover (sáng lên), Active (nhấn chìm), Focus (viền sáng), Disabled (mờ).",
+          "Nút CTA chính (Primary) phải có màu sắc tương phản nổi bật nhất màn hình để dẫn dắt hành động."
+        ],
+        "do": "Nút 'Đăng ký ngay' đổi màu đậm hơn khi rê chuột và lún nhẹ xuống 1px khi nhấn phím, tạo cảm giác bấm cơ học rất thật.",
+        "dont": "Nút bấm trơ như một bức ảnh vẽ, rê chuột hay bấm vào không hề có bất kỳ phản hồi đổi màu nào."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Minimize cognitive load",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Phản hồi trực quan tức thì ngay khi user click nút hoặc submit form.",
+        "desc": "",
+        "why": "Nút bấm không đổi màu khi rê chuột hoặc không có hiệu ứng nhấn chìm làm user phân vân không biết nút có ăn lệnh hay không.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Phản hồi trực quan tức thì ngay khi user click nút hoặc submit form..",
+          "Khai báo rõ 5 trạng thái cho mọi nút: Default, Hover (sáng lên), Active (nhấn chìm), Focus (viền sáng), Disabled (mờ).",
+          "Nút CTA chính (Primary) phải có màu sắc tương phản nổi bật nhất màn hình để dẫn dắt hành động."
+        ],
+        "do": "Nút 'Đăng ký ngay' đổi màu đậm hơn khi rê chuột và lún nhẹ xuống 1px khi nhấn phím, tạo cảm giác bấm cơ học rất thật.",
+        "dont": "Nút bấm trơ như một bức ảnh vẽ, rê chuột hay bấm vào không hề có bất kỳ phản hồi đổi màu nào."
+      },
+      {
+        "id": 2,
+        "title": "Viết thông báo lỗi cụ thể, dễ hiểu và hướng dẫn cách sửa lỗi chi tiết.",
+        "desc": "",
+        "why": "Gặp sự cố thanh toán hay kẹt quy trình mà không có chỗ hỏi đáp sẽ biến người dùng thành khách hàng giận dữ đòi xóa app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Viết thông báo lỗi cụ thể, dễ hiểu và hướng dẫn cách sửa lỗi chi tiết..",
+          "Đặt icon dấu hỏi (?) hoặc nút Trợ giúp ngay tại chỗ user đang gặp khúc mắc.",
+          "Mở tài liệu hướng dẫn dạng slide panel bên phải để user vừa đọc vừa thao tác tiếp."
+        ],
+        "do": "Cạnh ô 'Mã số thuế doanh nghiệp' có icon '?' nhỏ, bấm vào hiện ví dụ hóa đơn thực tế chỉ rõ chỗ lấy mã.",
+        "dont": "Bấm nút Trợ giúp là trang web nhảy sang một website tài liệu hoàn toàn khác, làm mất sạch form đang nhập dở."
+      },
+      {
+        "id": 3,
+        "title": "Hiển thị thông báo thành công rõ ràng sau khi user hoàn thành task quan trọng.",
+        "desc": "",
+        "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị thông báo thành công rõ ràng sau khi user hoàn thành task quan trọng..",
+          "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
+          "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+        ],
+        "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
+        "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+      },
+      {
+        "id": 4,
+        "title": "Cung cấp tooltip hoặc help text nội tuyến cho các trường nhập liệu phức tạp.",
+        "desc": "",
+        "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cung cấp tooltip hoặc help text nội tuyến cho các trường nhập liệu phức tạp..",
+          "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
+          "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+        ],
+        "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
+        "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+      },
+      {
+        "id": 5,
+        "title": "Validate thông tin và báo lỗi ngay khi user đang gõ thay vì đợi submit form.",
+        "desc": "",
+        "why": "Thông báo lỗi chung chung kiểu 'Có lỗi xảy ra' làm user bế tắc vì không biết mình sai ở đâu và phải sửa thế nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Validate thông tin và báo lỗi ngay khi user đang gõ thay vì đợi submit form..",
+          "Chỉ rõ đích danh ô bị sai và cách sửa cụ thể bằng ngôn từ lịch sự, mang tính xây dựng.",
+          "Tự động cuộn trang (auto-scroll) và trỏ tiêu điểm (focus) vào ô đầu tiên bị lỗi."
+        ],
+        "do": "Báo đỏ dưới ô mật khẩu: 'Mật khẩu cần thêm ít nhất 1 chữ số (ví dụ: 1, 2, 3)'.",
+        "dont": "Hiện popup đỏ giữa màn hình: 'Lỗi 400 Bad Request' rồi xóa sạch toàn bộ mật khẩu vừa gõ bắt điền lại."
+      },
+      {
+        "id": 6,
+        "title": "Hiển thị popup confirm trước khi thực hiện hành động nguy hiểm không thể hoàn tác.",
+        "desc": "",
+        "why": "Thao tác xóa nếu không có đường lui sẽ làm mất vĩnh viễn công sức nhập liệu của user, gây hoảng loạn và tạo ra các khiếu nại gay gắt.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị popup confirm trước khi thực hiện hành động nguy hiểm không thể hoàn tác..",
+          "Hiện toast 'Hoàn tác' (Undo) trong 5-7 giây ngay góc màn hình sau khi bấm xóa.",
+          "Chuyển tài liệu vào thùng rác tạm lưu giữ 30 ngày trước khi dọn sạch hoàn toàn."
+        ],
+        "do": "Sau khi xóa chiến dịch: Hiện toast 'Đã chuyển vào thùng rác' kèm nút 'Hoàn tác (5s)'.",
+        "dont": "Bấm nút xóa là database xóa thẳng tay, mất toàn bộ lịch sử không thể nào cứu lại."
+      },
+      {
+        "id": 7,
+        "title": "Nhất quán hệ thống màu sắc cho thông báo trạng thái (xanh lá = thành công, đỏ = lỗi).",
+        "desc": "",
+        "why": "Đảo lộn quy ước màu sắc tâm lý (như nút Xóa tô màu xanh lá) làm phản xạ bấm của user bị sai, gây ra thao tác nhầm tai hại.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Nhất quán hệ thống màu sắc cho thông báo trạng thái (xanh lá = thành công, đỏ = lỗi)..",
+          "Tuân thủ tuyệt đối quy ước: Đỏ là nguy hiểm/xóa, Xanh lá là thành công/tiếp tục, Vàng là cảnh báo.",
+          "Không bao giờ chỉ dùng mỗi màu sắc để biểu thị trạng thái; bắt buộc phải có icon hoặc chữ đi kèm."
+        ],
+        "do": "Nút 'Hủy vé máy bay' dùng viền đỏ chữ đỏ, nút 'Giữ vé' dùng nền xanh nổi bật.",
+        "dont": "Tô màu xanh lá bắt mắt cho nút 'Xóa sạch tài khoản' khiến user tưởng là nút bấm hoàn tất đăng ký."
+      },
+      {
+        "id": 8,
+        "title": "Chỉ dùng placeholder làm ví dụ minh họa, không dùng thay thế cho label của trường.",
+        "desc": "",
+        "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Chỉ dùng placeholder làm ví dụ minh họa, không dùng thay thế cho label của trường..",
+          "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
+          "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+        ],
+        "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
+        "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+      },
+      {
+        "id": 9,
+        "title": "Đảm bảo mọi phần tử click được (button, link, card) hiển thị rõ tính năng click.",
+        "desc": "",
+        "why": "Nội dung dàn trải thành một khối đặc quánh không phân cấp làm mắt user không có điểm tựa để quét nhanh thông tin.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Đảm bảo mọi phần tử click được (button, link, card) hiển thị rõ tính năng click..",
+          "Gom các trường thông tin có cùng nghiệp vụ vào từng thẻ Card riêng biệt có tiêu đề rõ ràng.",
+          "Sử dụng phân cấp tiêu đề chuẩn (H1 cho tên trang, H2 cho từng nhóm lớn, H3 cho mục con)."
+        ],
+        "do": "Trang thanh toán chia làm 3 card riêng: 1. Thông tin giao hàng, 2. Phương thức thanh toán, 3. Tóm tắt đơn hàng.",
+        "dont": "Mọi dòng chữ đều dùng chung một cỡ font 14px đen sì từ trên xuống dưới, không có tiêu đề phân biệt."
+      },
+      {
+        "id": 10,
+        "title": "Hiển thị skeleton loader hoặc thanh tiến trình nếu trang tải nội dung chậm.",
+        "desc": "",
+        "why": "Tác vụ tải dữ liệu kéo dài mà màn hình đứng đơ khiến user tưởng app bị treo, bấm F5 liên tục làm nghẽn server.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị skeleton loader hoặc thanh tiến trình nếu trang tải nội dung chậm..",
+          "Hiện thanh tiến trình có số % cụ thể hoặc thời gian ước tính nếu tác vụ kéo dài trên 5 giây.",
+          "Chuyển nút bấm sang trạng thái loading xoay tròn và disable nút để tránh bị bấm đúp đơn hàng."
+        ],
+        "do": "Nút 'Tải file' chuyển sang xoay nhẹ kèm dòng chữ: 'Đang tải lên 75% (còn khoảng 10 giây)'.",
+        "dont": "Màn hình đứng im phăng phắc suốt 20 giây không có tín hiệu gì, user bấm nút liên tục tạo thành 5 đơn trùng."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Integrate information",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 2,
+        "title": "Dùng biểu đồ hoặc đồ thị trực quan để tóm tắt các tập dữ liệu lớn.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Dùng biểu đồ hoặc đồ thị trực quan để tóm tắt các tập dữ liệu lớn.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: dùng biểu đồ hoặc đồ thị trực quan để tóm tắt các tập dữ liệu lớn..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Dùng biểu đồ hoặc đồ thị trực quan để tóm tắt các tập dữ liệu lớn.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Dùng biểu đồ hoặc đồ thị trực quan để tóm tắt các tập dữ liệu lớn.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 3,
+        "title": "Highlight hoặc dùng mã màu cho các chỉ số quan trọng cần lưu ý.",
+        "desc": "",
+        "why": "Đảo lộn quy ước màu sắc tâm lý (như nút Xóa tô màu xanh lá) làm phản xạ bấm của user bị sai, gây ra thao tác nhầm tai hại.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Highlight hoặc dùng mã màu cho các chỉ số quan trọng cần lưu ý..",
+          "Tuân thủ tuyệt đối quy ước: Đỏ là nguy hiểm/xóa, Xanh lá là thành công/tiếp tục, Vàng là cảnh báo.",
+          "Không bao giờ chỉ dùng mỗi màu sắc để biểu thị trạng thái; bắt buộc phải có icon hoặc chữ đi kèm."
+        ],
+        "do": "Nút 'Hủy vé máy bay' dùng viền đỏ chữ đỏ, nút 'Giữ vé' dùng nền xanh nổi bật.",
+        "dont": "Tô màu xanh lá bắt mắt cho nút 'Xóa sạch tài khoản' khiến user tưởng là nút bấm hoàn tất đăng ký."
+      },
+      {
+        "id": 4,
+        "title": "Thiết kế Dashboard hiển thị toàn bộ chỉ số then chốt ngay khi truy cập.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Thiết kế Dashboard hiển thị toàn bộ chỉ số then chốt ngay khi truy cập.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: thiết kế dashboard hiển thị toàn bộ chỉ số then chốt ngay khi truy cập..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Thiết kế Dashboard hiển thị toàn bộ chỉ số then chốt ngay khi truy cập.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Thiết kế Dashboard hiển thị toàn bộ chỉ số then chốt ngay khi truy cập.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 5,
+        "title": "Nhóm dữ liệu logic trên cùng một màn hình thay vì chia nhỏ sang nhiều trang.",
+        "desc": "",
+        "why": "Nội dung dàn trải thành một khối đặc quánh không phân cấp làm mắt user không có điểm tựa để quét nhanh thông tin.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Nhóm dữ liệu logic trên cùng một màn hình thay vì chia nhỏ sang nhiều trang..",
+          "Gom các trường thông tin có cùng nghiệp vụ vào từng thẻ Card riêng biệt có tiêu đề rõ ràng.",
+          "Sử dụng phân cấp tiêu đề chuẩn (H1 cho tên trang, H2 cho từng nhóm lớn, H3 cho mục con)."
+        ],
+        "do": "Trang thanh toán chia làm 3 card riêng: 1. Thông tin giao hàng, 2. Phương thức thanh toán, 3. Tóm tắt đơn hàng.",
+        "dont": "Mọi dòng chữ đều dùng chung một cỡ font 14px đen sì từ trên xuống dưới, không có tiêu đề phân biệt."
+      },
+      {
+        "id": 6,
+        "title": "Cho phép click vào số liệu tóm tắt để xem chi tiết bên trong.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Cho phép click vào số liệu tóm tắt để xem chi tiết bên trong.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cho phép click vào số liệu tóm tắt để xem chi tiết bên trong..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cho phép click vào số liệu tóm tắt để xem chi tiết bên trong.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Cho phép click vào số liệu tóm tắt để xem chi tiết bên trong.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 7,
+        "title": "Cung cấp ngữ cảnh so sánh cho các con số (ví dụ: '+10% so với tuần trước').",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Cung cấp ngữ cảnh so sánh cho các con số (ví dụ: '+10% so với tuần trước').' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cung cấp ngữ cảnh so sánh cho các con số (ví dụ: '+10% so với tuần trước')..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cung cấp ngữ cảnh so sánh cho các con số (ví dụ: '+10% so với tuần trước').', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Cung cấp ngữ cảnh so sánh cho các con số (ví dụ: '+10% so với tuần trước').', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 8,
+        "title": "Hỗ trợ phân trang (pagination) hoặc thu gọn bảng dài để dễ điều hướng.",
+        "desc": "",
+        "why": "Gặp sự cố thanh toán hay kẹt quy trình mà không có chỗ hỏi đáp sẽ biến người dùng thành khách hàng giận dữ đòi xóa app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hỗ trợ phân trang (pagination) hoặc thu gọn bảng dài để dễ điều hướng..",
+          "Đặt icon dấu hỏi (?) hoặc nút Trợ giúp ngay tại chỗ user đang gặp khúc mắc.",
+          "Mở tài liệu hướng dẫn dạng slide panel bên phải để user vừa đọc vừa thao tác tiếp."
+        ],
+        "do": "Cạnh ô 'Mã số thuế doanh nghiệp' có icon '?' nhỏ, bấm vào hiện ví dụ hóa đơn thực tế chỉ rõ chỗ lấy mã.",
+        "dont": "Bấm nút Trợ giúp là trang web nhảy sang một website tài liệu hoàn toàn khác, làm mất sạch form đang nhập dở."
+      },
+      {
+        "id": 9,
+        "title": "Tối ưu hiển thị bảng biểu và dữ liệu lớn trên màn hình di động.",
+        "desc": "",
+        "why": "Căn lề số liệu lộn xộn trong bảng biểu khiến user không thể so sánh độ lớn giữa các con số, dễ đọc nhầm hàng chục thành hàng trăm.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Tối ưu hiển thị bảng biểu và dữ liệu lớn trên màn hình di động..",
+          "Luôn căn phải (align-right) cho các cột số tiền và số lượng để các hàng đơn vị thẳng hàng nhau.",
+          "Luôn căn trái (align-left) cho cột họ tên, văn bản để mắt quét từ đầu dòng tự nhiên."
+        ],
+        "do": "Bảng doanh thu: Cột 'Tên sản phẩm' căn lề trái, cột 'Số lượng' và 'Thành tiền' căn lề phải thẳng tắp.",
+        "dont": "Cột số tiền căn giữa (center) làm số 10.000 và 10.000.000 thụt thò lồi lõm, không thể so sánh nhanh."
+      },
+      {
+        "id": 10,
+        "title": "Đặt thông tin đối chiếu (như giá trước và sau giảm) song song thay vì ở hai trang khác nhau.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Đặt thông tin đối chiếu (như giá trước và sau giảm) song song thay vì ở hai trang khác nhau.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: đặt thông tin đối chiếu (như giá trước và sau giảm) song song thay vì ở hai trang khác nhau..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Đặt thông tin đối chiếu (như giá trước và sau giảm) song song thay vì ở hai trang khác nhau.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Đặt thông tin đối chiếu (như giá trước và sau giảm) song song thay vì ở hai trang khác nhau.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Context-sensitive display",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Chủ động ẩn các thông tin chưa cần thiết để giữ giao diện sạch sẽ.",
+        "desc": "",
+        "why": "Nhồi nhét quá nhiều nút bấm và chữ trên một màn hình làm user bị quá tải thông tin, không biết đâu là điểm nhấn quan trọng nhất.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Chủ động ẩn các thông tin chưa cần thiết để giữ giao diện sạch sẽ..",
+          "Áp dụng Progressive Disclosure: Hiện 20% thông tin quan trọng nhất, các phần nâng cao giấu trong accordion.",
+          "Dùng khoảng trắng (padding/margin) hào phóng để các khối thông tin tách biệt nhau có nhịp thở rõ ràng."
+        ],
+        "do": "Màn hình cài đặt: Mỗi khối tính năng là một card riêng biệt bo góc, có khoảng cách 24px thoáng đãng.",
+        "dont": "Màn hình chi chít 50 dòng chữ nhỏ li ti dính sát nhau không có khoảng trống, nhìn như tờ sớ tra cứu."
+      },
+      {
+        "id": 2,
+        "title": "Cá nhân hóa nội dung hiển thị theo vị trí, sở thích hoặc trạng thái của user.",
+        "desc": "",
+        "why": "Mỗi lần mở app đều bắt user tìm kiếm lại từ đầu các mục quen thuộc làm tốn thời gian và giảm độ gắn kết với sản phẩm.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cá nhân hóa nội dung hiển thị theo vị trí, sở thích hoặc trạng thái của user..",
+          "Hiển thị danh sách 3-5 tác vụ hoặc tài liệu mở gần đây nhất ngay trên Dashboard trang chủ.",
+          "Cho phép gắn sao (Favorite/Bookmark) các báo cáo hay dùng để truy cập nhanh bằng 1 click."
+        ],
+        "do": "Trang chủ hiển thị mục 'Mở gần đây': hiện sẵn 3 dự án user vừa chỉnh sửa chiều hôm qua.",
+        "dont": "Mỗi sáng vào làm việc đều phải bấm qua 5 tầng menu con để tìm lại đúng file bảng tính hôm qua đang làm dở."
+      },
+      {
+        "id": 3,
+        "title": "Ẩn hoặc disable các tính năng không khả dụng ở ngữ cảnh hiện tại.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Ẩn hoặc disable các tính năng không khả dụng ở ngữ cảnh hiện tại.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: ẩn hoặc disable các tính năng không khả dụng ở ngữ cảnh hiện tại..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Ẩn hoặc disable các tính năng không khả dụng ở ngữ cảnh hiện tại.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Ẩn hoặc disable các tính năng không khả dụng ở ngữ cảnh hiện tại.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 4,
+        "title": "Chỉ hiển thị tooltip khi thực sự cần giải thích, tránh lạm dụng gây rối mắt.",
+        "desc": "",
+        "why": "Nhồi nhét quá nhiều nút bấm và chữ trên một màn hình làm user bị quá tải thông tin, không biết đâu là điểm nhấn quan trọng nhất.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Chỉ hiển thị tooltip khi thực sự cần giải thích, tránh lạm dụng gây rối mắt..",
+          "Áp dụng Progressive Disclosure: Hiện 20% thông tin quan trọng nhất, các phần nâng cao giấu trong accordion.",
+          "Dùng khoảng trắng (padding/margin) hào phóng để các khối thông tin tách biệt nhau có nhịp thở rõ ràng."
+        ],
+        "do": "Màn hình cài đặt: Mỗi khối tính năng là một card riêng biệt bo góc, có khoảng cách 24px thoáng đãng.",
+        "dont": "Màn hình chi chít 50 dòng chữ nhỏ li ti dính sát nhau không có khoảng trống, nhìn như tờ sớ tra cứu."
+      },
+      {
+        "id": 5,
+        "title": "Cung cấp hướng dẫn nhanh (tour hướng dẫn) cho user mới truy cập lần đầu.",
+        "desc": "",
+        "why": "Gặp sự cố thanh toán hay kẹt quy trình mà không có chỗ hỏi đáp sẽ biến người dùng thành khách hàng giận dữ đòi xóa app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cung cấp hướng dẫn nhanh (tour hướng dẫn) cho user mới truy cập lần đầu..",
+          "Đặt icon dấu hỏi (?) hoặc nút Trợ giúp ngay tại chỗ user đang gặp khúc mắc.",
+          "Mở tài liệu hướng dẫn dạng slide panel bên phải để user vừa đọc vừa thao tác tiếp."
+        ],
+        "do": "Cạnh ô 'Mã số thuế doanh nghiệp' có icon '?' nhỏ, bấm vào hiện ví dụ hóa đơn thực tế chỉ rõ chỗ lấy mã.",
+        "dont": "Bấm nút Trợ giúp là trang web nhảy sang một website tài liệu hoàn toàn khác, làm mất sạch form đang nhập dở."
+      },
+      {
+        "id": 6,
+        "title": "Thay đổi giao diện hoặc gợi ý dựa trên các hành động trước đó của user.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Thay đổi giao diện hoặc gợi ý dựa trên các hành động trước đó của user.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: thay đổi giao diện hoặc gợi ý dựa trên các hành động trước đó của user..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Thay đổi giao diện hoặc gợi ý dựa trên các hành động trước đó của user.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Thay đổi giao diện hoặc gợi ý dựa trên các hành động trước đó của user.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 7,
+        "title": "Sử dụng progressive disclosure (chỉ hiển thị chi tiết khi user click xem thêm).",
+        "desc": "",
+        "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Sử dụng progressive disclosure (chỉ hiển thị chi tiết khi user click xem thêm)..",
+          "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
+          "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+        ],
+        "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
+        "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+      },
+      {
+        "id": 8,
+        "title": "Loại bỏ hoàn toàn quảng cáo hoặc menu gây xao nhãng trong các luồng quan trọng (như thanh toán).",
+        "desc": "",
+        "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Loại bỏ hoàn toàn quảng cáo hoặc menu gây xao nhãng trong các luồng quan trọng (như thanh toán)..",
+          "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
+          "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+        ],
+        "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
+        "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+      },
+      {
+        "id": 9,
+        "title": "Ưu tiên xếp hạng kết quả tìm kiếm theo mức độ liên quan tốt nhất.",
+        "desc": "",
+        "why": "Tìm kiếm không ra kết quả mà quăng ra màn hình trắng trơn làm user tưởng app không có hàng và bỏ sang sàn khác mua.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Ưu tiên xếp hạng kết quả tìm kiếm theo mức độ liên quan tốt nhất..",
+          "Khi không có kết quả, gợi ý các từ khóa gần đúng hoặc hiển thị danh mục sản phẩm phổ biến.",
+          "Hỗ trợ tìm kiếm chịu lỗi chính tả (ví dụ: gõ 'sámung' vẫn tìm được 'Samsung')."
+        ],
+        "do": "Hiện thông báo: 'Không tìm thấy áo sơ mi caro đỏ. Bạn thử xem các mẫu áo sơ mi khác bên dưới nhé!' kèm 4 gợi ý.",
+        "dont": "Màn hình trắng xóa kèm chữ đỏ cộc lốc '0 items found' và không có bất kỳ nút nào để quay lại."
+      },
+      {
+        "id": 10,
+        "title": "Ẩn các lựa chọn không liên quan (ví dụ: không hiển thị chọn đơn vị vận chuyển đối với sản phẩm số).",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Ẩn các lựa chọn không liên quan (ví dụ: không hiển thị chọn đơn vị vận chuyển đối với sản phẩm số).' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: ẩn các lựa chọn không liên quan (ví dụ: không hiển thị chọn đơn vị vận chuyển đối với sản phẩm số)..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Ẩn các lựa chọn không liên quan (ví dụ: không hiển thị chọn đơn vị vận chuyển đối với sản phẩm số).', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Ẩn các lựa chọn không liên quan (ví dụ: không hiển thị chọn đơn vị vận chuyển đối với sản phẩm số).', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Visual clarity and flow",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Hướng dẫn user rõ ràng qua từng bước của quy trình làm việc nhiều bước.",
+        "desc": "",
+        "why": "Gặp sự cố thanh toán hay kẹt quy trình mà không có chỗ hỏi đáp sẽ biến người dùng thành khách hàng giận dữ đòi xóa app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hướng dẫn user rõ ràng qua từng bước của quy trình làm việc nhiều bước..",
+          "Đặt icon dấu hỏi (?) hoặc nút Trợ giúp ngay tại chỗ user đang gặp khúc mắc.",
+          "Mở tài liệu hướng dẫn dạng slide panel bên phải để user vừa đọc vừa thao tác tiếp."
+        ],
+        "do": "Cạnh ô 'Mã số thuế doanh nghiệp' có icon '?' nhỏ, bấm vào hiện ví dụ hóa đơn thực tế chỉ rõ chỗ lấy mã.",
+        "dont": "Bấm nút Trợ giúp là trang web nhảy sang một website tài liệu hoàn toàn khác, làm mất sạch form đang nhập dở."
+      },
+      {
+        "id": 2,
+        "title": "Đánh số thứ tự các bước trong quy trình dài để user biết mình đang ở đâu.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Đánh số thứ tự các bước trong quy trình dài để user biết mình đang ở đâu.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: đánh số thứ tự các bước trong quy trình dài để user biết mình đang ở đâu..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Đánh số thứ tự các bước trong quy trình dài để user biết mình đang ở đâu.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Đánh số thứ tự các bước trong quy trình dài để user biết mình đang ở đâu.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 3,
+        "title": "Dùng tín hiệu trực quan (mũi tên, highlight) để định hướng sự chú ý của mắt.",
+        "desc": "",
+        "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Dùng tín hiệu trực quan (mũi tên, highlight) để định hướng sự chú ý của mắt..",
+          "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
+          "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+        ],
+        "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
+        "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+      },
+      {
+        "id": 4,
+        "title": "Hiển thị chỉ báo tiến trình (progress bar) khi thực hiện các tác vụ mất thời gian (upload file).",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Hiển thị chỉ báo tiến trình (progress bar) khi thực hiện các tác vụ mất thời gian (upload file).' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: hiển thị chỉ báo tiến trình (progress bar) khi thực hiện các tác vụ mất thời gian (upload file)..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Hiển thị chỉ báo tiến trình (progress bar) khi thực hiện các tác vụ mất thời gian (upload file).', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Hiển thị chỉ báo tiến trình (progress bar) khi thực hiện các tác vụ mất thời gian (upload file).', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 5,
+        "title": "Gợi ý rõ ràng bước tiếp theo cần làm sau khi user hoàn thành task hiện tại.",
+        "desc": "",
+        "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Gợi ý rõ ràng bước tiếp theo cần làm sau khi user hoàn thành task hiện tại..",
+          "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
+          "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+        ],
+        "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
+        "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+      },
+      {
+        "id": 6,
+        "title": "Thiết kế hiệu ứng chuyển trang mượt mà, tránh chuyển đổi đột ngột gây mất định hướng.",
+        "desc": "",
+        "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Thiết kế hiệu ứng chuyển trang mượt mà, tránh chuyển đổi đột ngột gây mất định hướng..",
+          "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
+          "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+        ],
+        "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
+        "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+      },
+      {
+        "id": 7,
+        "title": "Sử dụng walkthrough hướng dẫn nhanh giao diện cho user mới.",
+        "desc": "",
+        "why": "Gặp sự cố thanh toán hay kẹt quy trình mà không có chỗ hỏi đáp sẽ biến người dùng thành khách hàng giận dữ đòi xóa app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Sử dụng walkthrough hướng dẫn nhanh giao diện cho user mới..",
+          "Đặt icon dấu hỏi (?) hoặc nút Trợ giúp ngay tại chỗ user đang gặp khúc mắc.",
+          "Mở tài liệu hướng dẫn dạng slide panel bên phải để user vừa đọc vừa thao tác tiếp."
+        ],
+        "do": "Cạnh ô 'Mã số thuế doanh nghiệp' có icon '?' nhỏ, bấm vào hiện ví dụ hóa đơn thực tế chỉ rõ chỗ lấy mã.",
+        "dont": "Bấm nút Trợ giúp là trang web nhảy sang một website tài liệu hoàn toàn khác, làm mất sạch form đang nhập dở."
+      },
+      {
+        "id": 8,
+        "title": "Highlight rõ thanh điều hướng hiện tại để user luôn biết vị trí của mình.",
+        "desc": "",
+        "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Highlight rõ thanh điều hướng hiện tại để user luôn biết vị trí của mình..",
+          "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
+          "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+        ],
+        "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
+        "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+      },
+      {
+        "id": 9,
+        "title": "Đặt tên nút hành động rõ ràng về chức năng tiếp theo (ví dụ: 'Đi đến thanh toán').",
+        "desc": "",
+        "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Đặt tên nút hành động rõ ràng về chức năng tiếp theo (ví dụ: 'Đi đến thanh toán')..",
+          "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
+          "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+        ],
+        "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
+        "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+      },
+      {
+        "id": 10,
+        "title": "Sử dụng breadcrumbs trong các quy trình duyệt web nhiều cấp.",
+        "desc": "",
+        "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Sử dụng breadcrumbs trong các quy trình duyệt web nhiều cấp..",
+          "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
+          "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+        ],
+        "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
+        "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Reduce workload",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Thiết kế các icon và UI element quen thuộc, dễ hiểu ngay lập tức.",
+        "desc": "",
+        "why": "Dùng icon tự chế kỳ dị hoặc thiếu nhãn giải thích khiến user đoán mò tính năng, bấm nhầm nút hoặc bỏ qua công cụ quan trọng.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Thiết kế các icon và UI element quen thuộc, dễ hiểu ngay lập tức..",
+          "Chỉ dùng icon chuẩn quốc tế (kính lúp cho Tìm kiếm, bánh răng cho Cài đặt, giỏ hàng cho Mua sắm).",
+          "Kèm theo nhãn chữ (label) bên dưới hoặc cạnh icon trừ khi icon đó đã quá phổ biến toàn cầu."
+        ],
+        "do": "Icon giỏ hàng có số đếm badge đỏ '3' bên góc trên và đổi sang màu đậm khi đang mở giỏ.",
+        "dont": "Dùng icon hình tia chớp cho tính năng tìm kiếm nhanh làm user tưởng là nút nạp năng lượng hay tăng tốc."
+      },
+      {
+        "id": 2,
+        "title": "Loại bỏ hoàn toàn các tính năng dư thừa làm loãng giao diện.",
+        "desc": "",
+        "why": "Nhồi nhét quá nhiều nút bấm và chữ trên một màn hình làm user bị quá tải thông tin, không biết đâu là điểm nhấn quan trọng nhất.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Loại bỏ hoàn toàn các tính năng dư thừa làm loãng giao diện..",
+          "Áp dụng Progressive Disclosure: Hiện 20% thông tin quan trọng nhất, các phần nâng cao giấu trong accordion.",
+          "Dùng khoảng trắng (padding/margin) hào phóng để các khối thông tin tách biệt nhau có nhịp thở rõ ràng."
+        ],
+        "do": "Màn hình cài đặt: Mỗi khối tính năng là một card riêng biệt bo góc, có khoảng cách 24px thoáng đãng.",
+        "dont": "Màn hình chi chít 50 dòng chữ nhỏ li ti dính sát nhau không có khoảng trống, nhìn như tờ sớ tra cứu."
+      },
+      {
+        "id": 3,
+        "title": "Hiển thị trực quan thông tin cần dùng thay vì bắt user nhớ lại thông tin từ trang trước.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Hiển thị trực quan thông tin cần dùng thay vì bắt user nhớ lại thông tin từ trang trước.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: hiển thị trực quan thông tin cần dùng thay vì bắt user nhớ lại thông tin từ trang trước..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Hiển thị trực quan thông tin cần dùng thay vì bắt user nhớ lại thông tin từ trang trước.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Hiển thị trực quan thông tin cần dùng thay vì bắt user nhớ lại thông tin từ trang trước.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 4,
+        "title": "Giới hạn số lượng lựa chọn hiển thị cùng lúc để user dễ đưa ra quyết định nhanh.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Giới hạn số lượng lựa chọn hiển thị cùng lúc để user dễ đưa ra quyết định nhanh.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: giới hạn số lượng lựa chọn hiển thị cùng lúc để user dễ đưa ra quyết định nhanh..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Giới hạn số lượng lựa chọn hiển thị cùng lúc để user dễ đưa ra quyết định nhanh.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Giới hạn số lượng lựa chọn hiển thị cùng lúc để user dễ đưa ra quyết định nhanh.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 5,
+        "title": "Giải thích ngắn gọn cho các tính năng lạ hoặc thuật ngữ chuyên sâu.",
+        "desc": "",
+        "why": "Dùng biệt ngữ lập trình hoặc mã code nội bộ khiến user hoang mang, cảm giác app xa cách và không biết cần thao tác gì tiếp theo.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Giải thích ngắn gọn cho các tính năng lạ hoặc thuật ngữ chuyên sâu..",
+          "Dùng ngôn từ đời thường mà khách hàng thực tế hay nói chuyện với nhau khi giao dịch.",
+          "Cấm tiệt các từ code như NullPointer, QueryException, 404, Payload trong giao diện người dùng."
+        ],
+        "do": "Thông báo: 'Không tìm thấy đơn hàng này. Bạn kiểm tra lại mã vận đơn xem có gõ nhầm không nhé!'.",
+        "dont": "Hiện popup: 'Exception at Module_Billing.dll with status code 0x80004005'."
+      },
+      {
+        "id": 6,
+        "title": "Chia các luồng công việc phức tạp thành các nhiệm vụ nhỏ dễ xử lý.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Chia các luồng công việc phức tạp thành các nhiệm vụ nhỏ dễ xử lý.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: chia các luồng công việc phức tạp thành các nhiệm vụ nhỏ dễ xử lý..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Chia các luồng công việc phức tạp thành các nhiệm vụ nhỏ dễ xử lý.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Chia các luồng công việc phức tạp thành các nhiệm vụ nhỏ dễ xử lý.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 7,
+        "title": "Thiết kế giao diện sao cho user không cần ghi nhớ thông tin giữa các màn hình.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Thiết kế giao diện sao cho user không cần ghi nhớ thông tin giữa các màn hình.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: thiết kế giao diện sao cho user không cần ghi nhớ thông tin giữa các màn hình..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Thiết kế giao diện sao cho user không cần ghi nhớ thông tin giữa các màn hình.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Thiết kế giao diện sao cho user không cần ghi nhớ thông tin giữa các màn hình.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 8,
+        "title": "Ứng dụng AI hoặc tự động điền để giảm tối đa công sức nhập tay của user.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Ứng dụng AI hoặc tự động điền để giảm tối đa công sức nhập tay của user..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 9,
+        "title": "Cung cấp cổng trợ giúp nhanh ngay cạnh các tác vụ phức tạp.",
+        "desc": "",
+        "why": "Gặp sự cố thanh toán hay kẹt quy trình mà không có chỗ hỏi đáp sẽ biến người dùng thành khách hàng giận dữ đòi xóa app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cung cấp cổng trợ giúp nhanh ngay cạnh các tác vụ phức tạp..",
+          "Đặt icon dấu hỏi (?) hoặc nút Trợ giúp ngay tại chỗ user đang gặp khúc mắc.",
+          "Mở tài liệu hướng dẫn dạng slide panel bên phải để user vừa đọc vừa thao tác tiếp."
+        ],
+        "do": "Cạnh ô 'Mã số thuế doanh nghiệp' có icon '?' nhỏ, bấm vào hiện ví dụ hóa đơn thực tế chỉ rõ chỗ lấy mã.",
+        "dont": "Bấm nút Trợ giúp là trang web nhảy sang một website tài liệu hoàn toàn khác, làm mất sạch form đang nhập dở."
+      },
+      {
+        "id": 10,
+        "title": "Tự động điền trước các thông tin đã biết (tên, email, địa chỉ đăng ký) vào form.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Tự động điền trước các thông tin đã biết (tên, email, địa chỉ đăng ký) vào form..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Readability and clarity",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Đảm bảo cỡ chữ đủ lớn để đọc rõ ràng (tối thiểu 16px trên mobile).",
+        "desc": "",
+        "why": "Màu chữ xám mờ trên nền trắng hoặc chữ quá bé làm người dùng nhức mắt, không đọc nổi dưới ánh nắng ngoài đường.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Đảm bảo cỡ chữ đủ lớn để đọc rõ ràng (tối thiểu 16px trên mobile)..",
+          "Đảm bảo độ tương phản màu chữ đạt chuẩn WCAG: tối thiểu 4.5:1 cho văn bản thường và 3:1 cho tiêu đề lớn.",
+          "Dùng cỡ chữ tối thiểu 16px cho văn bản nội dung trên mobile."
+        ],
+        "do": "Văn bản dùng màu xám đậm #1C2535 trên nền kem #FAF8F5, tương phản đạt 11:1 cực kỳ sắc nét.",
+        "dont": "Dùng chữ màu xám nhạt #B0B0B0 trên nền trắng, người cận thị hay người lớn tuổi hoàn toàn bó tay không đọc được."
+      },
+      {
+        "id": 2,
+        "title": "Thiết lập khoảng cách dòng (line-height) hợp lý (tối thiểu 1.5 lần cỡ chữ).",
+        "desc": "",
+        "why": "Màu chữ xám mờ trên nền trắng hoặc chữ quá bé làm người dùng nhức mắt, không đọc nổi dưới ánh nắng ngoài đường.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Thiết lập khoảng cách dòng (line-height) hợp lý (tối thiểu 1.5 lần cỡ chữ)..",
+          "Đảm bảo độ tương phản màu chữ đạt chuẩn WCAG: tối thiểu 4.5:1 cho văn bản thường và 3:1 cho tiêu đề lớn.",
+          "Dùng cỡ chữ tối thiểu 16px cho văn bản nội dung trên mobile."
+        ],
+        "do": "Văn bản dùng màu xám đậm #1C2535 trên nền kem #FAF8F5, tương phản đạt 11:1 cực kỳ sắc nét.",
+        "dont": "Dùng chữ màu xám nhạt #B0B0B0 trên nền trắng, người cận thị hay người lớn tuổi hoàn toàn bó tay không đọc được."
+      },
+      {
+        "id": 3,
+        "title": "Sử dụng màu chữ có độ tương phản cao với nền (tránh chữ xám nhạt trên nền trắng).",
+        "desc": "",
+        "why": "Màu chữ xám mờ trên nền trắng hoặc chữ quá bé làm người dùng nhức mắt, không đọc nổi dưới ánh nắng ngoài đường.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Sử dụng màu chữ có độ tương phản cao với nền (tránh chữ xám nhạt trên nền trắng)..",
+          "Đảm bảo độ tương phản màu chữ đạt chuẩn WCAG: tối thiểu 4.5:1 cho văn bản thường và 3:1 cho tiêu đề lớn.",
+          "Dùng cỡ chữ tối thiểu 16px cho văn bản nội dung trên mobile."
+        ],
+        "do": "Văn bản dùng màu xám đậm #1C2535 trên nền kem #FAF8F5, tương phản đạt 11:1 cực kỳ sắc nét.",
+        "dont": "Dùng chữ màu xám nhạt #B0B0B0 trên nền trắng, người cận thị hay người lớn tuổi hoàn toàn bó tay không đọc được."
+      },
+      {
+        "id": 4,
+        "title": "Sử dụng thống nhất một bộ phông chữ (font family) trên toàn bộ các trang.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Sử dụng thống nhất một bộ phông chữ (font family) trên toàn bộ các trang.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: sử dụng thống nhất một bộ phông chữ (font family) trên toàn bộ các trang..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Sử dụng thống nhất một bộ phông chữ (font family) trên toàn bộ các trang.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Sử dụng thống nhất một bộ phông chữ (font family) trên toàn bộ các trang.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 5,
+        "title": "Không giấu thông tin quan trọng bên trong các khối văn bản dài.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Không giấu thông tin quan trọng bên trong các khối văn bản dài.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: không giấu thông tin quan trọng bên trong các khối văn bản dài..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Không giấu thông tin quan trọng bên trong các khối văn bản dài.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Không giấu thông tin quan trọng bên trong các khối văn bản dài.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 6,
+        "title": "Chia các đoạn văn dài thành các câu ngắn hoặc gạch đầu dòng dễ đọc.",
+        "desc": "",
+        "why": "Màu chữ xám mờ trên nền trắng hoặc chữ quá bé làm người dùng nhức mắt, không đọc nổi dưới ánh nắng ngoài đường.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Chia các đoạn văn dài thành các câu ngắn hoặc gạch đầu dòng dễ đọc..",
+          "Đảm bảo độ tương phản màu chữ đạt chuẩn WCAG: tối thiểu 4.5:1 cho văn bản thường và 3:1 cho tiêu đề lớn.",
+          "Dùng cỡ chữ tối thiểu 16px cho văn bản nội dung trên mobile."
+        ],
+        "do": "Văn bản dùng màu xám đậm #1C2535 trên nền kem #FAF8F5, tương phản đạt 11:1 cực kỳ sắc nét.",
+        "dont": "Dùng chữ màu xám nhạt #B0B0B0 trên nền trắng, người cận thị hay người lớn tuổi hoàn toàn bó tay không đọc được."
+      },
+      {
+        "id": 7,
+        "title": "Phân biệt rõ ràng tiêu đề (heading), tiêu đề phụ (subheading) và nội dung.",
+        "desc": "",
+        "why": "Nội dung dàn trải thành một khối đặc quánh không phân cấp làm mắt user không có điểm tựa để quét nhanh thông tin.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Phân biệt rõ ràng tiêu đề (heading), tiêu đề phụ (subheading) và nội dung..",
+          "Gom các trường thông tin có cùng nghiệp vụ vào từng thẻ Card riêng biệt có tiêu đề rõ ràng.",
+          "Sử dụng phân cấp tiêu đề chuẩn (H1 cho tên trang, H2 cho từng nhóm lớn, H3 cho mục con)."
+        ],
+        "do": "Trang thanh toán chia làm 3 card riêng: 1. Thông tin giao hàng, 2. Phương thức thanh toán, 3. Tóm tắt đơn hàng.",
+        "dont": "Mọi dòng chữ đều dùng chung một cỡ font 14px đen sì từ trên xuống dưới, không có tiêu đề phân biệt."
+      },
+      {
+        "id": 8,
+        "title": "Thiết kế style của link khác biệt hoàn toàn so với văn bản thông thường (ví dụ: đổi màu, gạch chân).",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Thiết kế style của link khác biệt hoàn toàn so với văn bản thông thường (ví dụ: đổi màu, gạch chân).' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: thiết kế style của link khác biệt hoàn toàn so với văn bản thông thường (ví dụ: đổi màu, gạch chân)..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Thiết kế style của link khác biệt hoàn toàn so với văn bản thông thường (ví dụ: đổi màu, gạch chân).', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Thiết kế style của link khác biệt hoàn toàn so với văn bản thông thường (ví dụ: đổi màu, gạch chân).', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 9,
+        "title": "Đảm bảo text hiển thị tốt và tự co giãn chuẩn trên mọi kích thước màn hình.",
+        "desc": "",
+        "why": "Nút bấm quá bé hoặc đặt sát sạt nhau trên mobile khiến ngón tay bấm trượt liên tục, gây bực mình và dễ kích hoạt nhầm tính năng.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Đảm bảo text hiển thị tốt và tự co giãn chuẩn trên mọi kích thước màn hình..",
+          "Thiết kế vùng chạm (touch target) tối thiểu 44x44px cho mọi nút bấm, icon và link trên điện thoại.",
+          "Đặt khoảng cách giữa 2 nút bấm cạnh nhau tối thiểu 10-12px để không bị bấm nhầm nút bên cạnh."
+        ],
+        "do": "Nút 'Đặt hàng' nằm cố định ở đáy màn hình điện thoại với chiều cao 48px, bấm bằng ngón cái cực nhạy.",
+        "dont": "Hai nút 'Chấp nhận' và 'Từ chối' bé tí xíu 18px nằm dính sát vào nhau, bấm ngón tay hay bị trúng nhầm."
+      },
+      {
+        "id": 10,
+        "title": "Viết nội dung đơn giản, ngắn gọn, dễ hiểu đối với đại đa số user.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Viết nội dung đơn giản, ngắn gọn, dễ hiểu đối với đại đa số user.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: viết nội dung đơn giản, ngắn gọn, dễ hiểu đối với đại đa số user..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Viết nội dung đơn giản, ngắn gọn, dễ hiểu đối với đại đa số user.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Viết nội dung đơn giản, ngắn gọn, dễ hiểu đối với đại đa số user.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Consistency",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Đặt thanh điều hướng ở cùng một vị trí cố định trên tất cả các trang.",
+        "desc": "",
+        "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Đặt thanh điều hướng ở cùng một vị trí cố định trên tất cả các trang..",
+          "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
+          "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+        ],
+        "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
+        "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+      },
+      {
+        "id": 2,
+        "title": "Nhất quán về kiểu dáng của nút bấm, icon và phông chữ trên toàn app.",
+        "desc": "",
+        "why": "Dùng icon tự chế kỳ dị hoặc thiếu nhãn giải thích khiến user đoán mò tính năng, bấm nhầm nút hoặc bỏ qua công cụ quan trọng.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Nhất quán về kiểu dáng của nút bấm, icon và phông chữ trên toàn app..",
+          "Chỉ dùng icon chuẩn quốc tế (kính lúp cho Tìm kiếm, bánh răng cho Cài đặt, giỏ hàng cho Mua sắm).",
+          "Kèm theo nhãn chữ (label) bên dưới hoặc cạnh icon trừ khi icon đó đã quá phổ biến toàn cầu."
+        ],
+        "do": "Icon giỏ hàng có số đếm badge đỏ '3' bên góc trên và đổi sang màu đậm khi đang mở giỏ.",
+        "dont": "Dùng icon hình tia chớp cho tính năng tìm kiếm nhanh làm user tưởng là nút nạp năng lượng hay tăng tốc."
+      },
+      {
+        "id": 3,
+        "title": "Đồng nhất thiết kế cho các thông báo trạng thái (thành công, lỗi, cảnh báo).",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Đồng nhất thiết kế cho các thông báo trạng thái (thành công, lỗi, cảnh báo).' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: đồng nhất thiết kế cho các thông báo trạng thái (thành công, lỗi, cảnh báo)..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Đồng nhất thiết kế cho các thông báo trạng thái (thành công, lỗi, cảnh báo).', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Đồng nhất thiết kế cho các thông báo trạng thái (thành công, lỗi, cảnh báo).', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 4,
+        "title": "Đặt các nút hành động ở vị trí cố định quen thuộc (ví dụ: nút chính bên phải, nút phụ bên trái).",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Đặt các nút hành động ở vị trí cố định quen thuộc (ví dụ: nút chính bên phải, nút phụ bên trái).' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: đặt các nút hành động ở vị trí cố định quen thuộc (ví dụ: nút chính bên phải, nút phụ bên trái)..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Đặt các nút hành động ở vị trí cố định quen thuộc (ví dụ: nút chính bên phải, nút phụ bên trái).', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Đặt các nút hành động ở vị trí cố định quen thuộc (ví dụ: nút chính bên phải, nút phụ bên trái).', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "User control",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Hỗ trợ Undo nhanh cho các thao tác lỡ tay xóa hoặc sửa dữ liệu.",
+        "desc": "",
+        "why": "Thao tác xóa nếu không có đường lui sẽ làm mất vĩnh viễn công sức nhập liệu của user, gây hoảng loạn và tạo ra các khiếu nại gay gắt.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hỗ trợ Undo nhanh cho các thao tác lỡ tay xóa hoặc sửa dữ liệu..",
+          "Hiện toast 'Hoàn tác' (Undo) trong 5-7 giây ngay góc màn hình sau khi bấm xóa.",
+          "Chuyển tài liệu vào thùng rác tạm lưu giữ 30 ngày trước khi dọn sạch hoàn toàn."
+        ],
+        "do": "Sau khi xóa chiến dịch: Hiện toast 'Đã chuyển vào thùng rác' kèm nút 'Hoàn tác (5s)'.",
+        "dont": "Bấm nút xóa là database xóa thẳng tay, mất toàn bộ lịch sử không thể nào cứu lại."
+      },
+      {
+        "id": 2,
+        "title": "Cho phép user tự do tùy chỉnh cài đặt tài khoản và giao diện dễ dàng.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Cho phép user tự do tùy chỉnh cài đặt tài khoản và giao diện dễ dàng.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cho phép user tự do tùy chỉnh cài đặt tài khoản và giao diện dễ dàng..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cho phép user tự do tùy chỉnh cài đặt tài khoản và giao diện dễ dàng.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Cho phép user tự do tùy chỉnh cài đặt tài khoản và giao diện dễ dàng.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 3,
+        "title": "Cho phép user tắt tính năng tự động và chuyển sang thao tác thủ công khi muốn.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cho phép user tắt tính năng tự động và chuyển sang thao tác thủ công khi muốn..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 4,
+        "title": "Tự động lưu (autosave) dữ liệu biểu mẫu quan trọng để tránh mất bài khi mất kết nối.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Tự động lưu (autosave) dữ liệu biểu mẫu quan trọng để tránh mất bài khi mất kết nối..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 5,
+        "title": "Cho phép user khôi phục dữ liệu đã xóa hoặc reset cài đặt về mặc định.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Cho phép user khôi phục dữ liệu đã xóa hoặc reset cài đặt về mặc định.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cho phép user khôi phục dữ liệu đã xóa hoặc reset cài đặt về mặc định..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cho phép user khôi phục dữ liệu đã xóa hoặc reset cài đặt về mặc định.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Cho phép user khôi phục dữ liệu đã xóa hoặc reset cài đặt về mặc định.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 6,
+        "title": "Cung cấp cho user quyền quản lý bảo mật và chia sẻ dữ liệu cá nhân rõ ràng.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Cung cấp cho user quyền quản lý bảo mật và chia sẻ dữ liệu cá nhân rõ ràng.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cung cấp cho user quyền quản lý bảo mật và chia sẻ dữ liệu cá nhân rõ ràng..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cung cấp cho user quyền quản lý bảo mật và chia sẻ dữ liệu cá nhân rõ ràng.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Cung cấp cho user quyền quản lý bảo mật và chia sẻ dữ liệu cá nhân rõ ràng.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 7,
+        "title": "Luôn có nút Hủy (Cancel) hoặc Thoát (Exit) rõ ràng để thoát luồng làm việc bất cứ lúc nào.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Luôn có nút Hủy (Cancel) hoặc Thoát (Exit) rõ ràng để thoát luồng làm việc bất cứ lúc nào.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: luôn có nút hủy (cancel) hoặc thoát (exit) rõ ràng để thoát luồng làm việc bất cứ lúc nào..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Luôn có nút Hủy (Cancel) hoặc Thoát (Exit) rõ ràng để thoát luồng làm việc bất cứ lúc nào.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Luôn có nút Hủy (Cancel) hoặc Thoát (Exit) rõ ràng để thoát luồng làm việc bất cứ lúc nào.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 8,
+        "title": "Cho phép user xem trước (preview) kết quả trước khi nhấn nút xác nhận cuối cùng.",
+        "desc": "",
+        "why": "Tìm kiếm không ra kết quả mà quăng ra màn hình trắng trơn làm user tưởng app không có hàng và bỏ sang sàn khác mua.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cho phép user xem trước (preview) kết quả trước khi nhấn nút xác nhận cuối cùng..",
+          "Khi không có kết quả, gợi ý các từ khóa gần đúng hoặc hiển thị danh mục sản phẩm phổ biến.",
+          "Hỗ trợ tìm kiếm chịu lỗi chính tả (ví dụ: gõ 'sámung' vẫn tìm được 'Samsung')."
+        ],
+        "do": "Hiện thông báo: 'Không tìm thấy áo sơ mi caro đỏ. Bạn thử xem các mẫu áo sơ mi khác bên dưới nhé!' kèm 4 gợi ý.",
+        "dont": "Màn hình trắng xóa kèm chữ đỏ cộc lốc '0 items found' và không có bất kỳ nút nào để quay lại."
+      }
+    ]
+  }
 ]

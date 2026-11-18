@@ -1,4 +1,4 @@
-// --- TỆP DỮ LIỆU ĐẦY ĐỦ 86 TIÊU CHÍ WCAG 2.2 ---
+// --- DỮ LIỆU CHECKLIST WCAG 2.2 ---
 const WCAG_DATA = [
   {
     "id": "alt-text",
@@ -834,7 +834,7 @@ const WCAG_DATA = [
     "category": "visual",
     "isNew22": true,
     "desc": "Đảm bảo 100% diện tích của thành phần nhận focus không bị che khuất bởi bất kỳ nội dung nào khác trên màn hình.",
-    "why": "Tối ưu hóa khả năng quan sát focus bàn phím cho user suy giảm thị lực.",
+    "why": "tinh chỉnh mượt mà khả năng quan sát focus bàn phím cho user suy giảm thị lực.",
     "how": [
       "Tính toán khoảng cách an toàn, thiết kế cơ chế tự động đẩy popup hoặc ẩn banner nổi khi focus bàn phím di chuyển vào vùng bị khuất."
     ],
@@ -1049,7 +1049,7 @@ const WCAG_DATA = [
     "category": "media",
     "isNew22": false,
     "desc": "Nếu văn bản yêu cầu trình độ đọc hiểu cao hơn trung học cơ sở, hãy cung cấp thêm một phiên bản tóm tắt giản lược hoặc giải thích bằng hình ảnh trực quan.",
-    "why": "user mắc chứng khó đọc hoặc suy giảm nhận thức có thể nắm bắt được nội dung cốt lõi của các tài liệu pháp lý phức tạp.",
+    "why": "user mắc chứng khó đọc hoặc suy giảm nhận thức có thể nắm bắt được nội dung then chốt của các tài liệu pháp lý phức tạp.",
     "how": [
       "Thiết kế hộp tóm tắt nội dung chính ngắn gọn (TL;DR) ở đầu trang bài viết.",
       "Sử dụng biểu đồ hình ảnh minh họa cho các quy trình phức tạp."

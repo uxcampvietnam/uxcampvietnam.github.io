@@ -1,908 +1,908 @@
 [
-    {
+  {
+    "id": 1,
+    "name": "Consistency",
+    "criteria": [
+      {
         "id": 1,
-        "name": "Consistency",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Đảm bảo các nút bấm, biểu tượng và bố cục nhất quán trên toàn bộ các trang.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 2,
-                "title": "Nhất quán cấu trúc thanh điều hướng ở tất cả các mục.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 3,
-                "title": "Sử dụng đồng nhất màu sắc và kiểu chữ trên toàn bộ website/app.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 4,
-                "title": "Sử dụng thuật ngữ thống nhất trên toàn app (ví dụ: dùng 'Giỏ hàng' thay vì đổi thành 'Giỏ mua sắm' ở trang khác).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 5,
-                "title": "Thiết kế phong cách nút bấm và link liên kết đồng bộ.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 6,
-                "title": "Hiển thị thông báo lỗi ở định dạng và vị trí nhất quán trên toàn bộ giao diện.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 7,
-                "title": "Nhất quán khoảng cách căn lề giữa các thành phần UI.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 8,
-                "title": "Popup confirm và thông báo hệ thống phải sử dụng chung một layout mẫu.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            },
-            {
-                "id": 9,
-                "title": "Kích thước vùng bấm chạm (touch target) của nút nhất quán trên cả bản mobile và desktop.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Sử dụng một hệ thống thiết kế (Design System) đồng bộ cho nút bấm, font chữ, màu sắc và icon.",
-                    "Đặt các thành phần điều hướng (Header, Sidebar, Search) ở vị trí cố định xuyên suốt hệ thống.",
-                    "Sử dụng thuật ngữ thống nhất trong toàn bộ ứng dụng (ví dụ: dùng duy nhất từ \"Giỏ hàng\" thay vì đổi thành \"Túi đồ\")."
-                ],
-                "do": "Tất cả các nút hành động chính (Primary Button) đều có màu xanh thương hiệu và góc bo 8px trên toàn app.",
-                "dont": "Trang chủ dùng nút \"Mua ngay\", trang chi tiết dùng \"Thêm vào giỏ\", trang thanh toán lại dùng \"Đặt hàng\"."
-            }
-        ]
-    },
-    {
+        "title": "Đảm bảo các nút bấm, biểu tượng và bố cục nhất quán trên toàn bộ các trang.",
+        "desc": "",
+        "why": "Dùng icon tự chế kỳ dị hoặc thiếu nhãn giải thích khiến user đoán mò tính năng, bấm nhầm nút hoặc bỏ qua công cụ quan trọng.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Đảm bảo các nút bấm, biểu tượng và bố cục nhất quán trên toàn bộ các trang..",
+          "Chỉ dùng icon chuẩn quốc tế (kính lúp cho Tìm kiếm, bánh răng cho Cài đặt, giỏ hàng cho Mua sắm).",
+          "Kèm theo nhãn chữ (label) bên dưới hoặc cạnh icon trừ khi icon đó đã quá phổ biến toàn cầu."
+        ],
+        "do": "Icon giỏ hàng có số đếm badge đỏ '3' bên góc trên và đổi sang màu đậm khi đang mở giỏ.",
+        "dont": "Dùng icon hình tia chớp cho tính năng tìm kiếm nhanh làm user tưởng là nút nạp năng lượng hay tăng tốc."
+      },
+      {
         "id": 2,
-        "name": "Shortcuts",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Cung cấp các tổ hợp phím tắt (shortcut) cho user thành thạo (ví dụ: Ctrl + S để lưu nhanh).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hỗ trợ các shortcut bàn phím thông dụng (ví dụ: Ctrl/Cmd + Enter để gửi, ESC để đóng).",
-                    "Cung cấp tính năng autocomplete (autofill) và lưu thông tin biểu mẫu cho lần sau.",
-                    "Cho phép kéo thả (drag and drop) hoặc thao tác vuốt nhanh trên mobile."
-                ],
-                "do": "Cho phép user thành thạo nhấn shortcut \"N\" để tạo nhanh một ghi chú mới từ bất kỳ đâu trên ứng dụng.",
-                "dont": "Bắt buộc user phải rê chuột qua 3 lớp menu khác nhau để thực hiện một tác vụ cực kỳ phổ biến."
-            },
-            {
-                "id": 2,
-                "title": "Hỗ trợ các cử chỉ vuốt chạm (swipe) tiện lợi trên thiết bị di động.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hỗ trợ các shortcut bàn phím thông dụng (ví dụ: Ctrl/Cmd + Enter để gửi, ESC để đóng).",
-                    "Cung cấp tính năng autocomplete (autofill) và lưu thông tin biểu mẫu cho lần sau.",
-                    "Cho phép kéo thả (drag and drop) hoặc thao tác vuốt nhanh trên mobile."
-                ],
-                "do": "Cho phép user thành thạo nhấn shortcut \"N\" để tạo nhanh một ghi chú mới từ bất kỳ đâu trên ứng dụng.",
-                "dont": "Bắt buộc user phải rê chuột qua 3 lớp menu khác nhau để thực hiện một tác vụ cực kỳ phổ biến."
-            },
-            {
-                "id": 3,
-                "title": "Cung cấp danh mục các tính năng hay dùng hoặc file mở gần đây để truy cập nhanh.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hỗ trợ các shortcut bàn phím thông dụng (ví dụ: Ctrl/Cmd + Enter để gửi, ESC để đóng).",
-                    "Cung cấp tính năng autocomplete (autofill) và lưu thông tin biểu mẫu cho lần sau.",
-                    "Cho phép kéo thả (drag and drop) hoặc thao tác vuốt nhanh trên mobile."
-                ],
-                "do": "Cho phép user thành thạo nhấn shortcut \"N\" để tạo nhanh một ghi chú mới từ bất kỳ đâu trên ứng dụng.",
-                "dont": "Bắt buộc user phải rê chuột qua 3 lớp menu khác nhau để thực hiện một tác vụ cực kỳ phổ biến."
-            },
-            {
-                "id": 4,
-                "title": "Tích hợp tính năng tự động hoàn thành (autocomplete) trong thanh tìm kiếm và form nhập liệu.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hỗ trợ các shortcut bàn phím thông dụng (ví dụ: Ctrl/Cmd + Enter để gửi, ESC để đóng).",
-                    "Cung cấp tính năng autocomplete (autofill) và lưu thông tin biểu mẫu cho lần sau.",
-                    "Cho phép kéo thả (drag and drop) hoặc thao tác vuốt nhanh trên mobile."
-                ],
-                "do": "Cho phép user thành thạo nhấn shortcut \"N\" để tạo nhanh một ghi chú mới từ bất kỳ đâu trên ứng dụng.",
-                "dont": "Bắt buộc user phải rê chuột qua 3 lớp menu khác nhau để thực hiện một tác vụ cực kỳ phổ biến."
-            },
-            {
-                "id": 5,
-                "title": "Cho phép user tự thiết lập phím tắt cá nhân cho các lệnh thường dùng.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hỗ trợ các shortcut bàn phím thông dụng (ví dụ: Ctrl/Cmd + Enter để gửi, ESC để đóng).",
-                    "Cung cấp tính năng autocomplete (autofill) và lưu thông tin biểu mẫu cho lần sau.",
-                    "Cho phép kéo thả (drag and drop) hoặc thao tác vuốt nhanh trên mobile."
-                ],
-                "do": "Cho phép user thành thạo nhấn shortcut \"N\" để tạo nhanh một ghi chú mới từ bất kỳ đâu trên ứng dụng.",
-                "dont": "Bắt buộc user phải rê chuột qua 3 lớp menu khác nhau để thực hiện một tác vụ cực kỳ phổ biến."
-            },
-            {
-                "id": 6,
-                "title": "Hiển thị gợi ý phím tắt tương ứng khi user hover chuột vào nút bấm.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hỗ trợ các shortcut bàn phím thông dụng (ví dụ: Ctrl/Cmd + Enter để gửi, ESC để đóng).",
-                    "Cung cấp tính năng autocomplete (autofill) và lưu thông tin biểu mẫu cho lần sau.",
-                    "Cho phép kéo thả (drag and drop) hoặc thao tác vuốt nhanh trên mobile."
-                ],
-                "do": "Cho phép user thành thạo nhấn shortcut \"N\" để tạo nhanh một ghi chú mới từ bất kỳ đâu trên ứng dụng.",
-                "dont": "Bắt buộc user phải rê chuột qua 3 lớp menu khác nhau để thực hiện một tác vụ cực kỳ phổ biến."
-            },
-            {
-                "id": 7,
-                "title": "Hỗ trợ ra lệnh bằng giọng nói hoặc phím tắt nâng cao cho chuyên gia.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hỗ trợ các shortcut bàn phím thông dụng (ví dụ: Ctrl/Cmd + Enter để gửi, ESC để đóng).",
-                    "Cung cấp tính năng autocomplete (autofill) và lưu thông tin biểu mẫu cho lần sau.",
-                    "Cho phép kéo thả (drag and drop) hoặc thao tác vuốt nhanh trên mobile."
-                ],
-                "do": "Cho phép user thành thạo nhấn shortcut \"N\" để tạo nhanh một ghi chú mới từ bất kỳ đâu trên ứng dụng.",
-                "dont": "Bắt buộc user phải rê chuột qua 3 lớp menu khác nhau để thực hiện một tác vụ cực kỳ phổ biến."
-            },
-            {
-                "id": 8,
-                "title": "Ưu tiên hiển thị mặc định các lựa chọn dựa trên lịch sử thói quen của user.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hỗ trợ các shortcut bàn phím thông dụng (ví dụ: Ctrl/Cmd + Enter để gửi, ESC để đóng).",
-                    "Cung cấp tính năng autocomplete (autofill) và lưu thông tin biểu mẫu cho lần sau.",
-                    "Cho phép kéo thả (drag and drop) hoặc thao tác vuốt nhanh trên mobile."
-                ],
-                "do": "Cho phép user thành thạo nhấn shortcut \"N\" để tạo nhanh một ghi chú mới từ bất kỳ đâu trên ứng dụng.",
-                "dont": "Bắt buộc user phải rê chuột qua 3 lớp menu khác nhau để thực hiện một tác vụ cực kỳ phổ biến."
-            }
-        ]
-    },
-    {
+        "title": "Nhất quán cấu trúc thanh điều hướng ở tất cả các mục.",
+        "desc": "",
+        "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Nhất quán cấu trúc thanh điều hướng ở tất cả các mục..",
+          "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
+          "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+        ],
+        "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
+        "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+      },
+      {
         "id": 3,
-        "name": "Feedback",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Phản hồi trực quan hoặc âm thanh tức thì ngay khi user thực hiện thao tác.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 2,
-                "title": "Hiển thị chỉ báo loading trực tiếp trên nút bấm nếu tác vụ mất thời gian xử lý.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 3,
-                "title": "Viết thông báo thành công rõ ràng để user yên tâm (ví dụ: 'Tải file lên thành công').",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 4,
-                "title": "Thông báo lỗi phải chỉ rõ nguyên nhân và gợi ý giải pháp xử lý cụ thể.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 5,
-                "title": "Dùng animation hoặc tương tác vi mô để thông báo thay đổi trạng thái của hệ thống.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 6,
-                "title": "Hiển thị tích xanh/đỏ validate trực tiếp trên ô nhập liệu ngay khi user đang gõ.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 7,
-                "title": "Hiển thị hiệu ứng hover rõ nét khi di chuột qua các nút bấm và link liên kết.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            },
-            {
-                "id": 8,
-                "title": "Hiển thị màn hình/popup xác nhận sau khi user hoàn thành task quan trọng (như đặt hàng thành công).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị thông báo trạng thái hoặc loader ngay khi hệ thống xử lý tác vụ.",
-                    "Cung cấp thông tin tiến trình cụ thể đối với các tác vụ mất nhiều thời gian (trên 3 giây).",
-                    "Thay đổi trạng thái trực quan của các phần tử tương tác (active, disabled, hover) rõ ràng."
-                ],
-                "do": "Hiển thị thanh tiến trình \"Đang xuất tệp... 60% (còn khoảng 15 giây)\" khi user bấm xuất báo cáo nặng.",
-                "dont": "Màn hình đứng yên không phản hồi hoặc chỉ xoay vòng vô tận mà không đưa ra chỉ số thời gian ước tính."
-            }
-        ]
-    },
-    {
+        "title": "Sử dụng đồng nhất màu sắc và kiểu chữ trên toàn bộ website/app.",
+        "desc": "",
+        "why": "Đảo lộn quy ước màu sắc tâm lý (như nút Xóa tô màu xanh lá) làm phản xạ bấm của user bị sai, gây ra thao tác nhầm tai hại.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Sử dụng đồng nhất màu sắc và kiểu chữ trên toàn bộ website/app..",
+          "Tuân thủ tuyệt đối quy ước: Đỏ là nguy hiểm/xóa, Xanh lá là thành công/tiếp tục, Vàng là cảnh báo.",
+          "Không bao giờ chỉ dùng mỗi màu sắc để biểu thị trạng thái; bắt buộc phải có icon hoặc chữ đi kèm."
+        ],
+        "do": "Nút 'Hủy vé máy bay' dùng viền đỏ chữ đỏ, nút 'Giữ vé' dùng nền xanh nổi bật.",
+        "dont": "Tô màu xanh lá bắt mắt cho nút 'Xóa sạch tài khoản' khiến user tưởng là nút bấm hoàn tất đăng ký."
+      },
+      {
         "id": 4,
-        "name": "Closure",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Thông báo rõ ràng cho user khi họ đã hoàn thành xong một task.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị màn hình hoặc popup/modal xác nhận thành công (Success state) kèm theo tóm tắt giao dịch.",
-                    "Cung cấp thông tin hướng dẫn về các bước tiếp theo cần thực hiện sau khi hoàn thành tác vụ.",
-                    "Đưa ra phản hồi rõ ràng bằng âm thanh hoặc hiệu ứng hình ảnh nhẹ nhàng khi kết thúc quy trình."
-                ],
-                "do": "Hiển thị trang chúc mừng \"Đặt hàng thành công!\" kèm mã đơn hàng và nút \"Quay lại cửa hàng\".",
-                "dont": "Sau khi bấm nút thanh toán, hệ thống chỉ tải lại trang chủ mà không đưa ra bất kỳ thông báo hay biên lai nào."
-            },
-            {
-                "id": 2,
-                "title": "Kết thúc quy trình thanh toán hoặc gửi form bằng một trang xác nhận trực quan.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị màn hình hoặc popup/modal xác nhận thành công (Success state) kèm theo tóm tắt giao dịch.",
-                    "Cung cấp thông tin hướng dẫn về các bước tiếp theo cần thực hiện sau khi hoàn thành tác vụ.",
-                    "Đưa ra phản hồi rõ ràng bằng âm thanh hoặc hiệu ứng hình ảnh nhẹ nhàng khi kết thúc quy trình."
-                ],
-                "do": "Hiển thị trang chúc mừng \"Đặt hàng thành công!\" kèm mã đơn hàng và nút \"Quay lại cửa hàng\".",
-                "dont": "Sau khi bấm nút thanh toán, hệ thống chỉ tải lại trang chủ mà không đưa ra bất kỳ thông báo hay biên lai nào."
-            },
-            {
-                "id": 3,
-                "title": "Gửi email hoặc thông báo đẩy xác nhận tự động ngay sau các giao dịch quan trọng.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị màn hình hoặc popup/modal xác nhận thành công (Success state) kèm theo tóm tắt giao dịch.",
-                    "Cung cấp thông tin hướng dẫn về các bước tiếp theo cần thực hiện sau khi hoàn thành tác vụ.",
-                    "Đưa ra phản hồi rõ ràng bằng âm thanh hoặc hiệu ứng hình ảnh nhẹ nhàng khi kết thúc quy trình."
-                ],
-                "do": "Hiển thị trang chúc mừng \"Đặt hàng thành công!\" kèm mã đơn hàng và nút \"Quay lại cửa hàng\".",
-                "dont": "Sau khi bấm nút thanh toán, hệ thống chỉ tải lại trang chủ mà không đưa ra bất kỳ thông báo hay biên lai nào."
-            },
-            {
-                "id": 4,
-                "title": "Hiển thị thanh tiến trình (progress bar) cho các quy trình nhiều bước.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị màn hình hoặc popup/modal xác nhận thành công (Success state) kèm theo tóm tắt giao dịch.",
-                    "Cung cấp thông tin hướng dẫn về các bước tiếp theo cần thực hiện sau khi hoàn thành tác vụ.",
-                    "Đưa ra phản hồi rõ ràng bằng âm thanh hoặc hiệu ứng hình ảnh nhẹ nhàng khi kết thúc quy trình."
-                ],
-                "do": "Hiển thị trang chúc mừng \"Đặt hàng thành công!\" kèm mã đơn hàng và nút \"Quay lại cửa hàng\".",
-                "dont": "Sau khi bấm nút thanh toán, hệ thống chỉ tải lại trang chủ mà không đưa ra bất kỳ thông báo hay biên lai nào."
-            },
-            {
-                "id": 5,
-                "title": "Cung cấp trang tóm tắt kết quả kèm nút tải xuống khi hoàn tất xuất báo cáo.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị màn hình hoặc popup/modal xác nhận thành công (Success state) kèm theo tóm tắt giao dịch.",
-                    "Cung cấp thông tin hướng dẫn về các bước tiếp theo cần thực hiện sau khi hoàn thành tác vụ.",
-                    "Đưa ra phản hồi rõ ràng bằng âm thanh hoặc hiệu ứng hình ảnh nhẹ nhàng khi kết thúc quy trình."
-                ],
-                "do": "Hiển thị trang chúc mừng \"Đặt hàng thành công!\" kèm mã đơn hàng và nút \"Quay lại cửa hàng\".",
-                "dont": "Sau khi bấm nút thanh toán, hệ thống chỉ tải lại trang chủ mà không đưa ra bất kỳ thông báo hay biên lai nào."
-            },
-            {
-                "id": 6,
-                "title": "Gợi ý hành động logic tiếp theo cho user sau khi họ kết thúc quy trình hiện tại.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị màn hình hoặc popup/modal xác nhận thành công (Success state) kèm theo tóm tắt giao dịch.",
-                    "Cung cấp thông tin hướng dẫn về các bước tiếp theo cần thực hiện sau khi hoàn thành tác vụ.",
-                    "Đưa ra phản hồi rõ ràng bằng âm thanh hoặc hiệu ứng hình ảnh nhẹ nhàng khi kết thúc quy trình."
-                ],
-                "do": "Hiển thị trang chúc mừng \"Đặt hàng thành công!\" kèm mã đơn hàng và nút \"Quay lại cửa hàng\".",
-                "dont": "Sau khi bấm nút thanh toán, hệ thống chỉ tải lại trang chủ mà không đưa ra bất kỳ thông báo hay biên lai nào."
-            },
-            {
-                "id": 7,
-                "title": "Đặt tên nút ở bước cuối quy trình rõ nghĩa (ví dụ: 'Hoàn tất' thay vì nút 'Tiếp tục').",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị màn hình hoặc popup/modal xác nhận thành công (Success state) kèm theo tóm tắt giao dịch.",
-                    "Cung cấp thông tin hướng dẫn về các bước tiếp theo cần thực hiện sau khi hoàn thành tác vụ.",
-                    "Đưa ra phản hồi rõ ràng bằng âm thanh hoặc hiệu ứng hình ảnh nhẹ nhàng khi kết thúc quy trình."
-                ],
-                "do": "Hiển thị trang chúc mừng \"Đặt hàng thành công!\" kèm mã đơn hàng và nút \"Quay lại cửa hàng\".",
-                "dont": "Sau khi bấm nút thanh toán, hệ thống chỉ tải lại trang chủ mà không đưa ra bất kỳ thông báo hay biên lai nào."
-            }
-        ]
-    },
-    {
+        "title": "Sử dụng thuật ngữ thống nhất trên toàn app (ví dụ: dùng 'Giỏ hàng' thay vì đổi thành 'Giỏ mua sắm' ở trang khác).",
+        "desc": "",
+        "why": "Dùng biệt ngữ lập trình hoặc mã code nội bộ khiến user hoang mang, cảm giác app xa cách và không biết cần thao tác gì tiếp theo.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Sử dụng thuật ngữ thống nhất trên toàn app (ví dụ: dùng 'Giỏ hàng' thay vì đổi thành 'Giỏ mua sắm' ở trang khác)..",
+          "Dùng ngôn từ đời thường mà khách hàng thực tế hay nói chuyện với nhau khi giao dịch.",
+          "Cấm tiệt các từ code như NullPointer, QueryException, 404, Payload trong giao diện người dùng."
+        ],
+        "do": "Thông báo: 'Không tìm thấy đơn hàng này. Bạn kiểm tra lại mã vận đơn xem có gõ nhầm không nhé!'.",
+        "dont": "Hiện popup: 'Exception at Module_Billing.dll with status code 0x80004005'."
+      },
+      {
         "id": 5,
-        "name": "Error prevention",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Validate định dạng dữ liệu trực tiếp để ngăn user nhập ký tự không hợp lệ (ví dụ: chặn nhập chữ vào ô số điện thoại).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Vô hiệu hóa (disable) các nút gửi biểu mẫu cho đến khi tất cả các trường bắt buộc đã được điền đúng định dạng.",
-                    "Cung cấp gợi ý định dạng (như lịch chọn ngày, định dạng số điện thoại tự động phân tách) để tránh nhập sai.",
-                    "Yêu cầu xác nhận (Confirmation) hai lần đối với các hành động có tính hủy hoại cao (như xóa tài khoản, hủy dự án)."
-                ],
-                "do": "Hiển thị lịch chọn ngày thông minh chỉ cho phép chọn ngày trong tương lai khi user đặt vé máy bay.",
-                "dont": "Cho phép user nhập tự do ngày tháng rồi sau khi bấm nút gửi mới báo lỗi \"Sai định dạng YYYY-MM-DD\"."
-            },
-            {
-                "id": 2,
-                "title": "Đánh dấu rõ ràng các trường bắt buộc phải điền.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Vô hiệu hóa (disable) các nút gửi biểu mẫu cho đến khi tất cả các trường bắt buộc đã được điền đúng định dạng.",
-                    "Cung cấp gợi ý định dạng (như lịch chọn ngày, định dạng số điện thoại tự động phân tách) để tránh nhập sai.",
-                    "Yêu cầu xác nhận (Confirmation) hai lần đối với các hành động có tính hủy hoại cao (như xóa tài khoản, hủy dự án)."
-                ],
-                "do": "Hiển thị lịch chọn ngày thông minh chỉ cho phép chọn ngày trong tương lai khi user đặt vé máy bay.",
-                "dont": "Cho phép user nhập tự do ngày tháng rồi sau khi bấm nút gửi mới báo lỗi \"Sai định dạng YYYY-MM-DD\"."
-            },
-            {
-                "id": 3,
-                "title": "Yêu cầu confirm bằng hộp thoại trước khi thực hiện hành động xóa hoặc hủy.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Vô hiệu hóa (disable) các nút gửi biểu mẫu cho đến khi tất cả các trường bắt buộc đã được điền đúng định dạng.",
-                    "Cung cấp gợi ý định dạng (như lịch chọn ngày, định dạng số điện thoại tự động phân tách) để tránh nhập sai.",
-                    "Yêu cầu xác nhận (Confirmation) hai lần đối với các hành động có tính hủy hoại cao (như xóa tài khoản, hủy dự án)."
-                ],
-                "do": "Hiển thị lịch chọn ngày thông minh chỉ cho phép chọn ngày trong tương lai khi user đặt vé máy bay.",
-                "dont": "Cho phép user nhập tự do ngày tháng rồi sau khi bấm nút gửi mới báo lỗi \"Sai định dạng YYYY-MM-DD\"."
-            },
-            {
-                "id": 4,
-                "title": "Cung cấp tính năng Undo hoặc khôi phục dữ liệu nhanh.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Vô hiệu hóa (disable) các nút gửi biểu mẫu cho đến khi tất cả các trường bắt buộc đã được điền đúng định dạng.",
-                    "Cung cấp gợi ý định dạng (như lịch chọn ngày, định dạng số điện thoại tự động phân tách) để tránh nhập sai.",
-                    "Yêu cầu xác nhận (Confirmation) hai lần đối với các hành động có tính hủy hoại cao (như xóa tài khoản, hủy dự án)."
-                ],
-                "do": "Hiển thị lịch chọn ngày thông minh chỉ cho phép chọn ngày trong tương lai khi user đặt vé máy bay.",
-                "dont": "Cho phép user nhập tự do ngày tháng rồi sau khi bấm nút gửi mới báo lỗi \"Sai định dạng YYYY-MM-DD\"."
-            },
-            {
-                "id": 5,
-                "title": "Cung cấp tooltip giải thích cho các trường thông tin phức tạp.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Vô hiệu hóa (disable) các nút gửi biểu mẫu cho đến khi tất cả các trường bắt buộc đã được điền đúng định dạng.",
-                    "Cung cấp gợi ý định dạng (như lịch chọn ngày, định dạng số điện thoại tự động phân tách) để tránh nhập sai.",
-                    "Yêu cầu xác nhận (Confirmation) hai lần đối với các hành động có tính hủy hoại cao (như xóa tài khoản, hủy dự án)."
-                ],
-                "do": "Hiển thị lịch chọn ngày thông minh chỉ cho phép chọn ngày trong tương lai khi user đặt vé máy bay.",
-                "dont": "Cho phép user nhập tự do ngày tháng rồi sau khi bấm nút gửi mới báo lỗi \"Sai định dạng YYYY-MM-DD\"."
-            },
-            {
-                "id": 6,
-                "title": "Validate định dạng email/mật khẩu trực tiếp ngay khi đang nhập form.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Vô hiệu hóa (disable) các nút gửi biểu mẫu cho đến khi tất cả các trường bắt buộc đã được điền đúng định dạng.",
-                    "Cung cấp gợi ý định dạng (như lịch chọn ngày, định dạng số điện thoại tự động phân tách) để tránh nhập sai.",
-                    "Yêu cầu xác nhận (Confirmation) hai lần đối với các hành động có tính hủy hoại cao (như xóa tài khoản, hủy dự án)."
-                ],
-                "do": "Hiển thị lịch chọn ngày thông minh chỉ cho phép chọn ngày trong tương lai khi user đặt vé máy bay.",
-                "dont": "Cho phép user nhập tự do ngày tháng rồi sau khi bấm nút gửi mới báo lỗi \"Sai định dạng YYYY-MM-DD\"."
-            },
-            {
-                "id": 7,
-                "title": "Đặt ra các ràng buộc mật khẩu rõ ràng (độ dài tối thiểu, ký tự đặc biệt).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Vô hiệu hóa (disable) các nút gửi biểu mẫu cho đến khi tất cả các trường bắt buộc đã được điền đúng định dạng.",
-                    "Cung cấp gợi ý định dạng (như lịch chọn ngày, định dạng số điện thoại tự động phân tách) để tránh nhập sai.",
-                    "Yêu cầu xác nhận (Confirmation) hai lần đối với các hành động có tính hủy hoại cao (như xóa tài khoản, hủy dự án)."
-                ],
-                "do": "Hiển thị lịch chọn ngày thông minh chỉ cho phép chọn ngày trong tương lai khi user đặt vé máy bay.",
-                "dont": "Cho phép user nhập tự do ngày tháng rồi sau khi bấm nút gửi mới báo lỗi \"Sai định dạng YYYY-MM-DD\"."
-            },
-            {
-                "id": 8,
-                "title": "Dùng ngôn ngữ dễ hiểu cho thông báo lỗi, tránh dùng mã lỗi lập trình.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Vô hiệu hóa (disable) các nút gửi biểu mẫu cho đến khi tất cả các trường bắt buộc đã được điền đúng định dạng.",
-                    "Cung cấp gợi ý định dạng (như lịch chọn ngày, định dạng số điện thoại tự động phân tách) để tránh nhập sai.",
-                    "Yêu cầu xác nhận (Confirmation) hai lần đối với các hành động có tính hủy hoại cao (như xóa tài khoản, hủy dự án)."
-                ],
-                "do": "Hiển thị lịch chọn ngày thông minh chỉ cho phép chọn ngày trong tương lai khi user đặt vé máy bay.",
-                "dont": "Cho phép user nhập tự do ngày tháng rồi sau khi bấm nút gửi mới báo lỗi \"Sai định dạng YYYY-MM-DD\"."
-            },
-            {
-                "id": 9,
-                "title": "Chỉ dẫn chi tiết cách sửa lỗi ngay trong câu thông báo lỗi.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Vô hiệu hóa (disable) các nút gửi biểu mẫu cho đến khi tất cả các trường bắt buộc đã được điền đúng định dạng.",
-                    "Cung cấp gợi ý định dạng (như lịch chọn ngày, định dạng số điện thoại tự động phân tách) để tránh nhập sai.",
-                    "Yêu cầu xác nhận (Confirmation) hai lần đối với các hành động có tính hủy hoại cao (như xóa tài khoản, hủy dự án)."
-                ],
-                "do": "Hiển thị lịch chọn ngày thông minh chỉ cho phép chọn ngày trong tương lai khi user đặt vé máy bay.",
-                "dont": "Cho phép user nhập tự do ngày tháng rồi sau khi bấm nút gửi mới báo lỗi \"Sai định dạng YYYY-MM-DD\"."
-            }
-        ]
-    },
-    {
+        "title": "Thiết kế phong cách nút bấm và link liên kết đồng bộ.",
+        "desc": "",
+        "why": "Nút bấm quá bé hoặc đặt sát sạt nhau trên mobile khiến ngón tay bấm trượt liên tục, gây bực mình và dễ kích hoạt nhầm tính năng.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Thiết kế phong cách nút bấm và link liên kết đồng bộ..",
+          "Thiết kế vùng chạm (touch target) tối thiểu 44x44px cho mọi nút bấm, icon và link trên điện thoại.",
+          "Đặt khoảng cách giữa 2 nút bấm cạnh nhau tối thiểu 10-12px để không bị bấm nhầm nút bên cạnh."
+        ],
+        "do": "Nút 'Đặt hàng' nằm cố định ở đáy màn hình điện thoại với chiều cao 48px, bấm bằng ngón cái cực nhạy.",
+        "dont": "Hai nút 'Chấp nhận' và 'Từ chối' bé tí xíu 18px nằm dính sát vào nhau, bấm ngón tay hay bị trúng nhầm."
+      },
+      {
         "id": 6,
-        "name": "Reversibility",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Cho phép dễ dàng Undo (hoàn tác) hoặc Redo hành động vừa thực hiện.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 2,
-                "title": "Lưu trữ dữ liệu đã xóa vào thùng rác tạm thời để user có thể khôi phục khi cần.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 3,
-                "title": "Hiển thị popup confirm trước khi chạy các lệnh không thể đảo ngược.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 4,
-                "title": "Cho phép khôi phục cài đặt cũ nếu user thay đổi cài đặt giao diện.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 5,
-                "title": "Lưu trạng thái phiên làm việc (session state) để tránh mất dữ liệu khi mất kết nối mạng đột ngột.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 6,
-                "title": "Tự động lưu bản nháp form để tránh mất bài viết khi vô tình đóng tab.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 7,
-                "title": "Luôn hiển thị nút Hủy (Cancel) ở tất cả các bước trong quy trình nhập liệu.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 8,
-                "title": "Cho phép chỉnh sửa dữ liệu đã gửi nếu phát hiện sai sót.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            }
-        ]
-    },
-    {
+        "title": "Hiển thị thông báo lỗi ở định dạng và vị trí nhất quán trên toàn bộ giao diện.",
+        "desc": "",
+        "why": "Thông báo lỗi chung chung kiểu 'Có lỗi xảy ra' làm user bế tắc vì không biết mình sai ở đâu và phải sửa thế nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị thông báo lỗi ở định dạng và vị trí nhất quán trên toàn bộ giao diện..",
+          "Chỉ rõ đích danh ô bị sai và cách sửa cụ thể bằng ngôn từ lịch sự, mang tính xây dựng.",
+          "Tự động cuộn trang (auto-scroll) và trỏ tiêu điểm (focus) vào ô đầu tiên bị lỗi."
+        ],
+        "do": "Báo đỏ dưới ô mật khẩu: 'Mật khẩu cần thêm ít nhất 1 chữ số (ví dụ: 1, 2, 3)'.",
+        "dont": "Hiện popup đỏ giữa màn hình: 'Lỗi 400 Bad Request' rồi xóa sạch toàn bộ mật khẩu vừa gõ bắt điền lại."
+      },
+      {
         "id": 7,
-        "name": "Control",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Thiết kế để user cảm thấy làm chủ giao diện thay vì bị hệ thống ép buộc luồng đi.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 2,
-                "title": "Hạn chế tối đa các popup bất ngờ gây xao nhãng hoặc cản trở thao tác.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 3,
-                "title": "Luôn cung cấp lối thoát (nút Exit/Cancel) rõ ràng ở mọi tác vụ.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 4,
-                "title": "Cho phép cá nhân hóa giao diện (đổi theme tối/sáng, chỉnh size chữ).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 5,
-                "title": "Không bao giờ thực hiện hành động không thể đảo ngược mà không cảnh báo trước.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 6,
-                "title": "Đảm bảo luồng điều hướng đi đúng kỳ vọng của user, không tự động chuyển hướng màn hình đột ngột.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 7,
-                "title": "Dẫn dắt trải nghiệm một cách tự nhiên, tránh ép buộc user theo một kịch bản cứng nhắc.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            },
-            {
-                "id": 8,
-                "title": "Cung cấp quyền tắt/bật các đề xuất tự động từ hệ thống.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Cung cấp nút \"Hủy bỏ\" (Cancel) hoặc \"Quay lại\" (Back) dễ thấy trên mọi biểu mẫu hoặc luồng công việc.",
-                    "Hỗ trợ tính năng \"undo\" (Undo) đối với các hành động quan trọng như xóa dữ liệu.",
-                    "Cho phép user thoát khỏi các màn hình popup, modal hoặc overlay bằng cách bấm phím ESC hoặc bấm ra ngoài."
-                ],
-                "do": "Hiển thị banner \"Đã chuyển email vào Thùng rác\" kèm nút \"undo\" ở góc dưới màn hình.",
-                "dont": "Bắt user hoàn thành toàn bộ luồng đăng ký 5 bước mà không cho phép quay lại chỉnh sửa thông tin ở bước 1."
-            }
-        ]
-    },
-    {
+        "title": "Nhất quán khoảng cách căn lề giữa các thành phần UI.",
+        "desc": "",
+        "why": "Căn lề số liệu lộn xộn trong bảng biểu khiến user không thể so sánh độ lớn giữa các con số, dễ đọc nhầm hàng chục thành hàng trăm.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Nhất quán khoảng cách căn lề giữa các thành phần UI..",
+          "Luôn căn phải (align-right) cho các cột số tiền và số lượng để các hàng đơn vị thẳng hàng nhau.",
+          "Luôn căn trái (align-left) cho cột họ tên, văn bản để mắt quét từ đầu dòng tự nhiên."
+        ],
+        "do": "Bảng doanh thu: Cột 'Tên sản phẩm' căn lề trái, cột 'Số lượng' và 'Thành tiền' căn lề phải thẳng tắp.",
+        "dont": "Cột số tiền căn giữa (center) làm số 10.000 và 10.000.000 thụt thò lồi lõm, không thể so sánh nhanh."
+      },
+      {
         "id": 8,
-        "name": "Reduce memory load",
-        "criteria": [
-            {
-                "id": 1,
-                "title": "Hiển thị sẵn các tính năng cốt lõi trên thanh menu thay vì giấu sâu bên trong.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 2,
-                "title": "Hiển thị tooltip giải thích nhanh khi hover qua các nút chức năng.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 3,
-                "title": "Không bắt user ghi nhớ thông tin giữa các màn hình (ví dụ: tự động copy địa chỉ giao hàng sang địa chỉ thanh toán).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 4,
-                "title": "Cung cấp breadcrumbs hoặc sơ đồ hướng dẫn cho các quy trình nghiệp vụ phức tạp.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 5,
-                "title": "Giữ label trường nhập luôn hiển thị (tránh dùng placeholder thay thế cho label).",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 6,
-                "title": "Lưu lịch sử tìm kiếm và thông tin nhập liệu cũ để user truy cập nhanh khi cần.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 7,
-                "title": "Cung cấp hướng dẫn từng bước rõ ràng cho các luồng nghiệp vụ khó.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 8,
-                "title": "Cho phép dễ dàng truy cập lịch sử hoạt động gần đây của user.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            },
-            {
-                "id": 9,
-                "title": "Cung cấp nhật ký hoạt động (activity log) trực quan để user dễ tra cứu lại.",
-                "desc": "",
-                "why": "",
-                "how": [
-                    "Hiển thị các thông tin gợi ý hoặc lịch sử tìm kiếm gần đây ngay trong ô nhập liệu.",
-                    "Giữ cho các label (labels) và hướng dẫn luôn hiển thị rõ ràng khi user đang điền biểu mẫu.",
-                    "Sử dụng biểu tượng minh họa đi kèm với văn bản để giúp nhận diện nhanh chóng chức năng."
-                ],
-                "do": "Hiển thị danh sách sản phẩm đã xem gần đây ở trang giỏ hàng để user không cần quay lại tìm kiếm.",
-                "dont": "Bắt user phải ghi nhớ mã giảm giá từ trang trước và gõ lại chính xác vào ô nhập liệu ở trang sau."
-            }
-        ]
-    }
+        "title": "Popup confirm và thông báo hệ thống phải sử dụng chung một layout mẫu.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Popup confirm và thông báo hệ thống phải sử dụng chung một layout mẫu..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 9,
+        "title": "Kích thước vùng bấm chạm (touch target) của nút nhất quán trên cả bản mobile và desktop.",
+        "desc": "",
+        "why": "Nút bấm quá bé hoặc đặt sát sạt nhau trên mobile khiến ngón tay bấm trượt liên tục, gây bực mình và dễ kích hoạt nhầm tính năng.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Kích thước vùng bấm chạm (touch target) của nút nhất quán trên cả bản mobile và desktop..",
+          "Thiết kế vùng chạm (touch target) tối thiểu 44x44px cho mọi nút bấm, icon và link trên điện thoại.",
+          "Đặt khoảng cách giữa 2 nút bấm cạnh nhau tối thiểu 10-12px để không bị bấm nhầm nút bên cạnh."
+        ],
+        "do": "Nút 'Đặt hàng' nằm cố định ở đáy màn hình điện thoại với chiều cao 48px, bấm bằng ngón cái cực nhạy.",
+        "dont": "Hai nút 'Chấp nhận' và 'Từ chối' bé tí xíu 18px nằm dính sát vào nhau, bấm ngón tay hay bị trúng nhầm."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Shortcuts",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Cung cấp các tổ hợp phím tắt (shortcut) cho user thành thạo (ví dụ: Ctrl + S để lưu nhanh).",
+        "desc": "",
+        "why": "User thao tác nghiệp vụ hàng ngày (kế toán, thu ngân) sẽ rất mỏi tay và chậm tiến độ nếu bắt buộc phải cầm chuột bấm từng ô.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cung cấp các tổ hợp phím tắt (shortcut) cho user thành thạo (ví dụ: Ctrl + S để lưu nhanh)..",
+          "Hỗ trợ các tổ hợp phím tắt chuẩn: Cmd/Ctrl + S (Lưu), Esc (Đóng modal), Enter (Submit), Phím Tab (Nhảy ô).",
+          "Hiển thị gợi ý phím tắt ngay trong tooltip khi rê chuột qua nút bấm."
+        ],
+        "do": "Trong ô tìm kiếm: Bấm phím '/' là con trỏ tự động nhảy vào ô search, bấm 'Esc' để thoát ra.",
+        "dont": "Không hỗ trợ phím Tab, user gõ xong ô Họ tên phải nhấc tay cầm chuột click sang ô Số điện thoại."
+      },
+      {
+        "id": 2,
+        "title": "Hỗ trợ các cử chỉ vuốt chạm (swipe) tiện lợi trên thiết bị di động.",
+        "desc": "",
+        "why": "Gặp sự cố thanh toán hay kẹt quy trình mà không có chỗ hỏi đáp sẽ biến người dùng thành khách hàng giận dữ đòi xóa app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hỗ trợ các cử chỉ vuốt chạm (swipe) tiện lợi trên thiết bị di động..",
+          "Đặt icon dấu hỏi (?) hoặc nút Trợ giúp ngay tại chỗ user đang gặp khúc mắc.",
+          "Mở tài liệu hướng dẫn dạng slide panel bên phải để user vừa đọc vừa thao tác tiếp."
+        ],
+        "do": "Cạnh ô 'Mã số thuế doanh nghiệp' có icon '?' nhỏ, bấm vào hiện ví dụ hóa đơn thực tế chỉ rõ chỗ lấy mã.",
+        "dont": "Bấm nút Trợ giúp là trang web nhảy sang một website tài liệu hoàn toàn khác, làm mất sạch form đang nhập dở."
+      },
+      {
+        "id": 3,
+        "title": "Cung cấp danh mục các tính năng hay dùng hoặc file mở gần đây để truy cập nhanh.",
+        "desc": "",
+        "why": "Mỗi lần mở app đều bắt user tìm kiếm lại từ đầu các mục quen thuộc làm tốn thời gian và giảm độ gắn kết với sản phẩm.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cung cấp danh mục các tính năng hay dùng hoặc file mở gần đây để truy cập nhanh..",
+          "Hiển thị danh sách 3-5 tác vụ hoặc tài liệu mở gần đây nhất ngay trên Dashboard trang chủ.",
+          "Cho phép gắn sao (Favorite/Bookmark) các báo cáo hay dùng để truy cập nhanh bằng 1 click."
+        ],
+        "do": "Trang chủ hiển thị mục 'Mở gần đây': hiện sẵn 3 dự án user vừa chỉnh sửa chiều hôm qua.",
+        "dont": "Mỗi sáng vào làm việc đều phải bấm qua 5 tầng menu con để tìm lại đúng file bảng tính hôm qua đang làm dở."
+      },
+      {
+        "id": 4,
+        "title": "Tích hợp tính năng tự động hoàn thành (autocomplete) trong thanh tìm kiếm và form nhập liệu.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Tích hợp tính năng tự động hoàn thành (autocomplete) trong thanh tìm kiếm và form nhập liệu..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 5,
+        "title": "Cho phép user tự thiết lập phím tắt cá nhân cho các lệnh thường dùng.",
+        "desc": "",
+        "why": "User thao tác nghiệp vụ hàng ngày (kế toán, thu ngân) sẽ rất mỏi tay và chậm tiến độ nếu bắt buộc phải cầm chuột bấm từng ô.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cho phép user tự thiết lập phím tắt cá nhân cho các lệnh thường dùng..",
+          "Hỗ trợ các tổ hợp phím tắt chuẩn: Cmd/Ctrl + S (Lưu), Esc (Đóng modal), Enter (Submit), Phím Tab (Nhảy ô).",
+          "Hiển thị gợi ý phím tắt ngay trong tooltip khi rê chuột qua nút bấm."
+        ],
+        "do": "Trong ô tìm kiếm: Bấm phím '/' là con trỏ tự động nhảy vào ô search, bấm 'Esc' để thoát ra.",
+        "dont": "Không hỗ trợ phím Tab, user gõ xong ô Họ tên phải nhấc tay cầm chuột click sang ô Số điện thoại."
+      },
+      {
+        "id": 6,
+        "title": "Hiển thị gợi ý phím tắt tương ứng khi user hover chuột vào nút bấm.",
+        "desc": "",
+        "why": "User thao tác nghiệp vụ hàng ngày (kế toán, thu ngân) sẽ rất mỏi tay và chậm tiến độ nếu bắt buộc phải cầm chuột bấm từng ô.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị gợi ý phím tắt tương ứng khi user hover chuột vào nút bấm..",
+          "Hỗ trợ các tổ hợp phím tắt chuẩn: Cmd/Ctrl + S (Lưu), Esc (Đóng modal), Enter (Submit), Phím Tab (Nhảy ô).",
+          "Hiển thị gợi ý phím tắt ngay trong tooltip khi rê chuột qua nút bấm."
+        ],
+        "do": "Trong ô tìm kiếm: Bấm phím '/' là con trỏ tự động nhảy vào ô search, bấm 'Esc' để thoát ra.",
+        "dont": "Không hỗ trợ phím Tab, user gõ xong ô Họ tên phải nhấc tay cầm chuột click sang ô Số điện thoại."
+      },
+      {
+        "id": 7,
+        "title": "Hỗ trợ ra lệnh bằng giọng nói hoặc phím tắt nâng cao cho chuyên gia.",
+        "desc": "",
+        "why": "User thao tác nghiệp vụ hàng ngày (kế toán, thu ngân) sẽ rất mỏi tay và chậm tiến độ nếu bắt buộc phải cầm chuột bấm từng ô.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hỗ trợ ra lệnh bằng giọng nói hoặc phím tắt nâng cao cho chuyên gia..",
+          "Hỗ trợ các tổ hợp phím tắt chuẩn: Cmd/Ctrl + S (Lưu), Esc (Đóng modal), Enter (Submit), Phím Tab (Nhảy ô).",
+          "Hiển thị gợi ý phím tắt ngay trong tooltip khi rê chuột qua nút bấm."
+        ],
+        "do": "Trong ô tìm kiếm: Bấm phím '/' là con trỏ tự động nhảy vào ô search, bấm 'Esc' để thoát ra.",
+        "dont": "Không hỗ trợ phím Tab, user gõ xong ô Họ tên phải nhấc tay cầm chuột click sang ô Số điện thoại."
+      },
+      {
+        "id": 8,
+        "title": "Ưu tiên hiển thị mặc định các lựa chọn dựa trên lịch sử thói quen của user.",
+        "desc": "",
+        "why": "Dùng biệt ngữ lập trình hoặc mã code nội bộ khiến user hoang mang, cảm giác app xa cách và không biết cần thao tác gì tiếp theo.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Ưu tiên hiển thị mặc định các lựa chọn dựa trên lịch sử thói quen của user..",
+          "Dùng ngôn từ đời thường mà khách hàng thực tế hay nói chuyện với nhau khi giao dịch.",
+          "Cấm tiệt các từ code như NullPointer, QueryException, 404, Payload trong giao diện người dùng."
+        ],
+        "do": "Thông báo: 'Không tìm thấy đơn hàng này. Bạn kiểm tra lại mã vận đơn xem có gõ nhầm không nhé!'.",
+        "dont": "Hiện popup: 'Exception at Module_Billing.dll with status code 0x80004005'."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Feedback",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Phản hồi trực quan hoặc âm thanh tức thì ngay khi user thực hiện thao tác.",
+        "desc": "",
+        "why": "Nút bấm không đổi màu khi rê chuột hoặc không có hiệu ứng nhấn chìm làm user phân vân không biết nút có ăn lệnh hay không.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Phản hồi trực quan hoặc âm thanh tức thì ngay khi user thực hiện thao tác..",
+          "Khai báo rõ 5 trạng thái cho mọi nút: Default, Hover (sáng lên), Active (nhấn chìm), Focus (viền sáng), Disabled (mờ).",
+          "Nút CTA chính (Primary) phải có màu sắc tương phản nổi bật nhất màn hình để dẫn dắt hành động."
+        ],
+        "do": "Nút 'Đăng ký ngay' đổi màu đậm hơn khi rê chuột và lún nhẹ xuống 1px khi nhấn phím, tạo cảm giác bấm cơ học rất thật.",
+        "dont": "Nút bấm trơ như một bức ảnh vẽ, rê chuột hay bấm vào không hề có bất kỳ phản hồi đổi màu nào."
+      },
+      {
+        "id": 2,
+        "title": "Hiển thị chỉ báo loading trực tiếp trên nút bấm nếu tác vụ mất thời gian xử lý.",
+        "desc": "",
+        "why": "Nút bấm quá bé hoặc đặt sát sạt nhau trên mobile khiến ngón tay bấm trượt liên tục, gây bực mình và dễ kích hoạt nhầm tính năng.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị chỉ báo loading trực tiếp trên nút bấm nếu tác vụ mất thời gian xử lý..",
+          "Thiết kế vùng chạm (touch target) tối thiểu 44x44px cho mọi nút bấm, icon và link trên điện thoại.",
+          "Đặt khoảng cách giữa 2 nút bấm cạnh nhau tối thiểu 10-12px để không bị bấm nhầm nút bên cạnh."
+        ],
+        "do": "Nút 'Đặt hàng' nằm cố định ở đáy màn hình điện thoại với chiều cao 48px, bấm bằng ngón cái cực nhạy.",
+        "dont": "Hai nút 'Chấp nhận' và 'Từ chối' bé tí xíu 18px nằm dính sát vào nhau, bấm ngón tay hay bị trúng nhầm."
+      },
+      {
+        "id": 3,
+        "title": "Viết thông báo thành công rõ ràng để user yên tâm (ví dụ: 'Tải file lên thành công').",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Viết thông báo thành công rõ ràng để user yên tâm (ví dụ: 'Tải file lên thành công').' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: viết thông báo thành công rõ ràng để user yên tâm (ví dụ: 'tải file lên thành công')..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Viết thông báo thành công rõ ràng để user yên tâm (ví dụ: 'Tải file lên thành công').', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Viết thông báo thành công rõ ràng để user yên tâm (ví dụ: 'Tải file lên thành công').', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 4,
+        "title": "Thông báo lỗi phải chỉ rõ nguyên nhân và gợi ý giải pháp xử lý cụ thể.",
+        "desc": "",
+        "why": "Thông báo lỗi chung chung kiểu 'Có lỗi xảy ra' làm user bế tắc vì không biết mình sai ở đâu và phải sửa thế nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Thông báo lỗi phải chỉ rõ nguyên nhân và gợi ý giải pháp xử lý cụ thể..",
+          "Chỉ rõ đích danh ô bị sai và cách sửa cụ thể bằng ngôn từ lịch sự, mang tính xây dựng.",
+          "Tự động cuộn trang (auto-scroll) và trỏ tiêu điểm (focus) vào ô đầu tiên bị lỗi."
+        ],
+        "do": "Báo đỏ dưới ô mật khẩu: 'Mật khẩu cần thêm ít nhất 1 chữ số (ví dụ: 1, 2, 3)'.",
+        "dont": "Hiện popup đỏ giữa màn hình: 'Lỗi 400 Bad Request' rồi xóa sạch toàn bộ mật khẩu vừa gõ bắt điền lại."
+      },
+      {
+        "id": 5,
+        "title": "Dùng animation hoặc tương tác vi mô để thông báo thay đổi trạng thái của hệ thống.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Dùng animation hoặc tương tác vi mô để thông báo thay đổi trạng thái của hệ thống.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: dùng animation hoặc tương tác vi mô để thông báo thay đổi trạng thái của hệ thống..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Dùng animation hoặc tương tác vi mô để thông báo thay đổi trạng thái của hệ thống.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Dùng animation hoặc tương tác vi mô để thông báo thay đổi trạng thái của hệ thống.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 6,
+        "title": "Hiển thị tích xanh/đỏ validate trực tiếp trên ô nhập liệu ngay khi user đang gõ.",
+        "desc": "",
+        "why": "Đảo lộn quy ước màu sắc tâm lý (như nút Xóa tô màu xanh lá) làm phản xạ bấm của user bị sai, gây ra thao tác nhầm tai hại.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị tích xanh/đỏ validate trực tiếp trên ô nhập liệu ngay khi user đang gõ..",
+          "Tuân thủ tuyệt đối quy ước: Đỏ là nguy hiểm/xóa, Xanh lá là thành công/tiếp tục, Vàng là cảnh báo.",
+          "Không bao giờ chỉ dùng mỗi màu sắc để biểu thị trạng thái; bắt buộc phải có icon hoặc chữ đi kèm."
+        ],
+        "do": "Nút 'Hủy vé máy bay' dùng viền đỏ chữ đỏ, nút 'Giữ vé' dùng nền xanh nổi bật.",
+        "dont": "Tô màu xanh lá bắt mắt cho nút 'Xóa sạch tài khoản' khiến user tưởng là nút bấm hoàn tất đăng ký."
+      },
+      {
+        "id": 7,
+        "title": "Hiển thị hiệu ứng hover rõ nét khi di chuột qua các nút bấm và link liên kết.",
+        "desc": "",
+        "why": "Nút bấm quá bé hoặc đặt sát sạt nhau trên mobile khiến ngón tay bấm trượt liên tục, gây bực mình và dễ kích hoạt nhầm tính năng.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị hiệu ứng hover rõ nét khi di chuột qua các nút bấm và link liên kết..",
+          "Thiết kế vùng chạm (touch target) tối thiểu 44x44px cho mọi nút bấm, icon và link trên điện thoại.",
+          "Đặt khoảng cách giữa 2 nút bấm cạnh nhau tối thiểu 10-12px để không bị bấm nhầm nút bên cạnh."
+        ],
+        "do": "Nút 'Đặt hàng' nằm cố định ở đáy màn hình điện thoại với chiều cao 48px, bấm bằng ngón cái cực nhạy.",
+        "dont": "Hai nút 'Chấp nhận' và 'Từ chối' bé tí xíu 18px nằm dính sát vào nhau, bấm ngón tay hay bị trúng nhầm."
+      },
+      {
+        "id": 8,
+        "title": "Hiển thị màn hình/popup xác nhận sau khi user hoàn thành task quan trọng (như đặt hàng thành công).",
+        "desc": "",
+        "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị màn hình/popup xác nhận sau khi user hoàn thành task quan trọng (như đặt hàng thành công)..",
+          "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
+          "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+        ],
+        "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
+        "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Closure",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Thông báo rõ ràng cho user khi họ đã hoàn thành xong một task.",
+        "desc": "",
+        "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Thông báo rõ ràng cho user khi họ đã hoàn thành xong một task..",
+          "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
+          "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+        ],
+        "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
+        "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+      },
+      {
+        "id": 2,
+        "title": "Kết thúc quy trình thanh toán hoặc gửi form bằng một trang xác nhận trực quan.",
+        "desc": "",
+        "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Kết thúc quy trình thanh toán hoặc gửi form bằng một trang xác nhận trực quan..",
+          "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
+          "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+        ],
+        "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
+        "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+      },
+      {
+        "id": 3,
+        "title": "Gửi email hoặc thông báo đẩy xác nhận tự động ngay sau các giao dịch quan trọng.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Gửi email hoặc thông báo đẩy xác nhận tự động ngay sau các giao dịch quan trọng..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 4,
+        "title": "Hiển thị thanh tiến trình (progress bar) cho các quy trình nhiều bước.",
+        "desc": "",
+        "why": "Tác vụ tải dữ liệu kéo dài mà màn hình đứng đơ khiến user tưởng app bị treo, bấm F5 liên tục làm nghẽn server.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị thanh tiến trình (progress bar) cho các quy trình nhiều bước..",
+          "Hiện thanh tiến trình có số % cụ thể hoặc thời gian ước tính nếu tác vụ kéo dài trên 5 giây.",
+          "Chuyển nút bấm sang trạng thái loading xoay tròn và disable nút để tránh bị bấm đúp đơn hàng."
+        ],
+        "do": "Nút 'Tải file' chuyển sang xoay nhẹ kèm dòng chữ: 'Đang tải lên 75% (còn khoảng 10 giây)'.",
+        "dont": "Màn hình đứng im phăng phắc suốt 20 giây không có tín hiệu gì, user bấm nút liên tục tạo thành 5 đơn trùng."
+      },
+      {
+        "id": 5,
+        "title": "Cung cấp trang tóm tắt kết quả kèm nút tải xuống khi hoàn tất xuất báo cáo.",
+        "desc": "",
+        "why": "Tìm kiếm không ra kết quả mà quăng ra màn hình trắng trơn làm user tưởng app không có hàng và bỏ sang sàn khác mua.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cung cấp trang tóm tắt kết quả kèm nút tải xuống khi hoàn tất xuất báo cáo..",
+          "Khi không có kết quả, gợi ý các từ khóa gần đúng hoặc hiển thị danh mục sản phẩm phổ biến.",
+          "Hỗ trợ tìm kiếm chịu lỗi chính tả (ví dụ: gõ 'sámung' vẫn tìm được 'Samsung')."
+        ],
+        "do": "Hiện thông báo: 'Không tìm thấy áo sơ mi caro đỏ. Bạn thử xem các mẫu áo sơ mi khác bên dưới nhé!' kèm 4 gợi ý.",
+        "dont": "Màn hình trắng xóa kèm chữ đỏ cộc lốc '0 items found' và không có bất kỳ nút nào để quay lại."
+      },
+      {
+        "id": 6,
+        "title": "Gợi ý hành động logic tiếp theo cho user sau khi họ kết thúc quy trình hiện tại.",
+        "desc": "",
+        "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Gợi ý hành động logic tiếp theo cho user sau khi họ kết thúc quy trình hiện tại..",
+          "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
+          "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+        ],
+        "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
+        "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+      },
+      {
+        "id": 7,
+        "title": "Đặt tên nút ở bước cuối quy trình rõ nghĩa (ví dụ: 'Hoàn tất' thay vì nút 'Tiếp tục').",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Đặt tên nút ở bước cuối quy trình rõ nghĩa (ví dụ: 'Hoàn tất' thay vì nút 'Tiếp tục').' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: đặt tên nút ở bước cuối quy trình rõ nghĩa (ví dụ: 'hoàn tất' thay vì nút 'tiếp tục')..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Đặt tên nút ở bước cuối quy trình rõ nghĩa (ví dụ: 'Hoàn tất' thay vì nút 'Tiếp tục').', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Đặt tên nút ở bước cuối quy trình rõ nghĩa (ví dụ: 'Hoàn tất' thay vì nút 'Tiếp tục').', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Error prevention",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Validate định dạng dữ liệu trực tiếp để ngăn user nhập ký tự không hợp lệ (ví dụ: chặn nhập chữ vào ô số điện thoại).",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Validate định dạng dữ liệu trực tiếp để ngăn user nhập ký tự không hợp lệ (ví dụ: chặn nhập chữ vào ô số điện thoại).' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: validate định dạng dữ liệu trực tiếp để ngăn user nhập ký tự không hợp lệ (ví dụ: chặn nhập chữ vào ô số điện thoại)..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Validate định dạng dữ liệu trực tiếp để ngăn user nhập ký tự không hợp lệ (ví dụ: chặn nhập chữ vào ô số điện thoại).', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Validate định dạng dữ liệu trực tiếp để ngăn user nhập ký tự không hợp lệ (ví dụ: chặn nhập chữ vào ô số điện thoại).', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 2,
+        "title": "Đánh dấu rõ ràng các trường bắt buộc phải điền.",
+        "desc": "",
+        "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Đánh dấu rõ ràng các trường bắt buộc phải điền..",
+          "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
+          "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+        ],
+        "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
+        "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+      },
+      {
+        "id": 3,
+        "title": "Yêu cầu confirm bằng hộp thoại trước khi thực hiện hành động xóa hoặc hủy.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Yêu cầu confirm bằng hộp thoại trước khi thực hiện hành động xóa hoặc hủy..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 4,
+        "title": "Cung cấp tính năng Undo hoặc khôi phục dữ liệu nhanh.",
+        "desc": "",
+        "why": "Thao tác xóa nếu không có đường lui sẽ làm mất vĩnh viễn công sức nhập liệu của user, gây hoảng loạn và tạo ra các khiếu nại gay gắt.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cung cấp tính năng Undo hoặc khôi phục dữ liệu nhanh..",
+          "Hiện toast 'Hoàn tác' (Undo) trong 5-7 giây ngay góc màn hình sau khi bấm xóa.",
+          "Chuyển tài liệu vào thùng rác tạm lưu giữ 30 ngày trước khi dọn sạch hoàn toàn."
+        ],
+        "do": "Sau khi xóa chiến dịch: Hiện toast 'Đã chuyển vào thùng rác' kèm nút 'Hoàn tác (5s)'.",
+        "dont": "Bấm nút xóa là database xóa thẳng tay, mất toàn bộ lịch sử không thể nào cứu lại."
+      },
+      {
+        "id": 5,
+        "title": "Cung cấp tooltip giải thích cho các trường thông tin phức tạp.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Cung cấp tooltip giải thích cho các trường thông tin phức tạp.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cung cấp tooltip giải thích cho các trường thông tin phức tạp..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cung cấp tooltip giải thích cho các trường thông tin phức tạp.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Cung cấp tooltip giải thích cho các trường thông tin phức tạp.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 6,
+        "title": "Validate định dạng email/mật khẩu trực tiếp ngay khi đang nhập form.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Validate định dạng email/mật khẩu trực tiếp ngay khi đang nhập form.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: validate định dạng email/mật khẩu trực tiếp ngay khi đang nhập form..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Validate định dạng email/mật khẩu trực tiếp ngay khi đang nhập form.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Validate định dạng email/mật khẩu trực tiếp ngay khi đang nhập form.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 7,
+        "title": "Đặt ra các ràng buộc mật khẩu rõ ràng (độ dài tối thiểu, ký tự đặc biệt).",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Đặt ra các ràng buộc mật khẩu rõ ràng (độ dài tối thiểu, ký tự đặc biệt).' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: đặt ra các ràng buộc mật khẩu rõ ràng (độ dài tối thiểu, ký tự đặc biệt)..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Đặt ra các ràng buộc mật khẩu rõ ràng (độ dài tối thiểu, ký tự đặc biệt).', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Đặt ra các ràng buộc mật khẩu rõ ràng (độ dài tối thiểu, ký tự đặc biệt).', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 8,
+        "title": "Dùng ngôn ngữ dễ hiểu cho thông báo lỗi, tránh dùng mã lỗi lập trình.",
+        "desc": "",
+        "why": "Thông báo lỗi chung chung kiểu 'Có lỗi xảy ra' làm user bế tắc vì không biết mình sai ở đâu và phải sửa thế nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Dùng ngôn ngữ dễ hiểu cho thông báo lỗi, tránh dùng mã lỗi lập trình..",
+          "Chỉ rõ đích danh ô bị sai và cách sửa cụ thể bằng ngôn từ lịch sự, mang tính xây dựng.",
+          "Tự động cuộn trang (auto-scroll) và trỏ tiêu điểm (focus) vào ô đầu tiên bị lỗi."
+        ],
+        "do": "Báo đỏ dưới ô mật khẩu: 'Mật khẩu cần thêm ít nhất 1 chữ số (ví dụ: 1, 2, 3)'.",
+        "dont": "Hiện popup đỏ giữa màn hình: 'Lỗi 400 Bad Request' rồi xóa sạch toàn bộ mật khẩu vừa gõ bắt điền lại."
+      },
+      {
+        "id": 9,
+        "title": "Chỉ dẫn chi tiết cách sửa lỗi ngay trong câu thông báo lỗi.",
+        "desc": "",
+        "why": "Thông báo lỗi chung chung kiểu 'Có lỗi xảy ra' làm user bế tắc vì không biết mình sai ở đâu và phải sửa thế nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Chỉ dẫn chi tiết cách sửa lỗi ngay trong câu thông báo lỗi..",
+          "Chỉ rõ đích danh ô bị sai và cách sửa cụ thể bằng ngôn từ lịch sự, mang tính xây dựng.",
+          "Tự động cuộn trang (auto-scroll) và trỏ tiêu điểm (focus) vào ô đầu tiên bị lỗi."
+        ],
+        "do": "Báo đỏ dưới ô mật khẩu: 'Mật khẩu cần thêm ít nhất 1 chữ số (ví dụ: 1, 2, 3)'.",
+        "dont": "Hiện popup đỏ giữa màn hình: 'Lỗi 400 Bad Request' rồi xóa sạch toàn bộ mật khẩu vừa gõ bắt điền lại."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Reversibility",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Cho phép dễ dàng Undo (hoàn tác) hoặc Redo hành động vừa thực hiện.",
+        "desc": "",
+        "why": "Thao tác xóa nếu không có đường lui sẽ làm mất vĩnh viễn công sức nhập liệu của user, gây hoảng loạn và tạo ra các khiếu nại gay gắt.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cho phép dễ dàng Undo (hoàn tác) hoặc Redo hành động vừa thực hiện..",
+          "Hiện toast 'Hoàn tác' (Undo) trong 5-7 giây ngay góc màn hình sau khi bấm xóa.",
+          "Chuyển tài liệu vào thùng rác tạm lưu giữ 30 ngày trước khi dọn sạch hoàn toàn."
+        ],
+        "do": "Sau khi xóa chiến dịch: Hiện toast 'Đã chuyển vào thùng rác' kèm nút 'Hoàn tác (5s)'.",
+        "dont": "Bấm nút xóa là database xóa thẳng tay, mất toàn bộ lịch sử không thể nào cứu lại."
+      },
+      {
+        "id": 2,
+        "title": "Lưu trữ dữ liệu đã xóa vào thùng rác tạm thời để user có thể khôi phục khi cần.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Lưu trữ dữ liệu đã xóa vào thùng rác tạm thời để user có thể khôi phục khi cần.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: lưu trữ dữ liệu đã xóa vào thùng rác tạm thời để user có thể khôi phục khi cần..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Lưu trữ dữ liệu đã xóa vào thùng rác tạm thời để user có thể khôi phục khi cần.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Lưu trữ dữ liệu đã xóa vào thùng rác tạm thời để user có thể khôi phục khi cần.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 3,
+        "title": "Hiển thị popup confirm trước khi chạy các lệnh không thể đảo ngược.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị popup confirm trước khi chạy các lệnh không thể đảo ngược..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 4,
+        "title": "Cho phép khôi phục cài đặt cũ nếu user thay đổi cài đặt giao diện.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Cho phép khôi phục cài đặt cũ nếu user thay đổi cài đặt giao diện.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cho phép khôi phục cài đặt cũ nếu user thay đổi cài đặt giao diện..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cho phép khôi phục cài đặt cũ nếu user thay đổi cài đặt giao diện.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Cho phép khôi phục cài đặt cũ nếu user thay đổi cài đặt giao diện.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 5,
+        "title": "Lưu trạng thái phiên làm việc (session state) để tránh mất dữ liệu khi mất kết nối mạng đột ngột.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Lưu trạng thái phiên làm việc (session state) để tránh mất dữ liệu khi mất kết nối mạng đột ngột.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: lưu trạng thái phiên làm việc (session state) để tránh mất dữ liệu khi mất kết nối mạng đột ngột..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Lưu trạng thái phiên làm việc (session state) để tránh mất dữ liệu khi mất kết nối mạng đột ngột.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Lưu trạng thái phiên làm việc (session state) để tránh mất dữ liệu khi mất kết nối mạng đột ngột.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 6,
+        "title": "Tự động lưu bản nháp form để tránh mất bài viết khi vô tình đóng tab.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Tự động lưu bản nháp form để tránh mất bài viết khi vô tình đóng tab..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 7,
+        "title": "Luôn hiển thị nút Hủy (Cancel) ở tất cả các bước trong quy trình nhập liệu.",
+        "desc": "",
+        "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Luôn hiển thị nút Hủy (Cancel) ở tất cả các bước trong quy trình nhập liệu..",
+          "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
+          "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+        ],
+        "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
+        "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+      },
+      {
+        "id": 8,
+        "title": "Cho phép chỉnh sửa dữ liệu đã gửi nếu phát hiện sai sót.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Cho phép chỉnh sửa dữ liệu đã gửi nếu phát hiện sai sót.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cho phép chỉnh sửa dữ liệu đã gửi nếu phát hiện sai sót..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cho phép chỉnh sửa dữ liệu đã gửi nếu phát hiện sai sót.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Cho phép chỉnh sửa dữ liệu đã gửi nếu phát hiện sai sót.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Control",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Thiết kế để user cảm thấy làm chủ giao diện thay vì bị hệ thống ép buộc luồng đi.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Thiết kế để user cảm thấy làm chủ giao diện thay vì bị hệ thống ép buộc luồng đi.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: thiết kế để user cảm thấy làm chủ giao diện thay vì bị hệ thống ép buộc luồng đi..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Thiết kế để user cảm thấy làm chủ giao diện thay vì bị hệ thống ép buộc luồng đi.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Thiết kế để user cảm thấy làm chủ giao diện thay vì bị hệ thống ép buộc luồng đi.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 2,
+        "title": "Hạn chế tối đa các popup bất ngờ gây xao nhãng hoặc cản trở thao tác.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Hạn chế tối đa các popup bất ngờ gây xao nhãng hoặc cản trở thao tác.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: hạn chế tối đa các popup bất ngờ gây xao nhãng hoặc cản trở thao tác..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Hạn chế tối đa các popup bất ngờ gây xao nhãng hoặc cản trở thao tác.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Hạn chế tối đa các popup bất ngờ gây xao nhãng hoặc cản trở thao tác.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 3,
+        "title": "Luôn cung cấp lối thoát (nút Exit/Cancel) rõ ràng ở mọi tác vụ.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Luôn cung cấp lối thoát (nút Exit/Cancel) rõ ràng ở mọi tác vụ.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: luôn cung cấp lối thoát (nút exit/cancel) rõ ràng ở mọi tác vụ..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Luôn cung cấp lối thoát (nút Exit/Cancel) rõ ràng ở mọi tác vụ.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Luôn cung cấp lối thoát (nút Exit/Cancel) rõ ràng ở mọi tác vụ.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 4,
+        "title": "Cho phép cá nhân hóa giao diện (đổi theme tối/sáng, chỉnh size chữ).",
+        "desc": "",
+        "why": "Mỗi lần mở app đều bắt user tìm kiếm lại từ đầu các mục quen thuộc làm tốn thời gian và giảm độ gắn kết với sản phẩm.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cho phép cá nhân hóa giao diện (đổi theme tối/sáng, chỉnh size chữ)..",
+          "Hiển thị danh sách 3-5 tác vụ hoặc tài liệu mở gần đây nhất ngay trên Dashboard trang chủ.",
+          "Cho phép gắn sao (Favorite/Bookmark) các báo cáo hay dùng để truy cập nhanh bằng 1 click."
+        ],
+        "do": "Trang chủ hiển thị mục 'Mở gần đây': hiện sẵn 3 dự án user vừa chỉnh sửa chiều hôm qua.",
+        "dont": "Mỗi sáng vào làm việc đều phải bấm qua 5 tầng menu con để tìm lại đúng file bảng tính hôm qua đang làm dở."
+      },
+      {
+        "id": 5,
+        "title": "Không bao giờ thực hiện hành động không thể đảo ngược mà không cảnh báo trước.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Không bao giờ thực hiện hành động không thể đảo ngược mà không cảnh báo trước.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: không bao giờ thực hiện hành động không thể đảo ngược mà không cảnh báo trước..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Không bao giờ thực hiện hành động không thể đảo ngược mà không cảnh báo trước.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Không bao giờ thực hiện hành động không thể đảo ngược mà không cảnh báo trước.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 6,
+        "title": "Đảm bảo luồng điều hướng đi đúng kỳ vọng của user, không tự động chuyển hướng màn hình đột ngột.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Đảm bảo luồng điều hướng đi đúng kỳ vọng của user, không tự động chuyển hướng màn hình đột ngột..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 7,
+        "title": "Dẫn dắt trải nghiệm một cách tự nhiên, tránh ép buộc user theo một kịch bản cứng nhắc.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Dẫn dắt trải nghiệm một cách tự nhiên, tránh ép buộc user theo một kịch bản cứng nhắc.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: dẫn dắt trải nghiệm một cách tự nhiên, tránh ép buộc user theo một kịch bản cứng nhắc..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Dẫn dắt trải nghiệm một cách tự nhiên, tránh ép buộc user theo một kịch bản cứng nhắc.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Dẫn dắt trải nghiệm một cách tự nhiên, tránh ép buộc user theo một kịch bản cứng nhắc.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      },
+      {
+        "id": 8,
+        "title": "Cung cấp quyền tắt/bật các đề xuất tự động từ hệ thống.",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cung cấp quyền tắt/bật các đề xuất tự động từ hệ thống..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Reduce memory load",
+    "criteria": [
+      {
+        "id": 1,
+        "title": "Hiển thị sẵn các tính năng then chốt trên thanh menu thay vì giấu sâu bên trong.",
+        "desc": "",
+        "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị sẵn các tính năng then chốt trên thanh menu thay vì giấu sâu bên trong..",
+          "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
+          "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+        ],
+        "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
+        "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+      },
+      {
+        "id": 2,
+        "title": "Hiển thị tooltip giải thích nhanh khi hover qua các nút chức năng.",
+        "desc": "",
+        "why": "Nút bấm không đổi màu khi rê chuột hoặc không có hiệu ứng nhấn chìm làm user phân vân không biết nút có ăn lệnh hay không.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Hiển thị tooltip giải thích nhanh khi hover qua các nút chức năng..",
+          "Khai báo rõ 5 trạng thái cho mọi nút: Default, Hover (sáng lên), Active (nhấn chìm), Focus (viền sáng), Disabled (mờ).",
+          "Nút CTA chính (Primary) phải có màu sắc tương phản nổi bật nhất màn hình để dẫn dắt hành động."
+        ],
+        "do": "Nút 'Đăng ký ngay' đổi màu đậm hơn khi rê chuột và lún nhẹ xuống 1px khi nhấn phím, tạo cảm giác bấm cơ học rất thật.",
+        "dont": "Nút bấm trơ như một bức ảnh vẽ, rê chuột hay bấm vào không hề có bất kỳ phản hồi đổi màu nào."
+      },
+      {
+        "id": 3,
+        "title": "Không bắt user ghi nhớ thông tin giữa các màn hình (ví dụ: tự động copy địa chỉ giao hàng sang địa chỉ thanh toán).",
+        "desc": "",
+        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Không bắt user ghi nhớ thông tin giữa các màn hình (ví dụ: tự động copy địa chỉ giao hàng sang địa chỉ thanh toán)..",
+          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
+          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+        ],
+        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
+        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+      },
+      {
+        "id": 4,
+        "title": "Cung cấp breadcrumbs hoặc sơ đồ hướng dẫn cho các quy trình nghiệp vụ phức tạp.",
+        "desc": "",
+        "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cung cấp breadcrumbs hoặc sơ đồ hướng dẫn cho các quy trình nghiệp vụ phức tạp..",
+          "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
+          "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+        ],
+        "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
+        "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+      },
+      {
+        "id": 5,
+        "title": "Giữ label trường nhập luôn hiển thị (tránh dùng placeholder thay thế cho label).",
+        "desc": "",
+        "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Giữ label trường nhập luôn hiển thị (tránh dùng placeholder thay thế cho label)..",
+          "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
+          "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+        ],
+        "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
+        "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+      },
+      {
+        "id": 6,
+        "title": "Lưu lịch sử tìm kiếm và thông tin nhập liệu cũ để user truy cập nhanh khi cần.",
+        "desc": "",
+        "why": "Tìm kiếm không ra kết quả mà quăng ra màn hình trắng trơn làm user tưởng app không có hàng và bỏ sang sàn khác mua.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Lưu lịch sử tìm kiếm và thông tin nhập liệu cũ để user truy cập nhanh khi cần..",
+          "Khi không có kết quả, gợi ý các từ khóa gần đúng hoặc hiển thị danh mục sản phẩm phổ biến.",
+          "Hỗ trợ tìm kiếm chịu lỗi chính tả (ví dụ: gõ 'sámung' vẫn tìm được 'Samsung')."
+        ],
+        "do": "Hiện thông báo: 'Không tìm thấy áo sơ mi caro đỏ. Bạn thử xem các mẫu áo sơ mi khác bên dưới nhé!' kèm 4 gợi ý.",
+        "dont": "Màn hình trắng xóa kèm chữ đỏ cộc lốc '0 items found' và không có bất kỳ nút nào để quay lại."
+      },
+      {
+        "id": 7,
+        "title": "Cung cấp hướng dẫn từng bước rõ ràng cho các luồng nghiệp vụ khó.",
+        "desc": "",
+        "why": "Gặp sự cố thanh toán hay kẹt quy trình mà không có chỗ hỏi đáp sẽ biến người dùng thành khách hàng giận dữ đòi xóa app.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cung cấp hướng dẫn từng bước rõ ràng cho các luồng nghiệp vụ khó..",
+          "Đặt icon dấu hỏi (?) hoặc nút Trợ giúp ngay tại chỗ user đang gặp khúc mắc.",
+          "Mở tài liệu hướng dẫn dạng slide panel bên phải để user vừa đọc vừa thao tác tiếp."
+        ],
+        "do": "Cạnh ô 'Mã số thuế doanh nghiệp' có icon '?' nhỏ, bấm vào hiện ví dụ hóa đơn thực tế chỉ rõ chỗ lấy mã.",
+        "dont": "Bấm nút Trợ giúp là trang web nhảy sang một website tài liệu hoàn toàn khác, làm mất sạch form đang nhập dở."
+      },
+      {
+        "id": 8,
+        "title": "Cho phép dễ dàng truy cập lịch sử hoạt động gần đây của user.",
+        "desc": "",
+        "why": "Mỗi lần mở app đều bắt user tìm kiếm lại từ đầu các mục quen thuộc làm tốn thời gian và giảm độ gắn kết với sản phẩm.",
+        "how": [
+          "Thao tác thiết kế cụ thể: Cho phép dễ dàng truy cập lịch sử hoạt động gần đây của user..",
+          "Hiển thị danh sách 3-5 tác vụ hoặc tài liệu mở gần đây nhất ngay trên Dashboard trang chủ.",
+          "Cho phép gắn sao (Favorite/Bookmark) các báo cáo hay dùng để truy cập nhanh bằng 1 click."
+        ],
+        "do": "Trang chủ hiển thị mục 'Mở gần đây': hiện sẵn 3 dự án user vừa chỉnh sửa chiều hôm qua.",
+        "dont": "Mỗi sáng vào làm việc đều phải bấm qua 5 tầng menu con để tìm lại đúng file bảng tính hôm qua đang làm dở."
+      },
+      {
+        "id": 9,
+        "title": "Cung cấp nhật ký hoạt động (activity log) trực quan để user dễ tra cứu lại.",
+        "desc": "",
+        "why": "Không đáp ứng chuẩn yêu cầu 'Cung cấp nhật ký hoạt động (activity log) trực quan để user dễ tra cứu lại.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "how": [
+          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cung cấp nhật ký hoạt động (activity log) trực quan để user dễ tra cứu lại..",
+          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
+          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+        ],
+        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cung cấp nhật ký hoạt động (activity log) trực quan để user dễ tra cứu lại.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
+        "dont": "Thực hiện qua loa tiêu chí 'Cung cấp nhật ký hoạt động (activity log) trực quan để user dễ tra cứu lại.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+      }
+    ]
+  }
 ]

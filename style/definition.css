@@ -1569,7 +1569,6 @@ svg *[stroke="#EEEEEE"] {
    Custom styled HTML5 range slider inputs
    ========================================================================= */
 .ds-slider,
-.slider,
 .form-range,
 input[type="range"].ds-slider,
 input[type="range"].slider {
@@ -1586,7 +1585,6 @@ input[type="range"].slider {
 }
 
 .ds-slider:focus-visible,
-.slider:focus-visible,
 .form-range:focus-visible,
 input[type="range"].ds-slider:focus-visible,
 input[type="range"].slider:focus-visible {
@@ -1595,7 +1593,6 @@ input[type="range"].slider:focus-visible {
 
 /* WebKit Slider Thumb */
 .ds-slider::-webkit-slider-thumb,
-.slider::-webkit-slider-thumb,
 .form-range::-webkit-slider-thumb,
 input[type="range"].ds-slider::-webkit-slider-thumb,
 input[type="range"].slider::-webkit-slider-thumb {
@@ -1612,7 +1609,6 @@ input[type="range"].slider::-webkit-slider-thumb {
 }
 
 .ds-slider::-webkit-slider-thumb:hover,
-.slider::-webkit-slider-thumb:hover,
 .form-range::-webkit-slider-thumb:hover,
 input[type="range"].ds-slider::-webkit-slider-thumb:hover,
 input[type="range"].slider::-webkit-slider-thumb:hover {
@@ -1622,7 +1618,6 @@ input[type="range"].slider::-webkit-slider-thumb:hover {
 
 /* Firefox Slider Thumb */
 .ds-slider::-moz-range-thumb,
-.slider::-moz-range-thumb,
 .form-range::-moz-range-thumb,
 input[type="range"].ds-slider::-moz-range-thumb,
 input[type="range"].slider::-moz-range-thumb {
@@ -1637,7 +1632,6 @@ input[type="range"].slider::-moz-range-thumb {
 }
 
 .ds-slider::-moz-range-thumb:hover,
-.slider::-moz-range-thumb:hover,
 .form-range::-moz-range-thumb:hover,
 input[type="range"].ds-slider::-moz-range-thumb:hover,
 input[type="range"].slider::-moz-range-thumb:hover {
@@ -2247,7 +2241,7 @@ span.chip-small:has(input[type="checkbox"]) label,
   height: 0;
 }
 
-.slider {
+.switch .slider {
   position: absolute;
   cursor: pointer;
   top: 0;
@@ -2259,7 +2253,7 @@ span.chip-small:has(input[type="checkbox"]) label,
   border-radius: 24px;
 }
 
-.slider:before {
+.switch .slider:before {
   position: absolute;
   content: "";
   height: 16px;
@@ -2271,11 +2265,11 @@ span.chip-small:has(input[type="checkbox"]) label,
   border-radius: 50%;
 }
 
-input:checked+.slider {
+.switch input:checked+.slider {
   background-color: var(--button-background);
 }
 
-input:checked+.slider:before {
+.switch input:checked+.slider:before {
   transform: translateX(20px);
 }
 
@@ -2498,9 +2492,10 @@ input:checked+.slider:before {
 /* =========================================================================
    FILTER SELECTS & CHIP FILTERS
    ========================================================================= */
-.filter-select {
-  padding: 8px 12px;
-  max-width: 200px;
+.filter-select,
+.select-field {
+  padding: 8px 38px 8px 14px;
+  max-width: 240px;
   text-overflow: ellipsis;
   border-radius: 8px;
   border: 0.5px solid var(--console-stroke);
@@ -2510,11 +2505,27 @@ input:checked+.slider:before {
   font-size: 0.8rem;
   font-weight: 500;
   cursor: pointer;
-  transition: border-color 0.15s ease;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23706e6f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 13px 13px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
-.filter-select:hover {
+.filter-select:hover,
+.select-field:hover {
   border-color: var(--main-colors-foreground-f700);
+}
+
+@media (prefers-color-scheme: dark) {
+
+  .filter-select,
+  .select-field {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2385808e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  }
 }
 
 .pill-btn {
@@ -3085,6 +3096,24 @@ input:checked+.slider:before {
   outline: none !important;
 }
 
+.stat-select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding-right: 36px !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235b5b5b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 14px center !important;
+  background-size: 13px 13px !important;
+  cursor: pointer;
+}
+
+@media (prefers-color-scheme: dark) {
+  .stat-select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23979797' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") !important;
+  }
+}
+
 .stat-input::placeholder,
 .stat-textarea::placeholder {
   color: var(--applied-analytic-secondary) !important;
@@ -3313,7 +3342,7 @@ input:checked+.slider:before {
   display: flex;
   flex-direction: column;
   height: 100%;
-  padding: 24px;
+  padding: 8px 12px;
   box-sizing: border-box;
   overflow-y: auto;
   overflow-x: clip;

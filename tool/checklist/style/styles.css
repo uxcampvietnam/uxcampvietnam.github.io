@@ -12,6 +12,12 @@
   --key-active-border: var(--button-background-hover);
 }
 
+/* Base text color inheritance */
+body,
+.app-container {
+  color: var(--main-colors-foreground-f-500-main);
+}
+
 /* =========================================================================
    1. APP LAYOUT & SIDEBAR
    ========================================================================= */
@@ -161,6 +167,7 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
+  padding-bottom: 16px;
   margin-bottom: auto;
 }
 
@@ -249,62 +256,6 @@
   flex-direction: column;
   gap: 8px;
   margin-top: 20px;
-}
-
-/* Sidebar Footer / Theme Toggle */
-.sidebar-footer {
-  margin-top: 24px;
-  padding-top: 16px;
-  border-top: 0.5px solid var(--console-stroke);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.theme-toggle-wrapper {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.theme-label {
-  font-family: var(--font-sans-family, 'Work Sans', sans-serif);
-  font-size: 0.75rem;
-  font-weight: 500;
-  color: var(--main-colors-foreground-f700);
-}
-
-.theme-btn {
-  background-color: var(--body-background-elevate-2);
-  border: 0.5px solid var(--transparent-foreground-main-color-40);
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  color: var(--main-colors-foreground-f700);
-}
-
-.theme-btn svg {
-  width: 18px;
-  height: 18px;
-  fill: currentColor;
-}
-
-.theme-btn .moon-icon {
-  display: none;
-}
-
-@media (prefers-color-scheme: dark) {
-  .theme-btn .sun-icon {
-    display: none;
-  }
-
-  .theme-btn .moon-icon {
-    display: block;
-  }
 }
 
 
@@ -490,6 +441,15 @@
   color: var(--main-colors-foreground-f100);
 }
 
+.card-title-group h6 {
+  color: var(--main-colors-foreground-f100);
+  transition: color 0.2s ease;
+}
+
+.card-title-group p {
+  color: var(--main-colors-foreground-f700);
+}
+
 /* Card Details Accordion */
 .card-details {
   border-top: 0.5px solid var(--console-stroke);
@@ -556,6 +516,7 @@
 .details-section li {
   font-size: 0.85rem;
   line-height: 1.5;
+  color: var(--main-colors-foreground-f-500-main);
 }
 
 .details-section ul {
@@ -563,6 +524,15 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
+  color: var(--main-colors-foreground-f-500-main);
+}
+
+.details-section li::marker {
+  color: var(--main-colors-foreground-f700);
+}
+
+.compare-box p {
+  color: var(--main-colors-foreground-f-500-main);
 }
 
 /* Failure Reason Input for Checklist Card */

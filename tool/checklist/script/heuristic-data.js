@@ -1,4 +1,4 @@
-// --- DỮ LIỆU 4 BỘ CHECKLIST HEURISTIC (ĐÃ DỊCH & LÀM GIÀU) ---
+// --- DỮ LIỆU 4 BỘ CHECKLIST HEURISTIC (ĐÃ DỊCH & LÀM GIÀU TỪ CRO CASE STUDIES) ---
 const HEURISTIC_DATA = {
   "nielsen": {
     "title": "Nielsen's Heuristics",
@@ -76,14 +76,14 @@ const HEURISTIC_DATA = {
             "id": 6,
             "title": "Hiển thị thông báo rõ ràng khi hoàn thành task thành công.",
             "desc": "",
-            "why": "Không có xác nhận hoàn tất khiến user băn khoăn liệu tác vụ đã thực sự được lưu hay chưa, dẫn đến việc thử làm lại lần hai gây trùng lặp dữ liệu.",
+            "why": "Khi hoàn thành một hành động (đặt hàng, quyên góp), nếu không có xác nhận rõ ràng về kết quả đạt được, user sẽ cảm thấy hụt hẫng và không gắn bó tiếp với sản phẩm.",
             "how": [
-              "Bắn toast notification nhỏ gọn cho các hành động nhanh (Lưu nháp, Copy link, Đổi trạng thái).",
-              "Dùng màn hình Success hoàn chỉnh (kèm mã giao dịch, thời gian) cho các luồng lớn như Chuyển khoản, Đặt hàng.",
-              "Tự động tắt thông báo toast sau 3-4 giây hoặc cho phép bấm nút X để đóng nhanh."
+              "Hiển thị màn hình cảm ơn (Thank You page) kèm tóm tắt chi tiết những gì vừa hoàn tất.",
+              "Bài học Unicef: Tích hợp thanh tiến trình mục tiêu theo tuần ('Đã đạt 78% mục tiêu cứu trợ tuần này') ngay sau khi đóng góp, kích thích cảm giác cùng tạo ra tác động xã hội.",
+              "Cung cấp ngay mã theo dõi đơn hàng và thời gian dự kiến giao đến tận tay."
             ],
-            "do": "Toast thông báo xanh lá góc phải: 'Đã lưu thông tin cài đặt thành công!' hiển thị trong 3 giây rồi tự biến mất.",
-            "dont": "User bấm 'Lưu thay đổi', form đóng lại nhưng không có thông báo nào hiện ra, không biết dữ liệu mới đã vào DB chưa."
+            "do": "Trang xác nhận: 'Cảm ơn bạn! Đơn hàng #1042 đã được tiếp nhận. Đơn này giúp hoàn thành 85% chỉ tiêu giao nhanh trong ngày của khu vực HCM'.",
+            "dont": "Chỉ hiện một dòng thông báo nhỏ xíu 'Thành công' rồi tự động đá user về trang chủ mà không lưu lại biên nhận."
           },
           {
             "id": 7,
@@ -102,27 +102,27 @@ const HEURISTIC_DATA = {
             "id": 8,
             "title": "Mọi màn hình cần có tiêu đề rõ ràng, mô tả đúng nội dung trang.",
             "desc": "",
-            "why": "Tiêu đề mơ hồ hoặc lệch với nội dung khiến user mất thêm thời gian đọc lướt để phỏng đoán màn hình này dùng để làm gì.",
+            "why": "Khi sử dụng gói dùng thử hoặc freemium, nếu không thấy rõ hạn mức tài nguyên đang còn lại, user sẽ bất an sợ bị trừ tiền đột ngột hoặc dừng sử dụng vì không rõ quyền lợi.",
             "how": [
-              "Đặt tiêu đề trang ngắn gọn, bắt đầu bằng danh từ hoặc động từ định danh rõ chức năng.",
-              "Thêm một câu phụ đề (subtitle) giải thích ngắn gọn phạm vi sử dụng nếu là tính năng phức tạp.",
-              "Đồng bộ tiêu đề trên giao diện với thẻ <title> của trình duyệt để dễ tra cứu khi mở nhiều tab."
+              "Bài học Wistia: Đặt thanh tiến trình hạn mức tài nguyên (Usage Quota Bar: 'Đã dùng 2/3 video miễn phí') ngay dưới tiêu đề chính của Dashboard.",
+              "Báo trước khi user chạm ngưỡng 80% dung lượng kèm nút 'Nâng cấp gói' hiển thị rõ quyền lợi gia tăng.",
+              "Tiêu đề trang phải phản ánh đúng ngữ cảnh hiện tại của tài khoản (ví dụ: 'Không gian làm việc - Gói Miễn Phí')."
             ],
-            "do": "Tiêu đề: 'Lịch sử xuất nhập kho' kèm phụ đề: 'Xem toàn bộ biên bản kiểm kê và trạng thái phiếu điều chuyển hàng hóa'.",
-            "dont": "Đặt tiêu đề trang là 'Trang 1', 'Cấu hình chung' hoặc bỏ trống hoàn toàn thanh tiêu đề."
+            "do": "Dưới tiêu đề trang 'Quản lý Video': Thanh đo '2/3 video miễn phí (còn 1 video)' kèm nút bấm 'Mở rộng không giới hạn'.",
+            "dont": "Đột ngột khóa quyền upload video và hiện popup chặn ngang màn hình: 'Lỗi: Vượt quá dung lượng cho phép. Hãy liên hệ bộ phận bán hàng'."
           },
           {
             "id": 9,
             "title": "Các UI element (button, input, search...) cần có style phân biệt rõ các trạng thái (hover, active, focus, disabled...).",
             "desc": "",
-            "why": "Thiếu phản hồi trực quan khi di chuột hoặc bấm phím làm user tưởng phần tử bị liệt hoặc không click được.",
+            "why": "Trên màn hình điện thoại, khi cuộn trang xem chi tiết sản phẩm dài ngoằng, nếu nút 'Thêm vào giỏ' biến mất khỏi tầm mắt, user sẽ lười cuộn ngược lên đầu và dễ thoát trang.",
             "how": [
-              "Khai báo đầy đủ token màu cho 5 trạng thái: Default, Hover, Active (Pressed), Focus, Disabled.",
-              "Thêm viền focus ring rõ nét khi điều hướng bằng phím Tab để chuẩn tiếp cận WCAG.",
-              "Tránh dùng con trỏ chuột pointer cho các nút đang ở trạng thái disabled (dùng cursor: not-allowed)."
+              "Bài học Sport Chek & Tommy Hilfiger: Thiết kế nút CTA 'Thêm vào giỏ' dạng dính đáy màn hình (Sticky Bottom CTA) trên mobile khi user cuộn qua nút gốc.",
+              "Thể hiện rõ trạng thái đã thêm vào giỏ (đổi màu nút, hiện icon tích xanh và số lượng giỏ hàng nhảy số tức thì).",
+              "Nếu hết size hoặc hết hàng, chuyển nút sang trạng thái Disabled kèm nhãn 'Hết hàng - Bấm để nhận thông báo'."
             ],
-            "do": "Nút bấm sáng lên khi hover, chìm xuống nhẹ khi bấm chuột (active) và có viền sáng 2px khi điều hướng bằng bàn phím (focus).",
-            "dont": "Nút bấm không đổi màu khi rê chuột hay nhấn phím, giao diện trơ như ảnh tĩnh."
+            "do": "Khi cuộn xuống đọc đánh giá trên mobile, thanh bar dưới cùng ghim cố định nút 'Thêm vào giỏ - 450.000đ' kèm chọn size nhanh.",
+            "dont": "Bắt user phải cuộn mỏi tay qua 5 màn hình mô tả để tìm lại nút mua hàng ở tận đầu trang."
           },
           {
             "id": 10,
@@ -180,14 +180,14 @@ const HEURISTIC_DATA = {
             "id": 14,
             "title": "Hiển thị rõ trạng thái của icon (ví dụ: đã chọn, chưa chọn, bị khóa...).",
             "desc": "",
-            "why": "Icon không có trạng thái khác biệt khiến user không biết tính năng đó đang bật hay tắt, đang khóa hay dùng được.",
+            "why": "Khách hàng muốn mua giày dép/quần áo thường muốn thử trực tiếp tại cửa hàng. Thiếu thông tin tồn kho thực tế sẽ khiến họ không dám đến cửa hàng hoặc rời bỏ website.",
             "how": [
-              "Dùng icon Filled (tô đặc) hoặc đổi màu rõ rệt khi icon ở trạng thái active (ví dụ: icon tim yêu thích đổi sang đỏ đặc).",
-              "Thêm icon ổ khóa nhỏ hoặc giảm độ mờ (opacity: 0.4) cho các tính năng chưa mở khóa hoặc tài khoản bị giới hạn quyền.",
-              "Bắt buộc có tooltip giải thích ý nghĩa khi rê chuột vào icon."
+              "Bài học Clarks: Tích hợp công cụ kiểm tra tồn kho tại cửa hàng (Click & Collect Live Stock Indicator) theo mã bưu chính hoặc định vị GPS ngay trên trang chi tiết sản phẩm.",
+              "Dùng icon chấm màu trực quan: Xanh lá (Còn size tại 3 cửa hàng gần bạn), Vàng (Chỉ còn 1 đôi), Đỏ (Hết hàng tại khu vực này).",
+              "Cho phép khách bấm 'Giữ hàng tại cửa hàng 24h' để đến thử trực tiếp mà không bắt buộc thanh toán online trước."
             ],
-            "do": "Icon bookmark: viền rỗng khi chưa lưu -> chuyển sang tô kín màu vàng khi đã lưu bài viết.",
-            "dont": "Icon chuông thông báo có tin mới và không có tin mới đều trông y hệt nhau, không có chấm đỏ hay số đếm."
+            "do": "Cạnh nút chọn size: Icon định vị kèm chữ: '🟢 Có sẵn size 41 tại Cửa hàng Clarks Vincom Đồng Khởi (Cách bạn 2km) - Giữ hàng miễn phí'.",
+            "dont": "Chỉ có nút 'Mua online giao tận nhà', khách muốn biết cửa hàng gần nhất còn hàng không thì phải tự gọi điện hỏi từng shop."
           },
           {
             "id": 15,
@@ -277,14 +277,14 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Thiết kế hệ thống phù hợp với thói quen và trải nghiệm thực tế ngoài đời của user.",
             "desc": "",
-            "why": "Mỗi lần mở app đều bắt user tìm kiếm lại từ đầu các mục quen thuộc làm tốn thời gian và giảm độ gắn kết với sản phẩm.",
+            "why": "Bắt khách hàng tự đo đạc các thông số kỹ thuật phức tạp bằng thước dây sẽ khiến họ lúng túng, sợ mua nhầm size và từ bỏ giỏ hàng.",
             "how": [
-              "Thao tác thiết kế cụ thể: Thiết kế hệ thống phù hợp với thói quen và trải nghiệm thực tế ngoài đời của user..",
-              "Hiển thị danh sách 3-5 tác vụ hoặc tài liệu mở gần đây nhất ngay trên Dashboard trang chủ.",
-              "Cho phép gắn sao (Favorite/Bookmark) các báo cáo hay dùng để truy cập nhanh bằng 1 click."
+              "Bài học T.M. Lewin: Thay bảng số đo centimet (vòng cổ, vòng ngực, dài tay) bằng công cụ 'Fit Finder' hỏi vóc dáng tự nhiên (Chiều cao, cân nặng, dáng người: Ôm sát hay Thoải mái).",
+              "Đưa ra gợi ý chuẩn xác theo form dáng thực tế ngoài đời thay vì bảng số liệu khô khan.",
+              "Ghi rõ chính sách đổi size miễn phí tận nhà ngay cạnh ô chọn size để xóa tan nỗi sợ mặc không vừa."
             ],
-            "do": "Trang chủ hiển thị mục 'Mở gần đây': hiện sẵn 3 dự án user vừa chỉnh sửa chiều hôm qua.",
-            "dont": "Mỗi sáng vào làm việc đều phải bấm qua 5 tầng menu con để tìm lại đúng file bảng tính hôm qua đang làm dở."
+            "do": "Widget gợi ý: 'Bạn cao 1m72, nặng 68kg? 85% người có vóc dáng như bạn chọn Size L (Slim Fit) vừa vặn hoàn hảo'.",
+            "dont": "Bắt khách hàng phải mở một bảng tra cứu PDF chi tiết từng milimet vòng nách và vòng bắp tay."
           },
           {
             "id": 2,
@@ -303,27 +303,27 @@ const HEURISTIC_DATA = {
             "id": 3,
             "title": "Các thành phần UI và chỉ dẫn tương tác phải dễ hiểu, đúng ý nghĩa (ví dụ: kính lúp cho tìm kiếm).",
             "desc": "",
-            "why": "Dùng icon tự chế kỳ dị hoặc thiếu nhãn giải thích khiến user đoán mò tính năng, bấm nhầm nút hoặc bỏ qua công cụ quan trọng.",
+            "why": "Các màn hình tương tác công cộng (kiosk, iPad tại showroom) nếu thiết kế phẳng lì như poster in ấn sẽ khiến khách hàng đi ngang qua mà không biết là có thể chạm vào để thao tác.",
             "how": [
-              "Thao tác thiết kế cụ thể: Các thành phần UI và chỉ dẫn tương tác phải dễ hiểu, đúng ý nghĩa (ví dụ: kính lúp cho tìm kiếm)..",
-              "Chỉ dùng icon chuẩn quốc tế (kính lúp cho Tìm kiếm, bánh răng cho Cài đặt, giỏ hàng cho Mua sắm).",
-              "Kèm theo nhãn chữ (label) bên dưới hoặc cạnh icon trừ khi icon đó đã quá phổ biến toàn cầu."
+              "Bài học Tommy Hilfiger: Bổ sung các dấu hiệu nhận biết cảm ứng (Affordance Signifiers) rõ ràng: icon bàn tay chạm, vòng tròn gợn sóng (ripple effect) và lời kêu gọi trực diện.",
+              "Viết lời dẫn hành động cụ thể: 'Chạm vào màn hình để tra cứu toàn bộ size, màu sắc và phối đồ gợi ý'.",
+              "Sau 60 giây không có người dùng, tự động chạy video mô phỏng ngón tay đang lướt chọn áo để khách hàng đi qua nhận biết ngay tính năng tương tác."
             ],
-            "do": "Icon giỏ hàng có số đếm badge đỏ '3' bên góc trên và đổi sang màu đậm khi đang mở giỏ.",
-            "dont": "Dùng icon hình tia chớp cho tính năng tìm kiếm nhanh làm user tưởng là nút nạp năng lượng hay tăng tốc."
+            "do": "Trên màn hình kiosk tại cửa hàng: Nút tròn lớn có hiệu ứng nhịp thở nhẹ nhàng kèm dòng chữ: '👉 Chạm vào đây để tìm size áo của bạn'.",
+            "dont": "Màn hình kỹ thuật số chỉ chiếu ảnh lookbook tĩnh không có nút bấm, khách hàng tưởng là màn hình TV quảng cáo nên không ai chạm vào."
           },
           {
             "id": 4,
             "title": "Dùng ngôn ngữ tự nhiên, từ ngữ quen thuộc với user thay vì thuật ngữ kỹ thuật khó hiểu.",
             "desc": "",
-            "why": "Dùng biệt ngữ lập trình hoặc mã code nội bộ khiến user hoang mang, cảm giác app xa cách và không biết cần thao tác gì tiếp theo.",
+            "why": "Dùng ngôn ngữ tự ca ngợi bản thân doanh nghiệp trên thanh điều hướng sẽ khiến khách hàng thờ ơ vì họ chỉ quan tâm hệ thống giải quyết được gì cho bài toán của họ.",
             "how": [
-              "Thao tác thiết kế cụ thể: Dùng ngôn ngữ tự nhiên, từ ngữ quen thuộc với user thay vì thuật ngữ kỹ thuật khó hiểu..",
-              "Dùng ngôn từ đời thường mà khách hàng thực tế hay nói chuyện với nhau khi giao dịch.",
-              "Cấm tiệt các từ code như NullPointer, QueryException, 404, Payload trong giao diện người dùng."
+              "Bài học Envoy: Đổi nhãn menu từ 'Tại sao chọn Envoy' (Why Envoy) thành 'Giải pháp' (Solutions) phân theo quy mô doanh nghiệp và nghiệp vụ thực tế.",
+              "Bỏ các thuật ngữ kỹ thuật nội bộ; gọi tên tính năng bằng chính từ ngữ mà khách hàng dùng khi tìm kiếm trên Google.",
+              "Kiểm tra ngôn từ thực tế qua phỏng vấn khách hàng hoặc dữ liệu tìm kiếm nội bộ để chuẩn hóa nhãn."
             ],
-            "do": "Thông báo: 'Không tìm thấy đơn hàng này. Bạn kiểm tra lại mã vận đơn xem có gõ nhầm không nhé!'.",
-            "dont": "Hiện popup: 'Exception at Module_Billing.dll with status code 0x80004005'."
+            "do": "Menu điều hướng: 'Giải pháp đón khách' | 'Quản lý phòng họp' | 'Kiểm soát ra vào'.",
+            "dont": "Menu điều hướng để các mục chung chung và tự khen: 'Văn hóa của chúng tôi' | 'Tại sao chúng tôi vượt trội'."
           },
           {
             "id": 5,
@@ -394,27 +394,27 @@ const HEURISTIC_DATA = {
             "id": 10,
             "title": "Các tính năng và hành động cần hiển thị phù hợp theo ngữ cảnh (ví dụ: nút Save bị disable nếu không có thay đổi).",
             "desc": "",
-            "why": "Không đáp ứng chuẩn yêu cầu 'Các tính năng và hành động cần hiển thị phù hợp theo ngữ cảnh (ví dụ: nút Save bị disable nếu không có thay đổi).' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+            "why": "Ép khách hàng thực hiện một cam kết nặng nề khi họ mới chỉ đang ở giai đoạn tìm hiểu ban đầu sẽ tạo ra phản ứng phòng vệ và làm họ rời bỏ trang web.",
             "how": [
-              "Thiết kế hiển thị trực quan và dễ tiếp cận cho: các tính năng và hành động cần hiển thị phù hợp theo ngữ cảnh (ví dụ: nút save bị disable nếu không có thay đổi)..",
-              "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
-              "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+              "Bài học Toyota (Inchcape): Không ép nút 'Đặt lịch lái thử ngay' khi khách vừa vào xem xe; thay bằng CTA mềm (Soft CTA) như 'Dự toán chi phí lăn bánh' hoặc 'Định giá xe cũ đổi xe mới'.",
+              "Thu thập thông tin khách hàng qua các công cụ tính toán hữu ích trước, sau đó mới gợi ý bước trải nghiệm thực tế.",
+              "Giữ nguyên phễu chuyển đổi bậc thang: Khám phá -> Ước tính chi phí -> Tư vấn chuyên sâu -> Đặt lịch lái thử."
             ],
-            "do": "Giao diện xử lý rõ ràng yêu cầu: 'Các tính năng và hành động cần hiển thị phù hợp theo ngữ cảnh (ví dụ: nút Save bị disable nếu không có thay đổi).', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
-            "dont": "Thực hiện qua loa tiêu chí 'Các tính năng và hành động cần hiển thị phù hợp theo ngữ cảnh (ví dụ: nút Save bị disable nếu không có thay đổi).', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+            "do": "Nút chính cạnh bảng giá xe: 'Dự toán bảng tính trả góp hàng tháng' (chỉ cần chọn số năm và số tiền trả trước để xem kết quả).",
+            "dont": "Chặn màn hình bắt điền họ tên, số điện thoại, CCCD để 'Đăng ký lái thử tại showroom' ngay khi vừa bấm vào xem hình ảnh xe."
           },
           {
             "id": 11,
             "title": "Nội dung (copywriting) dễ hiểu, lịch sự, tránh dùng từ viết tắt, từ lóng kỹ thuật nếu không giải thích.",
             "desc": "",
-            "why": "Dùng biệt ngữ lập trình hoặc mã code nội bộ khiến user hoang mang, cảm giác app xa cách và không biết cần thao tác gì tiếp theo.",
+            "why": "Dựng paywall chặn cứng bằng giọng điệu mệnh lệnh hành chính ('Bạn đã hết lượt đọc miễn phí, hãy trả tiền') gây bức xúc và khiến độc giả quay lưng tìm nguồn đọc khác.",
             "how": [
-              "Thao tác thiết kế cụ thể: Nội dung (copywriting) dễ hiểu, lịch sự, tránh dùng từ viết tắt, từ lóng kỹ thuật nếu không giải thích..",
-              "Dùng ngôn từ đời thường mà khách hàng thực tế hay nói chuyện với nhau khi giao dịch.",
-              "Cấm tiệt các từ code như NullPointer, QueryException, 404, Payload trong giao diện người dùng."
+              "Bài học The Guardian: Thay paywall chặn cứng bằng thông điệp tâm thư chân thành từ ban biên tập ở cuối bài viết, giải thích lý do tài chính để duy trì báo chí độc lập.",
+              "Cung cấp các mức đóng góp tự nguyện rõ ràng theo tháng hoặc một lần (£5, £10, £20) thay vì bắt buộc ký hợp đồng dài hạn.",
+              "Minh bạch cụ thể số tiền đóng góp được dùng vào việc gì (trả nhuận bút phóng viên chiến trường, điều tra độc lập)."
             ],
-            "do": "Thông báo: 'Không tìm thấy đơn hàng này. Bạn kiểm tra lại mã vận đơn xem có gõ nhầm không nhé!'.",
-            "dont": "Hiện popup: 'Exception at Module_Billing.dll with status code 0x80004005'."
+            "do": "Hộp kêu gọi cuối bài báo: 'Chúng tôi không dùng paywall để mọi người đều đọc được tin tức. Nếu bài viết này hữu ích, bạn có thể ủng hộ 50.000đ để chúng tôi tiếp tục điều tra độc lập'.",
+            "dont": "Đang đọc bài thì màn hình tối sầm lại, hiện popup khóa nội dung: 'NỘI DUNG ĐÃ BỊ KHÓA. ĐĂNG KÝ GÓI NĂM 1.200.000Đ ĐỂ ĐỌC TIẾP'."
           },
           {
             "id": 12,
@@ -459,14 +459,14 @@ const HEURISTIC_DATA = {
             "id": 15,
             "title": "Từ ngữ trong thông báo hành động phải khớp chính xác với hành động thực tế cần làm.",
             "desc": "",
-            "why": "Không đáp ứng chuẩn yêu cầu 'Từ ngữ trong thông báo hành động phải khớp chính xác với hành động thực tế cần làm.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+            "why": "Từ ngữ trên nút bấm mang tính ràng buộc tài chính quá mạnh sẽ làm dấy lên nỗi sợ bị trừ tiền ngay lập tức khi khách hàng chỉ muốn xem chi tiết điều khoản.",
             "how": [
-              "Thiết kế hiển thị trực quan và dễ tiếp cận cho: từ ngữ trong thông báo hành động phải khớp chính xác với hành động thực tế cần làm..",
-              "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
-              "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+              "Bài học Direct Energy: Đổi chữ trên nút từ 'Đặt mua ngay' (Order Now) thành 'Chọn gói này' (Select Plan) hoặc 'Xem chi tiết gói'.",
+              "Giải tỏa nỗi sợ bị trừ tiền bằng dòng ghi chú nhỏ ngay dưới nút: 'Bạn chưa bị trừ tiền ở bước này'.",
+              "Đảm bảo nhãn nút phản ánh đúng 100% bước tiếp theo: nếu bấm vào chỉ dẫn sang trang điền địa chỉ thì không được ghi chữ 'Thanh toán'."
             ],
-            "do": "Giao diện xử lý rõ ràng yêu cầu: 'Từ ngữ trong thông báo hành động phải khớp chính xác với hành động thực tế cần làm.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
-            "dont": "Thực hiện qua loa tiêu chí 'Từ ngữ trong thông báo hành động phải khớp chính xác với hành động thực tế cần làm.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+            "do": "Nút bấm: 'Chọn gói cước' kèm microcopy nhỏ phía dưới: 'Xem lại hợp đồng và điều khoản ở bước tiếp theo'.",
+            "dont": "Nút bấm: 'Thanh toán ngay' trong khi sau đó vẫn còn 3 bước chọn hình thức vận chuyển và nhập mã giảm giá."
           },
           {
             "id": 16,
@@ -569,14 +569,14 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Cho phép user dễ dàng truy cập và xem thông tin cá nhân của họ.",
             "desc": "",
-            "why": "Không đáp ứng chuẩn yêu cầu 'Cho phép user dễ dàng truy cập và xem thông tin cá nhân của họ.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+            "why": "Mỗi lần muốn thêm một món phụ trợ nhỏ (kem cạo râu, tất, pin) mà bắt khách hàng quay lại trang sản phẩm rồi chờ tải lại trang sẽ làm đứt mạch mua và giảm giá trị đơn hàng.",
             "how": [
-              "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cho phép user dễ dàng truy cập và xem thông tin cá nhân của họ..",
-              "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
-              "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+              "Bài học Dollar Shave Club: Thiết kế ngăn kéo giỏ hàng trượt thông minh (Slide-out Cart Drawer) cho phép thêm sản phẩm phụ trợ với giá ưu đãi chỉ bằng 1-click.",
+              "Không chuyển hướng trang (no page reload) khi khách thêm hoặc bớt sản phẩm trong giỏ hàng.",
+              "Hiển thị nút Undo tức thì ngay trong giỏ hàng nếu khách lỡ tay bấm xóa nhầm một món đồ."
             ],
-            "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cho phép user dễ dàng truy cập và xem thông tin cá nhân của họ.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
-            "dont": "Thực hiện qua loa tiêu chí 'Cho phép user dễ dàng truy cập và xem thông tin cá nhân của họ.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+            "do": "Trong giỏ hàng trượt: Thẻ nhỏ 'Gợi ý thêm: Bọt cạo râu du lịch (+45.000đ)' kèm nút '+ Thêm nhanh'. Bấm vào là giỏ hàng tự động cập nhật ngay lập tức.",
+            "dont": "Muốn mua thêm tuýp kem đánh răng, bắt khách hàng phải bấm quay về trang chủ, tìm kiếm sản phẩm, vào trang chi tiết rồi mới bấm thêm vào giỏ được."
           },
           {
             "id": 2,
@@ -595,14 +595,14 @@ const HEURISTIC_DATA = {
             "id": 3,
             "title": "Cung cấp phản hồi kịp thời (thanh tiến trình, thông báo trạng thái) khi user thực hiện thanh toán.",
             "desc": "",
-            "why": "Tác vụ tải dữ liệu kéo dài mà màn hình đứng đơ khiến user tưởng app bị treo, bấm F5 liên tục làm nghẽn server.",
+            "why": "Trong lúc cân nhắc mua hàng, sự mơ hồ về thời gian nhận hàng là một trong những nguyên nhân hàng đầu khiến khách hàng trì hoãn và không bấm chốt đơn.",
             "how": [
-              "Thao tác thiết kế cụ thể: Cung cấp phản hồi kịp thời (thanh tiến trình, thông báo trạng thái) khi user thực hiện thanh toán..",
-              "Hiện thanh tiến trình có số % cụ thể hoặc thời gian ước tính nếu tác vụ kéo dài trên 5 giây.",
-              "Chuyển nút bấm sang trạng thái loading xoay tròn và disable nút để tránh bị bấm đúp đơn hàng."
+              "Bài học Clarks & Buyagift: Tích hợp đồng hồ đếm ngược chốt đơn thời gian thực: 'Đặt trong 1 giờ 23 phút để nhận hàng vào ngày mai'.",
+              "Minh bạch hóa thời gian giao hàng dự kiến theo khu vực địa lý của khách hàng thay vì ghi chung chung '2-5 ngày làm việc'.",
+              "Hiển thị thanh tiến trình 'Mua thêm 85.000đ để được Freeship' trực tiếp ngay trong giỏ hàng."
             ],
-            "do": "Nút 'Tải file' chuyển sang xoay nhẹ kèm dòng chữ: 'Đang tải lên 75% (còn khoảng 10 giây)'.",
-            "dont": "Màn hình đứng im phăng phắc suốt 20 giây không có tín hiệu gì, user bấm nút liên tục tạo thành 5 đơn trùng."
+            "do": "Bên dưới nút thanh toán: 'Giao hỏa tốc trước 10h sáng mai nếu hoàn tất đặt hàng trong 42 phút tới'.",
+            "dont": "Ghi thông tin vận chuyển mơ hồ: 'Thời gian giao hàng tùy thuộc vào đơn vị vận chuyển đối tác'."
           },
           {
             "id": 4,
@@ -634,14 +634,14 @@ const HEURISTIC_DATA = {
             "id": 6,
             "title": "Cho phép user dừng/hủy các tác vụ đang chạy giữa chừng.",
             "desc": "",
-            "why": "Không đáp ứng chuẩn yêu cầu 'Cho phép user dừng/hủy các tác vụ đang chạy giữa chừng.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+            "why": "Bắt khách hàng cam kết gia hạn định kỳ tự động và giấu nút hủy gói sẽ tạo ra cảm giác bị lừa, dẫn đến khiếu nại bồi hoàn ngân hàng (chargeback) và mất uy tín.",
             "how": [
-              "Thiết kế hiển thị trực quan và dễ tiếp cận cho: cho phép user dừng/hủy các tác vụ đang chạy giữa chừng..",
-              "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
-              "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+              "Bài học Dollar Shave Club: Cung cấp tùy chọn chỉnh chu kỳ nhận hàng linh hoạt (mỗi 1, 2 hoặc 3 tháng) và cho phép bấm 'Bỏ qua đợt này' (Skip this box) dễ dàng.",
+              "Cho phép hủy đăng ký định kỳ trực tiếp bằng 1-click trong trang cá nhân, không bắt buộc gọi điện thoại cho tổng đài.",
+              "Gửi email thông báo nhắc trước 3 ngày khi hệ thống chuẩn bị tự động trừ tiền kỳ tiếp theo."
             ],
-            "do": "Giao diện xử lý rõ ràng yêu cầu: 'Cho phép user dừng/hủy các tác vụ đang chạy giữa chừng.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
-            "dont": "Thực hiện qua loa tiêu chí 'Cho phép user dừng/hủy các tác vụ đang chạy giữa chừng.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+            "do": "Trong quản lý gói hội viên: Nút 'Tạm dừng 1 tháng' và nút 'Hủy gói định kỳ' hiển thị rõ ràng, xác nhận tức thì không rườm rà.",
+            "dont": "Muốn hủy gói gia hạn tự động, bắt khách hàng phải gọi điện lên tổng đài trong giờ hành chính để nghe nhân viên chèo kéo."
           },
           {
             "id": 7,
@@ -809,27 +809,27 @@ const HEURISTIC_DATA = {
             "id": 2,
             "title": "Hệ thống điều hướng (navigation) phải nhất quán, trực quan, ưu tiên cấu trúc menu rộng và nông.",
             "desc": "",
-            "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+            "why": "Nhồi nhét quá nhiều liên kết và từ ngữ nghiệp vụ tài chính lên thanh điều hướng chính sẽ khiến khách hàng mới bị choáng ngợp và không tìm thấy luồng đăng ký.",
             "how": [
-              "Thao tác thiết kế cụ thể: Hệ thống điều hướng (navigation) phải nhất quán, trực quan, ưu tiên cấu trúc menu rộng và nông..",
-              "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
-              "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+              "Bài học EQ Bank: Tối giản thanh Quicklinks trên trang chủ từ 8 mục rườm rà xuống còn 4 tác vụ phổ biến nhất: Chuyển tiền, Mở sổ tiết kiệm, Nạp tiền, Thanh toán hóa đơn.",
+              "Dùng nhãn menu dạng động từ hành động trực tiếp thay vì danh từ khái niệm mơ hồ.",
+              "Đảm bảo thanh điều hướng giữ nguyên vị trí và cấu trúc phân cấp xuyên suốt các phân hệ của ứng dụng ngân hàng."
             ],
-            "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
-            "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+            "do": "Thanh tác vụ nhanh trang chủ: 4 icon rõ ràng: 'Chuyển tiền 24/7' | 'Gửi tiết kiệm lãi cao' | 'Thanh toán hóa đơn' | 'Xem số dư'.",
+            "dont": "Thanh menu bày hàng loạt thuật ngữ hàn lâm: 'Sản phẩm cấu trúc' | 'Tài khoản thanh khoản tích hợp' | 'Biểu phí ủy nhiệm chi'."
           },
           {
             "id": 3,
             "title": "Sắp xếp luồng đi hợp lý, đưa các action quan trọng lên vị trí dễ tương tác nhất.",
             "desc": "",
-            "why": "Không đáp ứng chuẩn yêu cầu 'Sắp xếp luồng đi hợp lý, đưa các action quan trọng lên vị trí dễ tương tác nhất.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+            "why": "Chèn thêm các pop-up, modal khảo sát hoặc bước trung gian không cần thiết giữa danh mục và trang chi tiết sẽ cắt đứt mạch mua sắm của khách hàng.",
             "how": [
-              "Thiết kế hiển thị trực quan và dễ tiếp cận cho: sắp xếp luồng đi hợp lý, đưa các action quan trọng lên vị trí dễ tương tác nhất..",
-              "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
-              "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+              "Bài học Thortful: Cắt bỏ hoàn toàn pop-up trung gian (interstitial modal) khi user click từ trang danh mục (PLP) sang trang sản phẩm (PDP), giúp tăng ngay 25-30% doanh số.",
+              "Giữ luồng chuyển trang mượt mà, đưa khách hàng đi thẳng đến nơi họ có thể xem đầy đủ thông tin và ra quyết định.",
+              "Chỉ dùng modal khi cần cảnh báo rủi ro nghiêm trọng hoặc xác nhận tác vụ không thể đảo ngược."
             ],
-            "do": "Giao diện xử lý rõ ràng yêu cầu: 'Sắp xếp luồng đi hợp lý, đưa các action quan trọng lên vị trí dễ tương tác nhất.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
-            "dont": "Thực hiện qua loa tiêu chí 'Sắp xếp luồng đi hợp lý, đưa các action quan trọng lên vị trí dễ tương tác nhất.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+            "do": "Bấm vào thẻ sản phẩm trên danh sách -> Chuyển thẳng vào trang chi tiết sản phẩm không chèn bất kỳ pop-up nào.",
+            "dont": "Bấm vào sản phẩm thì nhảy ra một modal hỏi 'Bạn có muốn xem nhanh không?', tắt modal lại hỏi tiếp 'Bạn có muốn đăng ký nhận tin không?'."
           },
           {
             "id": 4,
@@ -1153,27 +1153,27 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Thiết lập các ràng buộc (constraints) để chủ động ngăn user nhập sai dữ liệu ngay từ đầu.",
             "desc": "",
-            "why": "Không đáp ứng chuẩn yêu cầu 'Thiết lập các ràng buộc (constraints) để chủ động ngăn user nhập sai dữ liệu ngay từ đầu.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+            "why": "Để khách hàng điền hết một form dài ngoằng rồi mới bấm Submit và hiện cả tá lỗi đỏ sẽ khiến họ nản lòng và tắt tab ngay lập tức.",
             "how": [
-              "Thiết kế hiển thị trực quan và dễ tiếp cận cho: thiết lập các ràng buộc (constraints) để chủ động ngăn user nhập sai dữ liệu ngay từ đầu..",
-              "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
-              "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+              "Bài học Scout24 & EQ Bank: Áp dụng Inline Validation xác thực từng trường ngay khi user vừa rời chuột (onBlur).",
+              "Hiện dấu tích xanh ngay bên cạnh khi thông tin hợp lệ (tạo cảm giác hoàn thành và khích lệ tâm lý).",
+              "Nếu sai định dạng (ví dụ: thiếu @ trong email), chỉ rõ lỗi bằng ngôn từ nhã nhặn ngay dưới ô nhập liệu."
             ],
-            "do": "Giao diện xử lý rõ ràng yêu cầu: 'Thiết lập các ràng buộc (constraints) để chủ động ngăn user nhập sai dữ liệu ngay từ đầu.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
-            "dont": "Thực hiện qua loa tiêu chí 'Thiết lập các ràng buộc (constraints) để chủ động ngăn user nhập sai dữ liệu ngay từ đầu.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+            "do": "Nhập xong mật khẩu có đủ 8 ký tự và chữ số -> Hiện dấu tích xanh nhẹ nhàng; ô số điện thoại tự động format (090) 123-4567.",
+            "dont": "Bấm nút 'Đăng ký tài khoản' thì trang web reload trắng xóa và hiện một dòng chữ đỏ ở tít trên đầu: 'Dữ liệu không hợp lệ'."
           },
           {
             "id": 2,
             "title": "Điền sẵn các giá trị mặc định thông minh, hiển thị ví dụ mẫu trong placeholder và giới hạn độ dài ký tự.",
             "desc": "",
-            "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+            "why": "Để một ô nhập số tiền trống trơn và bắt người dùng tự nghĩ con số sẽ tạo ra sự ngập ngừng (không biết ủng hộ bao nhiêu là vừa) và làm giảm tỷ lệ chuyển đổi.",
             "how": [
-              "Thao tác thiết kế cụ thể: Điền sẵn các giá trị mặc định thông minh, hiển thị ví dụ mẫu trong placeholder và giới hạn độ dài ký tự..",
-              "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
-              "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+              "Bài học Heifer International: Neo giá sẵn 3 mức đóng góp trực quan theo mùa ($20, $50, $100) và chọn sẵn mức ở giữa ($50).",
+              "Gắn mỗi mức tiền với một kết quả đời thực cụ thể: '$20 = 1 đàn gà giống | $50 = 1 con dê sinh sản | $100 = Nguồn nước sạch cho 1 hộ gia đình'.",
+              "Vẫn để ô 'Số tiền khác' ở cuối cho những ai muốn tự nhập con số tùy ý."
             ],
-            "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
-            "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+            "do": "3 nút chọn nhanh số tiền: '[200.000đ - 10 bữa ăn] | [500.000đ (Chọn nhiều nhất) - 1 tủ sách] | [1.000.000đ - Học bổng 1 kỳ]'.",
+            "dont": "Form quyên góp chỉ có một ô input trắng tinh bắt người dùng tự gõ số tiền mà không có bất kỳ con số gợi ý hay ngữ cảnh nào."
           },
           {
             "id": 3,
@@ -1458,14 +1458,14 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Hiển thị các đề xuất cá nhân hóa dựa trên lịch sử hoạt động trước đó của user.",
             "desc": "",
-            "why": "Mỗi lần mở app đều bắt user tìm kiếm lại từ đầu các mục quen thuộc làm tốn thời gian và giảm độ gắn kết với sản phẩm.",
+            "why": "Bắt khách hàng đọc hiểu và so sánh 15 bảng biểu phí dịch vụ với hàng chục điều khoản kỹ thuật sẽ gây tê liệt quyết định và khiến họ thoát trang mà không đăng ký.",
             "how": [
-              "Thao tác thiết kế cụ thể: Hiển thị các đề xuất cá nhân hóa dựa trên lịch sử hoạt động trước đó của user..",
-              "Hiển thị danh sách 3-5 tác vụ hoặc tài liệu mở gần đây nhất ngay trên Dashboard trang chủ.",
-              "Cho phép gắn sao (Favorite/Bookmark) các báo cáo hay dùng để truy cập nhanh bằng 1 click."
+              "Bài học Direct Energy: Xây dựng công cụ chọn gói thông minh 2 bước (Plan Recommendation Wizard): hỏi số người trong nhà và thiết bị sử dụng chính.",
+              "Tự động tính toán mức tiêu thụ ước tính và đề xuất đúng 1 gói cước phù hợp nhất kèm nhãn 'Tối ưu chi phí nhất cho gia đình bạn'.",
+              "Vẫn cung cấp nút 'Xem tất cả 15 gói' cho nhóm khách hàng chuyên gia muốn tự tay đối chiếu chi tiết."
             ],
-            "do": "Trang chủ hiển thị mục 'Mở gần đây': hiện sẵn 3 dự án user vừa chỉnh sửa chiều hôm qua.",
-            "dont": "Mỗi sáng vào làm việc đều phải bấm qua 5 tầng menu con để tìm lại đúng file bảng tính hôm qua đang làm dở."
+            "do": "Hộp chọn nhanh: 'Bạn ở nhà riêng hay chung cư? -> Nhà bạn có mấy người? -> Gợi ý: Gói Cố Định 12 Tháng (Tiết kiệm khoảng 450.000đ/tháng)'.",
+            "dont": "Bày một bảng dữ liệu Excel 15 cột với các chỉ số kWh, phí hòa mạng, hệ số công suất rồi bắt người dùng tự lấy máy tính ra tính."
           },
           {
             "id": 2,
@@ -1484,14 +1484,14 @@ const HEURISTIC_DATA = {
             "id": 3,
             "title": "Sắp xếp menu điều hướng logic theo mô hình tinh thần của user để giảm tải ghi nhớ.",
             "desc": "",
-            "why": "Cấu trúc menu lộn xộn hoặc đặt ở vị trí lạ đời làm user bị lạc, không biết mình đang ở đâu và phải thoát ra ngoài bằng cách nào.",
+            "why": "Bắt khách hàng đăng ký dùng thử nhưng không cho họ thấy giao diện phần mềm bên trong trông như thế nào sẽ tạo ra rào cản nghi ngại về độ khó sử dụng.",
             "how": [
-              "Thao tác thiết kế cụ thể: Sắp xếp menu điều hướng logic theo mô hình tinh thần của user để giảm tải ghi nhớ..",
-              "Đặt thanh điều hướng chính ở vị trí quen thuộc (thanh ngang trên đỉnh hoặc thanh dock dưới đáy app).",
-              "Gắn thanh breadcrumbs cho các trang sâu từ 2 cấp trở lên để user click nhảy ngược về trang cha tức thì."
+              "Bài học FreshBooks: Đặt ảnh chụp màn hình thực tế (authentic UI screenshot) của dashboard quản lý hóa đơn ngay trên trang đăng ký dùng thử.",
+              "Dùng hình ảnh người thật đang làm việc thực tế thay vì hình vẽ minh họa vector trừu tượng.",
+              "Cho phép trải nghiệm bản demo tương tác ngắn (Interactive Product Tour) mà không bắt buộc tạo tài khoản trước."
             ],
-            "do": "Vào mục 'Cài đặt » Tài khoản » Đổi mật khẩu', thanh breadcrumbs cho phép bấm thẳng vào 'Tài khoản' để quay lại.",
-            "dont": "Vào sâu 3 tầng menu con nhưng thanh sidebar không sáng mục nào, không có nút back, user phải bấm reload trang chủ."
+            "do": "Cạnh form đăng ký: Ảnh chụp màn hình thật với chú thích: 'Giao diện tạo hóa đơn gửi khách trong 30 giây, không cần học kế toán'.",
+            "dont": "Trang đăng ký chỉ có một form trống trơn kèm vài hình vẽ vector vô thưởng vô phạt không liên quan đến chức năng sản phẩm."
           },
           {
             "id": 4,
@@ -1620,27 +1620,27 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Dự đoán hành động tiếp theo của user dựa trên lịch sử thao tác gần nhất.",
             "desc": "",
-            "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+            "why": "Bắt khách hàng chọn thêm các món đồ phụ trợ (rượu vang, món tráng miệng) ngay giữa luồng chọn món chính sẽ làm xao nhãng và tăng nguy cơ bỏ dở việc đặt món.",
             "how": [
-              "Thao tác thiết kế cụ thể: Dự đoán hành động tiếp theo của user dựa trên lịch sử thao tác gần nhất..",
-              "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
-              "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+              "Bài học Gousto: Đặt bước gợi ý mua thêm sản phẩm phụ trợ (Gousto Market) ngay trên màn hình xác nhận đơn hàng sau khi món chính đã được lưu an toàn.",
+              "Thu nhỏ thông báo xác nhận thành 'Bước 1: Thực đơn chính đã chốt', dành không gian trang hiển thị 'Bước 2: Chọn thêm đồ uống & tráng miệng giao cùng hộp thực phẩm'.",
+              "Cho phép bấm thêm vào đơn hàng chỉ bằng 1-click mà không cần nhập lại thông tin thẻ thanh toán hay địa chỉ nhận hàng."
             ],
-            "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
-            "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+            "do": "Màn hình hoàn tất đơn: 'Thực đơn tuần của bạn đã được lưu! Bạn có muốn thêm 1 chai vang đỏ nhập khẩu (+180.000đ) giao kèm vào thứ 6 không? [Thêm vào đơn hàng]'.",
+            "dont": "Chèn một pop-up quảng cáo rượu vang chắn giữa màn hình khi người dùng đang bấm chọn công thức nấu ăn, khiến họ bấm nhầm hoặc bực mình tắt app."
           },
           {
             "id": 2,
             "title": "Cung cấp các phím tắt (shortcut), macro hoặc tính năng thiết lập nhanh cho user chuyên nghiệp.",
             "desc": "",
-            "why": "User thao tác nghiệp vụ hàng ngày (kế toán, thu ngân) sẽ rất mỏi tay và chậm tiến độ nếu bắt buộc phải cầm chuột bấm từng ô.",
+            "why": "Với các sản phẩm bán theo kích thước tùy chỉnh, nếu bắt khách hàng điền form yêu cầu báo giá rồi chờ phản hồi thủ công thì họ sẽ sang đối thủ mua ngay.",
             "how": [
-              "Thao tác thiết kế cụ thể: Cung cấp các phím tắt (shortcut), macro hoặc tính năng thiết lập nhanh cho user chuyên nghiệp..",
-              "Hỗ trợ các tổ hợp phím tắt chuẩn: Cmd/Ctrl + S (Lưu), Esc (Đóng modal), Enter (Submit), Phím Tab (Nhảy ô).",
-              "Hiển thị gợi ý phím tắt ngay trong tooltip khi rê chuột qua nút bấm."
+              "Bài học Metals4U: Tích hợp công cụ tính giá tự động theo kích thước thời gian thực (Real-time dynamic price calculator) trực tiếp trên trang sản phẩm.",
+              "Khi khách nhập chiều dài, chiều rộng (mm), hệ thống tính toán ngay lập tức đơn giá, khối lượng và cập nhật nút 'Thêm vào giỏ'.",
+              "Lưu lại các kích thước vừa cắt gần nhất để khách hàng dễ dàng đặt thêm số lượng cho các công trình tiếp theo."
             ],
-            "do": "Trong ô tìm kiếm: Bấm phím '/' là con trỏ tự động nhảy vào ô search, bấm 'Esc' để thoát ra.",
-            "dont": "Không hỗ trợ phím Tab, user gõ xong ô Họ tên phải nhấc tay cầm chuột click sang ô Số điện thoại."
+            "do": "Nhập kích thước: 'Dài 1.500mm x Rộng 200mm' -> Giá nhảy tức thì: '320.000đ (Đã gồm công cắt chuẩn xác)' -> Bấm mua ngay.",
+            "dont": "Bắt khách hàng phải bấm 'Yêu cầu báo giá qua email' rồi chờ nhân viên kinh doanh liên hệ lại sau 24 giờ."
           },
           {
             "id": 3,
@@ -1756,14 +1756,14 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Nhóm thông tin và chức năng liên quan lại với nhau để tránh làm rối mắt.",
             "desc": "",
-            "why": "Nhồi nhét quá nhiều nút bấm và chữ trên một màn hình làm user bị quá tải thông tin, không biết đâu là điểm nhấn quan trọng nhất.",
+            "why": "Bắt người dùng điền một biểu mẫu mở tài khoản dài 18 trường trên một màn hình duy nhất sẽ tạo cảm giác mệt mỏi, quá tải và làm tỷ lệ rớt phễu tăng vọt.",
             "how": [
-              "Thao tác thiết kế cụ thể: Nhóm thông tin và chức năng liên quan lại với nhau để tránh làm rối mắt..",
-              "Áp dụng Progressive Disclosure: Hiện 20% thông tin quan trọng nhất, các phần nâng cao giấu trong accordion.",
-              "Dùng khoảng trắng (padding/margin) hào phóng để các khối thông tin tách biệt nhau có nhịp thở rõ ràng."
+              "Bài học Scout24 & EQ Bank: Chia nhỏ quy trình mở tài khoản thành 3 bước logic: Tạo đăng nhập (Email/Pass) -> Thông tin cá nhân cơ bản -> Xác minh giấy tờ.",
+              "Cắt giảm sạch sẽ các trường câu hỏi khảo sát không bắt buộc (thu nhập dự kiến, sở thích) ra khỏi luồng đăng ký ban đầu.",
+              "Sử dụng đúng kiểu bàn phím số (number keypad) trên điện thoại cho các trường nhập CCCD, mã OTP và số điện thoại."
             ],
-            "do": "Màn hình cài đặt: Mỗi khối tính năng là một card riêng biệt bo góc, có khoảng cách 24px thoáng đãng.",
-            "dont": "Màn hình chi chít 50 dòng chữ nhỏ li ti dính sát nhau không có khoảng trống, nhìn như tờ sớ tra cứu."
+            "do": "Bước 1 mở tài khoản chỉ có 2 trường: Số điện thoại và Mật khẩu. Các thông tin khai báo thuế được chuyển sang bước sau khi đã kích hoạt tài khoản thành công.",
+            "dont": "Màn hình đăng ký bắt điền liền tù tì 18 ô từ Họ tên, Ngày sinh, Quê quán, Nghề nghiệp, Thu nhập, Tình trạng hôn nhân đến Mã bưu chính trên 1 trang web dài ngoằng."
           },
           {
             "id": 2,
@@ -1782,14 +1782,14 @@ const HEURISTIC_DATA = {
             "id": 3,
             "title": "Thiết kế layout tập trung vào luồng công việc chính, thông tin trình bày ngắn gọn, dễ quét (dùng gạch đầu dòng, highlight link).",
             "desc": "",
-            "why": "Nội dung dàn trải thành một khối đặc quánh không phân cấp làm mắt user không có điểm tựa để quét nhanh thông tin.",
+            "why": "Nhồi nhét quá nhiều banner quảng cáo, huy hiệu bảo đảm hay review khách hàng ngay tại bước điền số thẻ thanh toán sẽ làm phân tâm và khiến khách hàng dấy lên nghi ngờ.",
             "how": [
-              "Thao tác thiết kế cụ thể: Thiết kế layout tập trung vào luồng công việc chính, thông tin trình bày ngắn gọn, dễ quét (dùng gạch đầu dòng, highlight link)..",
-              "Gom các trường thông tin có cùng nghiệp vụ vào từng thẻ Card riêng biệt có tiêu đề rõ ràng.",
-              "Sử dụng phân cấp tiêu đề chuẩn (H1 cho tên trang, H2 cho từng nhóm lớn, H3 cho mục con)."
+              "Bài học The Motley Fool: Giữ màn hình thanh toán (checkout page) ở mức độ tối giản tuyệt đối (Distraction-free checkout).",
+              "Loại bỏ menu điều hướng header, footer và các khối review dài dòng ở bước thanh toán để user tập trung 100% vào việc điền thông tin thanh toán.",
+              "Chỉ giữ lại các yếu tố bảo mật cơ bản: Logo cổng thanh toán uy tín và biểu tượng khóa SSL an toàn."
             ],
-            "do": "Trang thanh toán chia làm 3 card riêng: 1. Thông tin giao hàng, 2. Phương thức thanh toán, 3. Tóm tắt đơn hàng.",
-            "dont": "Mọi dòng chữ đều dùng chung một cỡ font 14px đen sì từ trên xuống dưới, không có tiêu đề phân biệt."
+            "do": "Trang thanh toán tối giản: Ẩn toàn bộ menu điều hướng chính, chỉ hiển thị form điền thẻ ngắn gọn kèm tóm tắt đơn hàng bên phải.",
+            "dont": "Nhồi 5 video review của khách hàng và 10 badge chứng nhận lòe loẹt chạy nhấp nháy ngay cạnh ô nhập số thẻ tín dụng."
           },
           {
             "id": 4,
@@ -2067,27 +2067,27 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Cung cấp trợ giúp theo ngữ cảnh (contextual help) ngay tại vị trí tính năng để user không phải rời luồng làm việc.",
             "desc": "",
-            "why": "Gặp sự cố thanh toán hay kẹt quy trình mà không có chỗ hỏi đáp sẽ biến người dùng thành khách hàng giận dữ đòi xóa app.",
+            "why": "Khi đứng trước nút bấm quyết định mua hàng, khách hàng thường nảy sinh những băn khoăn chót (lo ngại về bảo hành, phí ẩn, điều khoản đổi trả).",
             "how": [
-              "Thao tác thiết kế cụ thể: Cung cấp trợ giúp theo ngữ cảnh (contextual help) ngay tại vị trí tính năng để user không phải rời luồng làm việc..",
-              "Đặt icon dấu hỏi (?) hoặc nút Trợ giúp ngay tại chỗ user đang gặp khúc mắc.",
-              "Mở tài liệu hướng dẫn dạng slide panel bên phải để user vừa đọc vừa thao tác tiếp."
+              "Bài học Sport Chek & TaylorMade: Đặt microcopy củng cố niềm tin (Reassurance Value Proposition) ngay sát dưới nút 'Thêm vào giỏ' hoặc 'Đặt hàng'.",
+              "Nêu bật 3 cam kết thiết thực nhất: Đổi trả miễn phí 30 ngày | Bảo hành chính hãng 12 tháng | Miễn phí giao hàng toàn quốc.",
+              "Thêm icon dấu hỏi nhỏ bên cạnh các khoản phí dịch vụ để giải thích ngắn gọn bằng tooltip mà không cần mở trang mới."
             ],
-            "do": "Cạnh ô 'Mã số thuế doanh nghiệp' có icon '?' nhỏ, bấm vào hiện ví dụ hóa đơn thực tế chỉ rõ chỗ lấy mã.",
-            "dont": "Bấm nút Trợ giúp là trang web nhảy sang một website tài liệu hoàn toàn khác, làm mất sạch form đang nhập dở."
+            "do": "Ngay dưới nút 'Thanh toán': Dòng chữ nhỏ kèm icon: '✓ Đổi trả miễn phí trong 30 ngày nếu không ưng ý | ✓ Cam kết bảo mật thông tin'.",
+            "dont": "Để nút thanh toán chơ vơ, khách hàng muốn biết có được đổi hàng không thì phải tự lội xuống tận chân trang tìm link 'Chính sách'."
           },
           {
             "id": 2,
             "title": "Tài liệu hướng dẫn dễ tìm, phân loại theo tác vụ của user và hỗ trợ tìm kiếm từ khóa nhanh chóng.",
             "desc": "",
-            "why": "Tìm kiếm không ra kết quả mà quăng ra màn hình trắng trơn làm user tưởng app không có hàng và bỏ sang sàn khác mua.",
+            "why": "Khách hàng mua các khóa học chuyên môn hoặc sản phẩm giá trị cao thường có nỗi sợ vô hình: 'Liệu mình có đủ trình độ để theo học không?', dẫn đến việc bỏ dở ở trang học phí.",
             "how": [
-              "Thao tác thiết kế cụ thể: Tài liệu hướng dẫn dễ tìm, phân loại theo tác vụ của user và hỗ trợ tìm kiếm từ khóa nhanh chóng..",
-              "Khi không có kết quả, gợi ý các từ khóa gần đúng hoặc hiển thị danh mục sản phẩm phổ biến.",
-              "Hỗ trợ tìm kiếm chịu lỗi chính tả (ví dụ: gõ 'sámung' vẫn tìm được 'Samsung')."
+              "Bài học Precision Nutrition: Cung cấp bài trắc nghiệm nhanh 5 câu (Qualification Quiz) giúp học viên tự đánh giá mức độ phù hợp trước khi xem học phí.",
+              "Sau khi làm xong bài test, hệ thống chỉ rõ: 'Khóa học này thiết kế cho người bắt đầu từ con số 0; bạn hoàn toàn đủ điều kiện tham gia'.",
+              "Đặt video review của các học viên có xuất phát điểm tương tự ngay cạnh bài test để củng cố sự tự tin."
             ],
-            "do": "Hiện thông báo: 'Không tìm thấy áo sơ mi caro đỏ. Bạn thử xem các mẫu áo sơ mi khác bên dưới nhé!' kèm 4 gợi ý.",
-            "dont": "Màn hình trắng xóa kèm chữ đỏ cộc lốc '0 items found' và không có bất kỳ nút nào để quay lại."
+            "do": "Nút phụ cạnh học phí: 'Bạn chưa chắc khóa học này có vừa sức với mình? Làm bài test 2 phút để biết lộ trình phù hợp'.",
+            "dont": "Chỉ phơi bày mức học phí 20.000.000đ kèm danh sách giáo trình lý thuyết nặng nề, khiến người mới sợ hãi rút lui."
           },
           {
             "id": 3,
@@ -2229,14 +2229,14 @@ const HEURISTIC_DATA = {
             "id": 2,
             "title": "Kích thước các nút bấm/điều khiển cảm ứng đủ lớn (tối thiểu 26-37px) và có khoảng cách đệm (padding) tối thiểu 10px.",
             "desc": "",
-            "why": "Nút bấm quá bé hoặc đặt sát sạt nhau trên mobile khiến ngón tay bấm trượt liên tục, gây bực mình và dễ kích hoạt nhầm tính năng.",
+            "why": "Các nút chọn Size quần áo, giày dép trên điện thoại nếu thiết kế quá bé hoặc đặt sát sạt nhau sẽ khiến khách hàng liên tục bấm nhầm sang size bên cạnh, gây ức chế mua nhầm hàng.",
             "how": [
-              "Thao tác thiết kế cụ thể: Kích thước các nút bấm/điều khiển cảm ứng đủ lớn (tối thiểu 26-37px) và có khoảng cách đệm (padding) tối thiểu 10px..",
-              "Thiết kế vùng chạm (touch target) tối thiểu 44x44px cho mọi nút bấm, icon và link trên điện thoại.",
-              "Đặt khoảng cách giữa 2 nút bấm cạnh nhau tối thiểu 10-12px để không bị bấm nhầm nút bên cạnh."
+              "Bài học Sport Chek: Thiết kế vùng chạm (Tap Target Size) cho các ô chọn size tối thiểu 44x44px trên mobile với khoảng cách đệm (gap) tối thiểu 10-12px giữa các ô.",
+              "Khi một size đã hết hàng, gạch chéo mờ ô đó kèm nhãn nhỏ 'Hết hàng' để khách không bấm nhầm vào.",
+              "Phóng to nhẹ (active state feedback) khi ngón tay chạm vào ô size để xác nhận rõ ràng size vừa được chọn."
             ],
-            "do": "Nút 'Đặt hàng' nằm cố định ở đáy màn hình điện thoại với chiều cao 48px, bấm bằng ngón cái cực nhạy.",
-            "dont": "Hai nút 'Chấp nhận' và 'Từ chối' bé tí xíu 18px nằm dính sát vào nhau, bấm ngón tay hay bị trúng nhầm."
+            "do": "Các ô chọn size [S] [M] [L] [XL] là các khối vuông to 48x48px, bấm nhẹ là ăn ngay, viền đổi sang màu đen đậm viền nổi.",
+            "dont": "Các ô chọn size thiết kế li ti như link text (20x20px) xếp dính chùm vào nhau, ngón tay cái bấm một phát dính cả 2 size."
           },
           {
             "id": 3,
@@ -3884,14 +3884,14 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Mọi tương tác của user phải nhận được phản hồi trực quan tức thì từ hệ thống.",
             "desc": "",
-            "why": "Nút bấm không đổi màu khi rê chuột hoặc không có hiệu ứng nhấn chìm làm user phân vân không biết nút có ăn lệnh hay không.",
+            "why": "Khách hàng thường chần chừ bấm mua vì không rõ đơn hàng bao giờ mới được giao đến hoặc liệu họ có kịp nhận hàng trước một sự kiện quan trọng hay không.",
             "how": [
-              "Thao tác thiết kế cụ thể: Mọi tương tác của user phải nhận được phản hồi trực quan tức thì từ hệ thống..",
-              "Khai báo rõ 5 trạng thái cho mọi nút: Default, Hover (sáng lên), Active (nhấn chìm), Focus (viền sáng), Disabled (mờ).",
-              "Nút CTA chính (Primary) phải có màu sắc tương phản nổi bật nhất màn hình để dẫn dắt hành động."
+              "Bài học Buyagift & Clarks: Hiển thị đồng hồ đếm ngược chốt đơn giao hàng trong ngày: 'Đặt trong 1h 24m để nhận hàng vào ngày mai'.",
+              "Cung cấp phản hồi tức thì về tính khả dụng của hàng hóa tại kho gần nhất theo định vị của khách.",
+              "Tự động cập nhật thanh tiến trình giao hàng miễn phí ('Chỉ cần thêm 45.000đ để được Freeship') ngay khi một món đồ được thêm vào giỏ."
             ],
-            "do": "Nút 'Đăng ký ngay' đổi màu đậm hơn khi rê chuột và lún nhẹ xuống 1px khi nhấn phím, tạo cảm giác bấm cơ học rất thật.",
-            "dont": "Nút bấm trơ như một bức ảnh vẽ, rê chuột hay bấm vào không hề có bất kỳ phản hồi đổi màu nào."
+            "do": "Ngay dưới giá sản phẩm: 'Giao hàng hỏa tốc trong ngày mai nếu đặt trước 14:00 (còn 1 giờ 15 phút)'.",
+            "dont": "Chỉ ghi một dòng chữ nhỏ mơ hồ ở chân trang: 'Thời gian giao hàng tiêu chuẩn từ 3-7 ngày'."
           },
           {
             "id": 2,
@@ -4573,14 +4573,14 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Cung cấp nút Undo để dễ dàng sửa chữa các sai sót thao tác.",
             "desc": "",
-            "why": "Thao tác xóa nếu không có đường lui sẽ làm mất vĩnh viễn công sức nhập liệu của user, gây hoảng loạn và tạo ra các khiếu nại gay gắt.",
+            "why": "Nỗi sợ bị trói buộc vào một hợp đồng thanh toán định kỳ dài hạn không thể hủy là rào cản tâm lý lớn nhất khiến khách hàng không dám đăng ký dùng thử.",
             "how": [
-              "Thao tác thiết kế cụ thể: Cung cấp nút Undo để dễ dàng sửa chữa các sai sót thao tác..",
-              "Hiện toast 'Hoàn tác' (Undo) trong 5-7 giây ngay góc màn hình sau khi bấm xóa.",
-              "Chuyển tài liệu vào thùng rác tạm lưu giữ 30 ngày trước khi dọn sạch hoàn toàn."
+              "Bài học Dollar Shave Club: Cung cấp tính năng quản trị gói thành viên linh hoạt: Cho phép đổi tần suất nhận hàng (mỗi 1, 2 hoặc 3 tháng) và nút 'Tạm dừng chu kỳ này' (Skip) 1-click.",
+              "Cam kết rõ ràng không rủi ro: 'Hủy đăng ký bất cứ lúc nào chỉ với 1 click trong trang cài đặt, không cần giải trình lý do'.",
+              "Hoàn tiền tức thì nếu khách hàng vô tình bị trừ tiền mà chưa kịp sử dụng dịch vụ."
             ],
-            "do": "Sau khi xóa chiến dịch: Hiện toast 'Đã chuyển vào thùng rác' kèm nút 'Hoàn tác (5s)'.",
-            "dont": "Bấm nút xóa là database xóa thẳng tay, mất toàn bộ lịch sử không thể nào cứu lại."
+            "do": "Màn hình gói dịch vụ: 'Hủy bất cứ lúc nào chỉ với 1 click. Không cam kết thời hạn. Không phụ phí ẩn'.",
+            "dont": "Giấu nút hủy gói dịch vụ, bắt khách hàng phải gửi email cho bộ phận chăm sóc khách hàng và chờ phản hồi sau 3-5 ngày làm việc."
           },
           {
             "id": 2,
@@ -4740,14 +4740,14 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Ưu tiên hiển thị các phần tử then chốt trước, các tùy chọn nâng cao nên được ẩn đi.",
             "desc": "",
-            "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+            "why": "Nhồi nhét quá nhiều banner quảng cáo, đánh giá hoặc menu điều hướng rườm rà tại bước thanh toán sẽ làm người dùng phân tâm và dễ bỏ dở thao tác nhập thông tin thẻ.",
             "how": [
-              "Thao tác thiết kế cụ thể: Ưu tiên hiển thị các phần tử then chốt trước, các tùy chọn nâng cao nên được ẩn đi..",
-              "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
-              "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+              "Bài học The Motley Fool: Thiết kế quy trình thanh toán không xao nhãng (Distraction-free checkout).",
+              "Ẩn toàn bộ menu điều hướng chính, thanh tìm kiếm và các khối nội dung không liên quan tại trang thanh toán.",
+              "Tránh nhồi nhét quá nhiều đánh giá hay huy hiệu lòe loẹt tại bước nhập thông tin thẻ; chỉ giữ lại chứng nhận bảo mật SSL và cổng thanh toán uy tín."
             ],
-            "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
-            "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+            "do": "Giao diện thanh toán tinh gọn: Chỉ bao gồm cột nhập thông tin nhận hàng/thanh toán bên trái và bảng tóm tắt đơn hàng ngắn gọn bên phải.",
+            "dont": "Đặt các banner khuyến mãi của sản phẩm khác hoặc pop-up chat tự động bật lên che mất ô nhập số thẻ tín dụng."
           },
           {
             "id": 2,
@@ -5068,14 +5068,14 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Phản hồi trực quan hoặc âm thanh tức thì ngay khi user thực hiện thao tác.",
             "desc": "",
-            "why": "Nút bấm không đổi màu khi rê chuột hoặc không có hiệu ứng nhấn chìm làm user phân vân không biết nút có ăn lệnh hay không.",
+            "why": "Nếu không có phản hồi rõ ràng về tình trạng đơn hàng và thời gian xử lý, khách hàng sẽ lo lắng tiền đã bị trừ mà hệ thống không ghi nhận giao dịch.",
             "how": [
-              "Thao tác thiết kế cụ thể: Phản hồi trực quan hoặc âm thanh tức thì ngay khi user thực hiện thao tác..",
-              "Khai báo rõ 5 trạng thái cho mọi nút: Default, Hover (sáng lên), Active (nhấn chìm), Focus (viền sáng), Disabled (mờ).",
-              "Nút CTA chính (Primary) phải có màu sắc tương phản nổi bật nhất màn hình để dẫn dắt hành động."
+              "Bài học Clarks: Cập nhật phản hồi liên tục về tùy chọn vận chuyển và tiến độ đơn hàng theo thời gian thực.",
+              "Bắn thông báo (toast notification) và cập nhật số lượng icon giỏ hàng ngay lập tức khi bấm 'Thêm vào giỏ'.",
+              "Cung cấp trang theo dõi đơn hàng với các trạng thái trực quan: Đã tiếp nhận -> Đang đóng gói -> Đang giao hàng."
             ],
-            "do": "Nút 'Đăng ký ngay' đổi màu đậm hơn khi rê chuột và lún nhẹ xuống 1px khi nhấn phím, tạo cảm giác bấm cơ học rất thật.",
-            "dont": "Nút bấm trơ như một bức ảnh vẽ, rê chuột hay bấm vào không hề có bất kỳ phản hồi đổi màu nào."
+            "do": "Sau khi bấm mua: Nút chuyển sang trạng thái tích xanh kèm thông báo: 'Đã thêm vào giỏ! Mã đơn #8912 đang được chuẩn bị'.",
+            "dont": "Bấm 'Thêm vào giỏ' mà màn hình không có bất kỳ phản hồi nào, khiến khách hàng phải click 4-5 lần tạo thành đơn trùng."
           },
           {
             "id": 2,
@@ -5178,14 +5178,14 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Thông báo rõ ràng cho user khi họ đã hoàn thành xong một task.",
             "desc": "",
-            "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+            "why": "Khi hoàn thành một quy trình phức tạp (đăng ký khóa học, mua hàng), nếu không có bước chốt luồng (closure) dứt khoát, người dùng sẽ băn khoăn không biết quy trình đã xong chưa.",
             "how": [
-              "Thao tác thiết kế cụ thể: Thông báo rõ ràng cho user khi họ đã hoàn thành xong một task..",
-              "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
-              "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+              "Bài học Unicef & Kaplan: Thiết kế màn hình xác nhận hoàn tất quy trình rõ ràng, minh bạch với thông điệp chúc mừng và hướng dẫn các bước tiếp theo.",
+              "Gửi email xác nhận kèm hóa đơn điện tử ngay trong vòng 60 giây sau khi đơn hàng thành công.",
+              "Cung cấp nút 'Quay lại trang quản lý' hoặc 'Bắt đầu sử dụng ngay' để khách hàng tiếp tục hành trình."
             ],
-            "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
-            "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+            "do": "Màn hình chúc mừng: 'Chúc mừng bạn đã hoàn tất đăng ký! Thông tin tài khoản đã được gửi đến email của bạn. Bấm để vào học ngay'.",
+            "dont": "Xử lý form xong thì hệ thống tự động tải lại form trống trơn mà không có bất kỳ thông báo xác nhận đã hoàn tất nào."
           },
           {
             "id": 2,
@@ -5398,14 +5398,14 @@ const HEURISTIC_DATA = {
             "id": 1,
             "title": "Cho phép dễ dàng Undo (hoàn tác) hoặc Redo hành động vừa thực hiện.",
             "desc": "",
-            "why": "Thao tác xóa nếu không có đường lui sẽ làm mất vĩnh viễn công sức nhập liệu của user, gây hoảng loạn và tạo ra các khiếu nại gay gắt.",
+            "why": "Khách hàng rất sợ bấm nhầm hoặc thao tác sai mà không có cơ hội sửa lại, đặc biệt là trong các quy trình thanh toán hoặc quản lý hợp đồng định kỳ.",
             "how": [
-              "Thao tác thiết kế cụ thể: Cho phép dễ dàng Undo (hoàn tác) hoặc Redo hành động vừa thực hiện..",
-              "Hiện toast 'Hoàn tác' (Undo) trong 5-7 giây ngay góc màn hình sau khi bấm xóa.",
-              "Chuyển tài liệu vào thùng rác tạm lưu giữ 30 ngày trước khi dọn sạch hoàn toàn."
+              "Bài học Dollar Shave Club: Cung cấp tính năng Undo hoặc cho phép tùy chỉnh/tạm dừng gói dịch vụ định kỳ bất kỳ lúc nào.",
+              "Cho phép khách hàng chỉnh sửa địa chỉ giao hàng hoặc số điện thoại trong vòng 30 phút sau khi đặt hàng mà không cần hủy đơn.",
+              "Cung cấp bản dùng thử miễn phí hoặc chính sách hoàn tiền 100% trong 30 ngày đầu tiên."
             ],
-            "do": "Sau khi xóa chiến dịch: Hiện toast 'Đã chuyển vào thùng rác' kèm nút 'Hoàn tác (5s)'.",
-            "dont": "Bấm nút xóa là database xóa thẳng tay, mất toàn bộ lịch sử không thể nào cứu lại."
+            "do": "Trong email xác nhận đơn hàng: 'Bạn cần đổi địa chỉ giao hàng? Bấm vào đây để chỉnh sửa trong vòng 30 phút tới'.",
+            "dont": "Đơn hàng vừa đặt xong bị khóa cứng, nếu nhập nhầm số nhà thì bắt buộc phải hủy toàn bộ đơn và đặt lại từ đầu."
           },
           {
             "id": 2,

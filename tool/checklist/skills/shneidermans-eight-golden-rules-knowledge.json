@@ -78,14 +78,14 @@
         "id": 1,
         "title": "Mọi tương tác của user phải nhận được phản hồi trực quan tức thì từ hệ thống.",
         "desc": "",
-        "why": "Nút bấm không đổi màu khi rê chuột hoặc không có hiệu ứng nhấn chìm làm user phân vân không biết nút có ăn lệnh hay không.",
+        "why": "Khách hàng thường chần chừ bấm mua vì không rõ đơn hàng bao giờ mới được giao đến hoặc liệu họ có kịp nhận hàng trước một sự kiện quan trọng hay không.",
         "how": [
-          "Thao tác thiết kế cụ thể: Mọi tương tác của user phải nhận được phản hồi trực quan tức thì từ hệ thống..",
-          "Khai báo rõ 5 trạng thái cho mọi nút: Default, Hover (sáng lên), Active (nhấn chìm), Focus (viền sáng), Disabled (mờ).",
-          "Nút CTA chính (Primary) phải có màu sắc tương phản nổi bật nhất màn hình để dẫn dắt hành động."
+          "Bài học Buyagift & Clarks: Hiển thị đồng hồ đếm ngược chốt đơn giao hàng trong ngày: 'Đặt trong 1h 24m để nhận hàng vào ngày mai'.",
+          "Cung cấp phản hồi tức thì về tính khả dụng của hàng hóa tại kho gần nhất theo định vị của khách.",
+          "Tự động cập nhật thanh tiến trình giao hàng miễn phí ('Chỉ cần thêm 45.000đ để được Freeship') ngay khi một món đồ được thêm vào giỏ."
         ],
-        "do": "Nút 'Đăng ký ngay' đổi màu đậm hơn khi rê chuột và lún nhẹ xuống 1px khi nhấn phím, tạo cảm giác bấm cơ học rất thật.",
-        "dont": "Nút bấm trơ như một bức ảnh vẽ, rê chuột hay bấm vào không hề có bất kỳ phản hồi đổi màu nào."
+        "do": "Ngay dưới giá sản phẩm: 'Giao hàng hỏa tốc trong ngày mai nếu đặt trước 14:00 (còn 1 giờ 15 phút)'.",
+        "dont": "Chỉ ghi một dòng chữ nhỏ mơ hồ ở chân trang: 'Thời gian giao hàng tiêu chuẩn từ 3-7 ngày'."
       },
       {
         "id": 2,
@@ -767,14 +767,14 @@
         "id": 1,
         "title": "Cung cấp nút Undo để dễ dàng sửa chữa các sai sót thao tác.",
         "desc": "",
-        "why": "Thao tác xóa nếu không có đường lui sẽ làm mất vĩnh viễn công sức nhập liệu của user, gây hoảng loạn và tạo ra các khiếu nại gay gắt.",
+        "why": "Nỗi sợ bị trói buộc vào một hợp đồng thanh toán định kỳ dài hạn không thể hủy là rào cản tâm lý lớn nhất khiến khách hàng không dám đăng ký dùng thử.",
         "how": [
-          "Thao tác thiết kế cụ thể: Cung cấp nút Undo để dễ dàng sửa chữa các sai sót thao tác..",
-          "Hiện toast 'Hoàn tác' (Undo) trong 5-7 giây ngay góc màn hình sau khi bấm xóa.",
-          "Chuyển tài liệu vào thùng rác tạm lưu giữ 30 ngày trước khi dọn sạch hoàn toàn."
+          "Bài học Dollar Shave Club: Cung cấp tính năng quản trị gói thành viên linh hoạt: Cho phép đổi tần suất nhận hàng (mỗi 1, 2 hoặc 3 tháng) và nút 'Tạm dừng chu kỳ này' (Skip) 1-click.",
+          "Cam kết rõ ràng không rủi ro: 'Hủy đăng ký bất cứ lúc nào chỉ với 1 click trong trang cài đặt, không cần giải trình lý do'.",
+          "Hoàn tiền tức thì nếu khách hàng vô tình bị trừ tiền mà chưa kịp sử dụng dịch vụ."
         ],
-        "do": "Sau khi xóa chiến dịch: Hiện toast 'Đã chuyển vào thùng rác' kèm nút 'Hoàn tác (5s)'.",
-        "dont": "Bấm nút xóa là database xóa thẳng tay, mất toàn bộ lịch sử không thể nào cứu lại."
+        "do": "Màn hình gói dịch vụ: 'Hủy bất cứ lúc nào chỉ với 1 click. Không cam kết thời hạn. Không phụ phí ẩn'.",
+        "dont": "Giấu nút hủy gói dịch vụ, bắt khách hàng phải gửi email cho bộ phận chăm sóc khách hàng và chờ phản hồi sau 3-5 ngày làm việc."
       },
       {
         "id": 2,
@@ -934,14 +934,14 @@
         "id": 1,
         "title": "Ưu tiên hiển thị các phần tử then chốt trước, các tùy chọn nâng cao nên được ẩn đi.",
         "desc": "",
-        "why": "Không đánh dấu trường bắt buộc khiến user điền thiếu rồi bị chặn submit, gây mất thời gian và ức chế tâm lý.",
+        "why": "Nhồi nhét quá nhiều banner quảng cáo, đánh giá hoặc menu điều hướng rườm rà tại bước thanh toán sẽ làm người dùng phân tâm và dễ bỏ dở thao tác nhập thông tin thẻ.",
         "how": [
-          "Thao tác thiết kế cụ thể: Ưu tiên hiển thị các phần tử then chốt trước, các tùy chọn nâng cao nên được ẩn đi..",
-          "Gắn dấu sao đỏ (*) rõ ràng ở nhãn các ô bắt buộc, hoặc ghi nhãn '(Không bắt buộc)' ở ô phụ.",
-          "Dùng placeholder làm ví dụ minh họa cách điền chứ không thay thế cho nhãn trường (label)."
+          "Bài học The Motley Fool: Thiết kế quy trình thanh toán không xao nhãng (Distraction-free checkout).",
+          "Ẩn toàn bộ menu điều hướng chính, thanh tìm kiếm và các khối nội dung không liên quan tại trang thanh toán.",
+          "Tránh nhồi nhét quá nhiều đánh giá hay huy hiệu lòe loẹt tại bước nhập thông tin thẻ; chỉ giữ lại chứng nhận bảo mật SSL và cổng thanh toán uy tín."
         ],
-        "do": "Nhãn: 'Email công ty *', placeholder: 'Ví dụ: hotro@congty.vn' - gõ sai định dạng báo đỏ ngay dưới chân ô.",
-        "dont": "Ẩn hết label, chỉ để placeholder, khi gõ chữ vào thì biến mất không nhớ ô đó đang hỏi ngày sinh hay ngày cấp."
+        "do": "Giao diện thanh toán tinh gọn: Chỉ bao gồm cột nhập thông tin nhận hàng/thanh toán bên trái và bảng tóm tắt đơn hàng ngắn gọn bên phải.",
+        "dont": "Đặt các banner khuyến mãi của sản phẩm khác hoặc pop-up chat tự động bật lên che mất ô nhập số thẻ tín dụng."
       },
       {
         "id": 2,

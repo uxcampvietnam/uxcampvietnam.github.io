@@ -7,14 +7,14 @@
         "id": 1,
         "title": "Tự động hóa các tác vụ lặp đi lặp lại để tiết kiệm thời gian cho user.",
         "desc": "",
-        "why": "Gõ xong cả form dài mà lỡ tay đóng tab bị mất trắng dữ liệu sẽ khiến user ức chế tột độ và có thể bỏ rơi app ngay lập tức.",
+        "why": "Bắt khách hàng phải tính toán quy đổi kích thước hoặc chờ gửi báo giá thủ công sẽ khiến họ mất kiên nhẫn và chuyển sang website khác có giá sẵn.",
         "how": [
-          "Thao tác thiết kế cụ thể: Tự động hóa các tác vụ lặp đi lặp lại để tiết kiệm thời gian cho user..",
-          "Tự động lưu nháp (Auto-save) sau mỗi 2 giây ngừng gõ và lưu vào local storage trình duyệt.",
-          "Phục hồi nguyên vẹn các trường đã nhập khi user lỡ tay reload trang hoặc bị rớt mạng."
+          "Bài học Metals4U: Tự động tính toán giá tiền, diện tích và khối lượng tức thì ngay khi user nhập kích thước tùy chỉnh (Real-time dynamic price calculator).",
+          "Tự động tính thuế VAT, phí vận chuyển và mã giảm giá tốt nhất ngay trong giỏ hàng thay vì đợi đến bước thanh toán cuối cùng.",
+          "Cung cấp nút chuyển đổi đơn vị đo lường 1-click (mm sang cm, inch sang mét) để người dùng không phải nhẩm tính ngoài đời."
         ],
-        "do": "Mỗi khi user dừng gõ bài viết, góc màn hình hiện chữ mờ: 'Đã lưu nháp tự động lúc 14:02'.",
-        "dont": "User điền form thanh toán 20 ô, lỡ tay bấm quẹt ngón tay back trang là mất sạch, phải gõ lại từ đầu."
+        "do": "Nhập kích thước thanh nhôm 'Dài 1.200mm' -> Hệ thống tự động tính thành tiền '185.000đ' và khối lượng '1.4kg' ngay trên trang chi tiết sản phẩm.",
+        "dont": "Bắt khách hàng phải tự lấy thước đo rồi điền vào form yêu cầu nhân viên kinh doanh báo giá thủ công qua điện thoại."
       },
       {
         "id": 2,
@@ -279,14 +279,14 @@
         "id": 1,
         "title": "Phản hồi trực quan tức thì ngay khi user click nút hoặc submit form.",
         "desc": "",
-        "why": "Nút bấm không đổi màu khi rê chuột hoặc không có hiệu ứng nhấn chìm làm user phân vân không biết nút có ăn lệnh hay không.",
+        "why": "Bày ra hàng chục mẫu sản phẩm với những mã hiệu kỹ thuật khó hiểu sẽ gây quá tải nhận thức, khiến khách hàng bị tê liệt và rời bỏ trang web.",
         "how": [
-          "Thao tác thiết kế cụ thể: Phản hồi trực quan tức thì ngay khi user click nút hoặc submit form..",
-          "Khai báo rõ 5 trạng thái cho mọi nút: Default, Hover (sáng lên), Active (nhấn chìm), Focus (viền sáng), Disabled (mờ).",
-          "Nút CTA chính (Primary) phải có màu sắc tương phản nổi bật nhất màn hình để dẫn dắt hành động."
+          "Bài học weBoost & Kaplan: Thu gọn danh mục kỹ thuật phức tạp thành bộ câu hỏi định hướng 3 bước (Guided Selector Wizard) theo bài toán sử dụng của khách hàng.",
+          "Thay vì liệt kê các dải tần số vô tuyến (dBm, MHz), hãy hỏi: 'Bạn cần cải thiện sóng cho Nhà riêng, Ô tô hay Văn phòng?'.",
+          "Đưa ra kết quả so sánh ngắn gọn giữa 2 sản phẩm tối ưu nhất kèm lý do phù hợp."
         ],
-        "do": "Nút 'Đăng ký ngay' đổi màu đậm hơn khi rê chuột và lún nhẹ xuống 1px khi nhấn phím, tạo cảm giác bấm cơ học rất thật.",
-        "dont": "Nút bấm trơ như một bức ảnh vẽ, rê chuột hay bấm vào không hề có bất kỳ phản hồi đổi màu nào."
+        "do": "Công cụ chọn giải pháp: '3 câu hỏi nhanh giúp bạn tìm đúng bộ kích sóng phù hợp với diện tích nhà bạn'.",
+        "dont": "Trang chủ bày la liệt 50 mã thiết bị kèm thông số kỹ thuật khô khan (ví dụ: 'Amplifier 70dB 4G LTE Band 12/13/17')."
       },
       {
         "id": 2,
@@ -415,14 +415,14 @@
         "id": 1,
         "title": "Đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh.",
         "desc": "",
-        "why": "Không đáp ứng chuẩn yêu cầu 'Đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh.' sẽ làm gián đoạn luồng tư duy tự nhiên của user, gây bối rối và làm tăng tỷ lệ bỏ dở tính năng.",
+        "why": "Tách rời thông tin so sánh giữa các gói dịch vụ sang nhiều tab khác nhau khiến người dùng phải ghi nhớ trong đầu và khó cân nhắc đưa ra quyết định.",
         "how": [
-          "Thiết kế hiển thị trực quan và dễ tiếp cận cho: đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh..",
-          "Cung cấp tín hiệu phản hồi ngay tức thì để user nhận biết rõ kết quả thao tác.",
-          "Đơn giản hóa số bước thực hiện và loại bỏ mọi rào cản thao tác thừa thãi."
+          "Bài học Direct Energy: Thiết kế bảng so sánh gói cước rõ ràng (Clarity Redesign), đặt các gói cước cạnh nhau với các tiêu chí then chốt (Giá/kWh, Thời hạn hợp đồng, Khuyến mãi).",
+          "Tránh giấu các gói cước vào tab phụ 'Gói phổ biến'; hiển thị toàn bộ lựa chọn kèm bộ lọc sắp xếp trực quan theo tiêu chí quan trọng nhất ('Giá thấp nhất').",
+          "Làm nổi bật một gói cước mang lại giá trị tốt nhất (Best Value) để định hướng hành vi lựa chọn."
         ],
-        "do": "Giao diện xử lý rõ ràng yêu cầu: 'Đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh.', phản hồi tức thì và hiển thị chỉ dẫn dễ hiểu.",
-        "dont": "Thực hiện qua loa tiêu chí 'Đặt các thông tin liên quan cạnh nhau để user dễ dàng so sánh.', để giao diện hoạt động khó hiểu hoặc thiếu phản hồi cần thiết."
+        "do": "Bảng so sánh 3 gói dịch vụ đặt cạnh nhau trên 1 màn hình, hàng trên cùng ghi rõ giá theo tháng, hàng dưới liệt kê chi tiết quyền lợi kèm nút chọn trực diện.",
+        "dont": "Gom mỗi gói dịch vụ vào một tab riêng bắt người dùng phải click qua click lại 5 lần để tự nhẩm tính so sánh quyền lợi."
       },
       {
         "id": 2,

@@ -240,14 +240,14 @@
         "id": 1,
         "title": "Phản hồi trực quan hoặc âm thanh tức thì ngay khi user thực hiện thao tác.",
         "desc": "",
-        "why": "Nút bấm không đổi màu khi rê chuột hoặc không có hiệu ứng nhấn chìm làm user phân vân không biết nút có ăn lệnh hay không.",
+        "why": "Nếu không có phản hồi rõ ràng về tình trạng đơn hàng và thời gian xử lý, khách hàng sẽ lo lắng tiền đã bị trừ mà hệ thống không ghi nhận giao dịch.",
         "how": [
-          "Thao tác thiết kế cụ thể: Phản hồi trực quan hoặc âm thanh tức thì ngay khi user thực hiện thao tác..",
-          "Khai báo rõ 5 trạng thái cho mọi nút: Default, Hover (sáng lên), Active (nhấn chìm), Focus (viền sáng), Disabled (mờ).",
-          "Nút CTA chính (Primary) phải có màu sắc tương phản nổi bật nhất màn hình để dẫn dắt hành động."
+          "Bài học Clarks: Cập nhật phản hồi liên tục về tùy chọn vận chuyển và tiến độ đơn hàng theo thời gian thực.",
+          "Bắn thông báo (toast notification) và cập nhật số lượng icon giỏ hàng ngay lập tức khi bấm 'Thêm vào giỏ'.",
+          "Cung cấp trang theo dõi đơn hàng với các trạng thái trực quan: Đã tiếp nhận -> Đang đóng gói -> Đang giao hàng."
         ],
-        "do": "Nút 'Đăng ký ngay' đổi màu đậm hơn khi rê chuột và lún nhẹ xuống 1px khi nhấn phím, tạo cảm giác bấm cơ học rất thật.",
-        "dont": "Nút bấm trơ như một bức ảnh vẽ, rê chuột hay bấm vào không hề có bất kỳ phản hồi đổi màu nào."
+        "do": "Sau khi bấm mua: Nút chuyển sang trạng thái tích xanh kèm thông báo: 'Đã thêm vào giỏ! Mã đơn #8912 đang được chuẩn bị'.",
+        "dont": "Bấm 'Thêm vào giỏ' mà màn hình không có bất kỳ phản hồi nào, khiến khách hàng phải click 4-5 lần tạo thành đơn trùng."
       },
       {
         "id": 2,
@@ -350,14 +350,14 @@
         "id": 1,
         "title": "Thông báo rõ ràng cho user khi họ đã hoàn thành xong một task.",
         "desc": "",
-        "why": "Xong một task mà màn hình dừng lại trơ trọi không hướng dẫn đi tiếp làm cụt mạch trải nghiệm và giảm tương tác sâu với app.",
+        "why": "Khi hoàn thành một quy trình phức tạp (đăng ký khóa học, mua hàng), nếu không có bước chốt luồng (closure) dứt khoát, người dùng sẽ băn khoăn không biết quy trình đã xong chưa.",
         "how": [
-          "Thao tác thiết kế cụ thể: Thông báo rõ ràng cho user khi họ đã hoàn thành xong một task..",
-          "Hiện màn hình xác nhận thành công kèm mã giao dịch và thông tin tóm tắt kết quả.",
-          "Cung cấp 1 nút chính dẫn tới bước tiếp theo (ví dụ: 'Xem đơn hàng') và 1 nút phụ quay về trang chủ."
+          "Bài học Unicef & Kaplan: Thiết kế màn hình xác nhận hoàn tất quy trình rõ ràng, minh bạch với thông điệp chúc mừng và hướng dẫn các bước tiếp theo.",
+          "Gửi email xác nhận kèm hóa đơn điện tử ngay trong vòng 60 giây sau khi đơn hàng thành công.",
+          "Cung cấp nút 'Quay lại trang quản lý' hoặc 'Bắt đầu sử dụng ngay' để khách hàng tiếp tục hành trình."
         ],
-        "do": "Sau khi chuyển khoản thành công: Hiện màn hình tick xanh kèm 2 nút: 'Xem biên lai giao dịch' và 'Thực hiện chuyển khoản khác'.",
-        "dont": "Bấm chuyển tiền xong màn hình đứng im, không có thông báo thành công, user không biết tiền đã đi chưa."
+        "do": "Màn hình chúc mừng: 'Chúc mừng bạn đã hoàn tất đăng ký! Thông tin tài khoản đã được gửi đến email của bạn. Bấm để vào học ngay'.",
+        "dont": "Xử lý form xong thì hệ thống tự động tải lại form trống trơn mà không có bất kỳ thông báo xác nhận đã hoàn tất nào."
       },
       {
         "id": 2,
@@ -570,14 +570,14 @@
         "id": 1,
         "title": "Cho phép dễ dàng Undo (hoàn tác) hoặc Redo hành động vừa thực hiện.",
         "desc": "",
-        "why": "Thao tác xóa nếu không có đường lui sẽ làm mất vĩnh viễn công sức nhập liệu của user, gây hoảng loạn và tạo ra các khiếu nại gay gắt.",
+        "why": "Khách hàng rất sợ bấm nhầm hoặc thao tác sai mà không có cơ hội sửa lại, đặc biệt là trong các quy trình thanh toán hoặc quản lý hợp đồng định kỳ.",
         "how": [
-          "Thao tác thiết kế cụ thể: Cho phép dễ dàng Undo (hoàn tác) hoặc Redo hành động vừa thực hiện..",
-          "Hiện toast 'Hoàn tác' (Undo) trong 5-7 giây ngay góc màn hình sau khi bấm xóa.",
-          "Chuyển tài liệu vào thùng rác tạm lưu giữ 30 ngày trước khi dọn sạch hoàn toàn."
+          "Bài học Dollar Shave Club: Cung cấp tính năng Undo hoặc cho phép tùy chỉnh/tạm dừng gói dịch vụ định kỳ bất kỳ lúc nào.",
+          "Cho phép khách hàng chỉnh sửa địa chỉ giao hàng hoặc số điện thoại trong vòng 30 phút sau khi đặt hàng mà không cần hủy đơn.",
+          "Cung cấp bản dùng thử miễn phí hoặc chính sách hoàn tiền 100% trong 30 ngày đầu tiên."
         ],
-        "do": "Sau khi xóa chiến dịch: Hiện toast 'Đã chuyển vào thùng rác' kèm nút 'Hoàn tác (5s)'.",
-        "dont": "Bấm nút xóa là database xóa thẳng tay, mất toàn bộ lịch sử không thể nào cứu lại."
+        "do": "Trong email xác nhận đơn hàng: 'Bạn cần đổi địa chỉ giao hàng? Bấm vào đây để chỉnh sửa trong vòng 30 phút tới'.",
+        "dont": "Đơn hàng vừa đặt xong bị khóa cứng, nếu nhập nhầm số nhà thì bắt buộc phải hủy toàn bộ đơn và đặt lại từ đầu."
       },
       {
         "id": 2,

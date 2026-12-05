@@ -6,7 +6,7 @@ const BOOTCAMP_CONTENT = {
   "Design Thinking": {
     title: "Design Thinking",
     tagline: "Fact based, move fast, measure what matters",
-    learningDurationHours: 97,
+    learningDurationHours: 120,
     cta: {
       label: "Explore Design Thinking →",
       href: "../designing-digital-produc-per-stage-and-metric.html",
@@ -33,7 +33,7 @@ const BOOTCAMP_CONTENT = {
   "Designing Digital Product per Stage and Metric": {
     title: "Designing Digital Product per Stage and Metric",
     tagline: "Fact based, move fast, measure what matters",
-    learningDurationHours: 97,
+    learningDurationHours: 120,
     cta: {
       label: "Explore this bootcamp →",
       href: "../designing-digital-produc-per-stage-and-metric.html",
@@ -60,7 +60,7 @@ const BOOTCAMP_CONTENT = {
   "Applied UX Analytic": {
     title: "Applied UX Analytic",
     tagline: "Behavioral decision making for product team",
-    learningDurationHours: 36,
+    learningDurationHours: 66,
     cta: {
       label: "Explore Applied UX Analytic →",
       href: "../applied-ux-analytic/index.html",

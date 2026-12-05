@@ -1,5 +1,9 @@
 /* Certificate lookup — layout-only; typography/colors from definition.css + style.css */
 
+:root {
+  color-scheme: light dark;
+}
+
 .certificate-page {
   min-height: 100vh;
   display: flex;
@@ -236,4 +240,193 @@
   align-items: center;
   width: 100%;
   max-width: 280px;
+}
+
+/* Certificate list page */
+
+.certificate-list-page {
+  padding-top: 128px;
+  padding-bottom: 96px;
+}
+
+.certificate-list-main {
+  width: 100%;
+  max-width: 1140px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl, 48px);
+}
+
+.certificate-list-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding-bottom: 24px;
+  border-bottom: 0.5px solid var(--console-stroke);
+}
+
+.certificate-list-header-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.certificate-list-header-copy .paragraph {
+  overflow-wrap: anywhere;
+}
+
+.certificate-list-header-actions {
+  flex-shrink: 0;
+}
+
+.certificate-list-grid {
+  list-style: none;
+  padding-inline-start: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.certificate-list-grid>li {
+  padding-top: 0;
+}
+
+.certificate-list-card {
+  gap: 16px;
+  padding: 16px;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+.certificate-list-card:focus-visible {
+  outline: 2px solid var(--main-colors-foreground-f100);
+  outline-offset: 2px;
+}
+
+.certificate-list-thumb {
+  width: 100%;
+  aspect-ratio: 1414 / 1000;
+  /* border-radius: var(--radius-lg, 12px); */
+  overflow: hidden;
+  border: 0.5px solid var(--console-stroke);
+  background-color: var(--body-background-elevate-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.certificate-list-thumb-image {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+}
+
+.certificate-list-thumb-fallback {
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.certificate-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0 4px;
+}
+
+.certificate-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+}
+
+.certificate-card-cohort {
+  color: var(--main-colors-foreground-f600);
+}
+
+.certificate-card-title {
+  color: var(--main-colors-foreground-f200);
+  transition: color var(--transition-fast, 0.15s ease);
+}
+
+.certificate-list-card:hover .certificate-card-title {
+  color: var(--main-colors-foreground-f100);
+}
+
+.certificate-card-project {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.certificate-card-footer {
+  margin-top: auto;
+  padding: 12px 4px 0;
+  border-top: 0.5px solid var(--console-stroke);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.certificate-card-cta {
+  color: var(--main-colors-foreground-f300);
+  transition: color var(--transition-fast, 0.15s ease);
+}
+
+.certificate-list-card:hover .certificate-card-cta {
+  color: var(--alternative-foreground-gold);
+}
+
+.certificate-list-pending-note {
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .certificate-list-page {
+    padding-top: 96px;
+    padding-bottom: 64px;
+  }
+
+  .certificate-list-main {
+    gap: var(--spacing-l, 24px);
+  }
+
+  .certificate-list-header {
+    align-items: flex-start;
+    padding-bottom: 16px;
+  }
+
+  .certificate-list-header-actions {
+    width: 100%;
+  }
+
+  .certificate-list-header-actions .secondary-button {
+    width: 100%;
+  }
+
+  .certificate-list-card {
+    padding: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .certificate-list-card,
+  .certificate-card-title,
+  .certificate-card-cta {
+    transition: none;
+  }
 }

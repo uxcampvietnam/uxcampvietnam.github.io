@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Your Certificates - UXCamp Vietnam</title>
+  <link rel="icon" href="https://uxcamp.vn/asset/icon/favicon.ico">
+  <meta name="description" content="View all UXCamp Vietnam bootcamp certificates associated with your email.">
+
+  <meta property="og:image" content="https://i.ibb.co/bRsgDktZ/uxcampvietnam.jpg">
+  <meta name="twitter:image" content="https://i.ibb.co/bRsgDktZ/uxcampvietnam.jpg">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+  <link rel="stylesheet" type="text/css" href="../style/definition.css">
+  <link rel="stylesheet" type="text/css" href="../style/style.css">
+  <link rel="stylesheet" type="text/css" href="style/certificate.css?v=3">
+
+  <script src="../script/libs/svg-inject.min.js"></script>
+  <script src="../script/libs/mixpanel.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="../script/main-header.js" defer></script>
+  <script src="script/certificate-api.js" defer></script>
+  <script src="script/certificate-utils.js" defer></script>
+  <script src="script/certificate-list.js" defer></script>
+</head>
+
+<body>
+  <header class="site-main-header" id="siteMainHeader" data-active="Alumni"></header>
+
+  <main class="certificate-page certificate-list-page container" id="certificate-list-page">
+    <p class="paragraph certificate-page-loading" id="certificate-list-loading" role="status">
+      Loading certificates…
+    </p>
+    <p class="paragraph certificate-page-error" id="certificate-list-error" role="alert" hidden></p>
+
+    <section class="certificate-list-main" id="certificate-list-main" hidden aria-labelledby="certificate-list-heading">
+      <div class="certificate-list-header">
+        <div class="certificate-list-header-copy">
+          <p class="mono-caption secondary-text">UXCAMP VIETNAM</p>
+          <h1 class="font-serif-title medium certificate-find-title" id="certificate-list-heading">Your certificates
+          </h1>
+          <p class="paragraph secondary-text" id="certificate-list-summary"></p>
+        </div>
+        <div class="certificate-list-header-actions">
+          <a class="secondary-button paragraph fit-width" href="find-your-certificate.html">
+            Find another email
+          </a>
+        </div>
+      </div>
+
+      <ul class="row g-4 justify-content-center certificate-list-grid" id="certificate-list-grid" role="list"></ul>
+
+      <p class="font-sans-caption secondary-text certificate-list-pending-note" id="certificate-list-pending-note"
+        hidden></p>
+    </section>
+
+    <section class="certificate-empty-state" id="certificate-list-empty" hidden
+      aria-labelledby="certificate-list-empty-heading">
+      <h1 class="h2 medium certificate-find-title" id="certificate-list-empty-heading">No certificates found</h1>
+      <p class="paragraph secondary-text" id="certificate-list-empty-message">
+        No certificate was found for this email. Check that you used the email you registered with.
+      </p>
+      <div class="certificate-empty-actions">
+        <a class="cta-large stretch paragraph" id="certificate-list-empty-cta" href="find-your-certificate.html">
+          Try another email
+        </a>
+        <a class="secondary-button stretch paragraph" href="../index.html">Back to home</a>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

@@ -48,13 +48,18 @@ async function loadCertificates() {
     const db = getFirestoreDb();
     if (db) {
       try {
-        const [snap, cohortsSnap] = await Promise.all([
+        const [snap, cohortsSnap, coursesSnap] = await Promise.all([
           db.collection('certificates').get(),
-          db.collection('cohorts').get().catch(() => ({ empty: true, docs: [] }))
+          db.collection('cohorts').get().catch(() => ({ empty: true, docs: [] })),
+          db.collection('courses').get().catch(() => ({ empty: true, docs: [] }))
         ]);
         const cohortsMap = new Map();
         if (cohortsSnap && !cohortsSnap.empty && cohortsSnap.docs) {
           cohortsSnap.docs.forEach(doc => cohortsMap.set(doc.id, doc.data() || {}));
+        }
+        const coursesMap = new Map();
+        if (coursesSnap && !coursesSnap.empty && coursesSnap.docs) {
+          coursesSnap.docs.forEach(doc => coursesMap.set(doc.id, doc.data() || {}));
         }
 
         if (!snap.empty) {
@@ -62,21 +67,27 @@ async function loadCertificates() {
           snap.forEach(doc => {
             const d = doc.data() || {};
             const ch = cohortsMap.get(d.cohortId) || {};
-            const cohortEndDate = ch.endDate || ch.end_date || d.bootcamp_cohort_end_date || d.issueDate || d.graduationDate || '';
-            // Ánh xạ sang cấu trúc tương thích với individual-certificate.js
+            const effectiveCourseId = d.courseId || ch.courseId || '';
+            const co = coursesMap.get(effectiveCourseId) || {};
+            const cohortEndDate = String(
+              ch.endDate || ch.end_date || d.bootcamp_cohort_end_date || d.issueDate || d.graduationDate || ''
+            ).trim();
+            const bootcampName = co.title || ch.courseTitle || d.courseTitle || d.bootcamp_name || '';
+            const cohortName = ch.name || ch.title || d.cohortName || d.cohortTitle || d.cohortCode || ch.code || d.bootcamp_cohort_name || '';
+            // Ánh xạ sang cấu trúc tương thích với individual-certificate.js & certificate-list.js
             list.push({
               certificate_id: doc.id,
               certificate_code: d.certificateCode || '',
               cohort_id: d.cohortId || '',
-              course_id: d.courseId || '',
+              course_id: effectiveCourseId,
               individual_email: d.recipientEmail || d.studentEmail || d.email || '',
               individual_name: d.recipientName || d.studentName || d.name || '',
               certificate_img_name: d.certificateImgName || (d.certificateImageUrl ? d.certificateImageUrl.replace(/.*\/([^/]+)\.webp$/, '$1') : ''),
               certificate_image_url: d.certificateImageUrl || '',
               bootcamp_cohort_end_date: cohortEndDate,
               individual_social_link: d.recipientSocialLink || d.socialLink || '',
-              bootcamp_name: d.courseTitle || d.bootcamp_name || '',
-              bootcamp_cohort_name: d.cohortName || d.cohortTitle || d.cohortCode || '',
+              bootcamp_name: bootcampName,
+              bootcamp_cohort_name: cohortName,
               certificate_pdf_url: d.certificatePdfUrl || '',
               final_project: d.finalProject || d.project || '',
               status: d.status || 'active',

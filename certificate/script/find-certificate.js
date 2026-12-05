@@ -1,5 +1,5 @@
 /**
- * Find-your-certificate page: validate email only, no API fetch (data loads on individual page).
+ * Find-your-certificate page: validate email only, no API fetch (data loads on certificate list page).
  */
 (function initFindCertificatePage() {
   const form = document.getElementById("certificate-lookup-form");
@@ -69,6 +69,7 @@
     }
 
     setSubmitting(true);
+    clearPersistedCertificateId();
     persistCertificateEmail(email);
 
     // newly added event on 27/05/2026
@@ -78,7 +79,11 @@
       });
     }
 
-    window.location.assign(buildIndividualCertificateUrlByEmail(email));
+    window.location.assign(buildCertificateListUrlByEmail(email));
+  });
+
+  window.addEventListener("pageshow", () => {
+    setSubmitting(false);
   });
 
   emailInput.addEventListener("input", clearFieldError);

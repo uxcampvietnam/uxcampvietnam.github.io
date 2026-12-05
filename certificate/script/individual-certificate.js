@@ -12,6 +12,16 @@
   const pdfButton = document.getElementById("certificate-pdf-download");
   const bootcampContentRoot = document.getElementById("bootcamp-content-root");
 
+  const queryId = getQueryParam("id");
+  const queryEmail = getQueryParam("email");
+
+  // Legacy ?email= links without ?id= redirect to the certificate list page
+  if ((!queryId || !queryId.trim()) && queryEmail && queryEmail.trim()) {
+    persistCertificateEmail(queryEmail);
+    window.location.replace(buildCertificateListUrlByEmail(queryEmail));
+    return;
+  }
+
   const certificateId = getCertificateIdFromPage();
   const certificateEmail = getCertificateEmailFromPage();
 
@@ -205,23 +215,12 @@
 
     showMainContent();
 
-    const imgFileName = certificate.certificate_img_name;
-    const certImgUrl = certificate.certificate_image_url || '';
+    const resolvedImgUrl = resolveCertificateImageUrl(certificate);
     const pdfUrl = resolveCertificateAssetUrl(certificate.certificate_pdf_url);
 
     if (certificateImage) {
-      if (certImgUrl && /^https?:\/\//i.test(certImgUrl)) {
-        certificateImage.src = certImgUrl;
-      } else if (certImgUrl && certImgUrl.startsWith('asset/')) {
-        certificateImage.src = "../" + certImgUrl;
-      } else if (imgFileName) {
-        certificateImage.src = "../asset/image/certificate/" + imgFileName.replace(/\.(webp|png|jpe?g)$/i, '') + ".webp";
-      } else if (certImgUrl) {
-        if (!certImgUrl.includes('/')) {
-          certificateImage.src = "../asset/image/certificate/" + certImgUrl.replace(/\.(webp|png|jpe?g)$/i, '') + ".webp";
-        } else {
-          certificateImage.src = certImgUrl;
-        }
+      if (resolvedImgUrl) {
+        certificateImage.src = resolvedImgUrl;
       }
       certificateImage.alt = `Certificate for ${certificate.individual_name || "learner"}`;
     }

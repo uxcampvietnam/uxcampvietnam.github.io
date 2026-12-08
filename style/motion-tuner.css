@@ -888,3 +888,274 @@ body[data-theme="dark"],
     right: auto !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   13. TƯƠNG THÍCH LIL-GUI (WebGL / Three.js Live Tuner Integration)
+   Đồng bộ 100% giao diện Lil-GUI chuẩn hóa theo hệ thống Design Tokens Motion Tuner.
+   Tự trị hoàn toàn, tự thích ứng Dark/Light Mode, hoàn toàn cô lập khỏi CSS website.
+   -------------------------------------------------------------------------- */
+.lil-gui {
+  --background-color: var(--mt-bg-panel) !important;
+  --text-color: var(--mt-text-main) !important;
+  --title-background-color: var(--mt-bg-header) !important;
+  --title-text-color: var(--mt-text-title) !important;
+  --widget-color: var(--mt-bg-input) !important;
+  --hover-color: var(--mt-bg-subtle-hover) !important;
+  --focus-color: var(--mt-accent-primary) !important;
+  --number-color: var(--mt-accent-primary) !important;
+  --string-color: var(--mt-text-accent) !important;
+  --font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  --font-family-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace !important;
+  --font-size: 11.5px !important;
+  --input-font-size: 11px !important;
+  --padding: 6px !important;
+  --spacing: 4px !important;
+  --folder-indent: 8px !important;
+  --widget-padding: 0 4px !important;
+  --widget-height: 22px !important;
+  --slider-knob-width: 3px !important;
+  --slider-input-width: 28% !important;
+  --slider-input-min-width: 52px !important;
+  --name-width: 48% !important;
+  --scrollbar-width: 5px !important;
+
+  border-radius: 14px !important;
+  border: 1px solid var(--mt-border-panel) !important;
+  box-shadow: var(--mt-shadow-panel) !important;
+  backdrop-filter: blur(24px) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+  overflow: hidden !important;
+  z-index: 99999 !important;
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size) !important;
+  color: var(--mt-text-main) !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+.lil-gui,
+.lil-gui * {
+  box-sizing: border-box !important;
+}
+
+.lil-gui.root {
+  position: fixed !important;
+  top: 15px !important;
+  right: 15px !important;
+  display: flex;
+  flex-direction: column !important;
+  --width: 420px !important;
+  width: var(--width, 420px) !important;
+  max-height: 88vh !important;
+  background: var(--mt-bg-panel) !important;
+}
+
+.lil-gui.root[style*="display: none"],
+.lil-gui.root.is-hidden {
+  display: none !important;
+}
+
+.lil-gui.root>.children {
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+}
+
+.lil-gui .title {
+  height: 30px;
+  display: flex !important;
+  align-items: center !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  color: var(--mt-text-title) !important;
+  border-bottom: 1px solid var(--mt-border-subtle) !important;
+  padding: 8px 12px !important;
+  cursor: pointer !important;
+  background: var(--mt-bg-header) !important;
+  outline: none !important;
+}
+
+.lil-gui .title::before,
+.lil-gui .title:before {
+  content: "▾" !important;
+  display: inline-block !important;
+  margin-right: 6px !important;
+  font-size: 10px !important;
+  color: var(--mt-accent-primary) !important;
+  transition: transform 0.15s ease !important;
+}
+
+.lil-gui.closed > .title::before,
+.lil-gui.closed > .title:before {
+  content: "▸" !important;
+}
+
+.lil-gui.closed > .children {
+  transform: translateY(-6px);
+  opacity: 0;
+}
+
+.lil-gui.closed:not(.transition) > .children {
+  display: none !important;
+}
+
+.lil-gui.transition > .children {
+  overflow: hidden !important;
+  pointer-events: none !important;
+  transition-duration: 0.25s !important;
+  transition-property: height, opacity, transform !important;
+  transition-timing-function: cubic-bezier(0.2, 0.6, 0.35, 1) !important;
+}
+
+/* Định dạng tiêu đề cho tất cả các folder accordion bên trong */
+.lil-gui .lil-gui > .title,
+.lil-gui:not(.root) > .title {
+  background: var(--mt-bg-header) !important;
+  border-left: 3px solid var(--mt-accent-primary) !important;
+  margin-top: 2px !important;
+  border-radius: 4px !important;
+}
+
+.lil-gui .children {
+  scrollbar-width: thin;
+  scrollbar-color: var(--mt-border-control) transparent;
+}
+
+.lil-gui .children::-webkit-scrollbar {
+  width: 5px;
+}
+
+.lil-gui .children::-webkit-scrollbar-thumb {
+  background: var(--mt-border-control);
+  border-radius: 9999px;
+}
+
+.lil-gui .children::-webkit-scrollbar-thumb:hover {
+  background: var(--mt-text-muted);
+}
+
+.lil-gui .controller {
+  display: flex !important;
+  align-items: center !important;
+  padding: 3px 10px !important;
+  margin: 1px 0 !important;
+  border-bottom: 1px solid var(--mt-border-subtle) !important;
+}
+
+.lil-gui .controller>.name {
+  min-width: var(--name-width, 48%) !important;
+  flex-shrink: 0 !important;
+  white-space: pre !important;
+  padding-right: var(--spacing, 4px) !important;
+  color: var(--mt-text-label) !important;
+  font-size: 11px !important;
+  line-height: var(--widget-height, 22px) !important;
+}
+
+.lil-gui .controller .widget {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  min-height: var(--widget-height, 22px) !important;
+}
+
+/* Bảo vệ triệt để .slider của lil-gui khỏi các class .slider bên ngoài */
+.lil-gui .slider {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: 100% !important;
+  height: var(--widget-height, 22px) !important;
+  background: var(--mt-bg-input) !important;
+  border: 1px solid var(--mt-border-control) !important;
+  border-radius: 4px !important;
+  padding-right: var(--slider-knob-width, 3px) !important;
+  overflow: hidden !important;
+  cursor: ew-resize !important;
+  touch-action: pan-y !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+}
+
+.lil-gui .slider::before,
+.lil-gui .slider:before,
+.lil-gui .slider::after,
+.lil-gui .slider:after {
+  display: none !important;
+  content: none !important;
+}
+
+.lil-gui .controller.number .fill {
+  height: 100% !important;
+  background: transparent !important;
+  border-right: var(--slider-knob-width, 3px) solid var(--mt-accent-primary) !important;
+  box-sizing: content-box !important;
+}
+
+.lil-gui .controller.number.hasSlider input {
+  margin-left: var(--spacing, 4px) !important;
+  width: var(--slider-input-width, 28%) !important;
+  min-width: var(--slider-input-min-width, 52px) !important;
+  height: var(--widget-height, 22px) !important;
+  flex-shrink: 0 !important;
+  text-align: right !important;
+  padding: 0 6px !important;
+  background: var(--mt-bg-input) !important;
+  border: 1px solid var(--mt-border-control) !important;
+  border-radius: 4px !important;
+  color: var(--mt-text-val) !important;
+  font-family: var(--font-family-mono) !important;
+  font-weight: 600 !important;
+  font-size: 11px !important;
+  box-sizing: border-box !important;
+}
+
+.lil-gui input[type="number"]:focus,
+.lil-gui input[type="text"]:focus {
+  border-color: var(--mt-accent-primary) !important;
+  box-shadow: 0 0 0 2px var(--mt-accent-glow) !important;
+  outline: none !important;
+}
+
+.lil-gui input[type="checkbox"] {
+  accent-color: var(--mt-accent-primary) !important;
+  width: 15px !important;
+  height: 15px !important;
+  border-radius: 3px !important;
+  cursor: pointer !important;
+  margin: 0 !important;
+}
+
+.lil-gui select {
+  background: var(--mt-bg-input) !important;
+  border: 1px solid var(--mt-border-control) !important;
+  border-radius: 4px !important;
+  color: var(--mt-text-main) !important;
+  height: var(--widget-height, 22px) !important;
+  outline: none !important;
+}
+
+.lil-gui select:focus {
+  border-color: var(--mt-accent-primary) !important;
+}
+
+.lil-gui button {
+  background: var(--mt-bg-subtle) !important;
+  border: 1px solid var(--mt-border-control) !important;
+  border-radius: 4px !important;
+  color: var(--mt-text-main) !important;
+  font-weight: 600 !important;
+  height: var(--widget-height, 22px) !important;
+  transition: all 0.15s ease !important;
+}
+
+.lil-gui button:hover {
+  background: var(--mt-accent-primary) !important;
+  color: var(--mt-accent-contrast) !important;
+}

@@ -1,160 +1,923 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="light">
+<html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tab&Task - Your Ultimate Productivity Hub</title>
-    <meta name="description"
-        content="Manage your tabs, tasks, and focus in one place. Tab&Task is the Chrome extension designed for deep work.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch { }
+  </script>
 
-    <!-- Google Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Work+Sans:wght@300;400;500;600&display=swap"
-        rel="stylesheet">
+  <title>Tab&amp;Task 3.0 — Workspaces, Tab Manager &amp; Grouped Tasks for Chrome</title>
+  <meta name="description"
+    content="Organize open Chrome tabs, Tab Groups, and bookmarks into multi-workspaces, with grouped daily tasks right beside them. Opens in 0ms, works offline, and free for Chrome.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://uxcamp.vn/tabandtask">
 
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <script src="../script/libs/svg-inject.min.js"></script>
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="assets/brand-mark.svg">
+  <link rel="alternate icon" type="image/png" sizes="48x48" href="assets/icons/icon48.png">
+  <link rel="apple-touch-icon" sizes="128x128" href="assets/icons/icon128.png">
 
-    <link rel="stylesheet" type="text/css" href="../style/definition.css">
-    <link rel="stylesheet" type="text/css" href="../style/style.css">
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uxcamp.vn/tabandtask">
+  <meta property="og:title" content="Tab&amp;Task 3.0: Workspaces, Tab Manager &amp; Grouped Tasks for Chrome">
+  <meta property="og:description"
+    content="Organize open Chrome tabs, Tab Groups, and bookmarks into multi-workspaces, with grouped daily tasks right beside them. Local-first, free, and privacy-focused.">
+  <meta property="og:image" content="https://uxcamp.vn/tabandtask/assets/onboarding/step01.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tab&amp;Task 3.0: Workspaces, Tab Manager &amp; Grouped Tasks for Chrome">
+  <meta name="twitter:description"
+    content="Organize open Chrome tabs, Tab Groups, and bookmarks into multi-workspaces, with grouped daily tasks right beside them.">
+  <meta name="twitter:image" content="https://uxcamp.vn/tabandtask/assets/onboarding/step01.png">
 
-    <link rel="stylesheet" href="style.css">
+  <!-- Typography: Google Sans Flex (matches Tab&Task v3 extension) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="../script/libs/mixpanel.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 
-<body>
+<body data-page-type="landing">
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <img class="fs-3 tab-task-logo" src="../asset/icon/tab-and-task.svg" alt="Tab&Task Logo"
-                style="height: 40px; width: auto;" onload="SVGInject(this)">
-            <div class="ms-auto d-flex align-items-center gap-3">
-                <a href="termcondition.html" class="small opacity-75 d-none d-sm-inline">Terms & Conditions</a>
-                <a style="color: var(--main-colors-background-b100) !important"
-                    href="https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf"
-                    target="_blank" class="btn-primary d-none d-md-block">Add to Chrome</a>
-            </div>
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="/tabandtask/" aria-label="Tab&amp;Task home">
+        <svg class="brand-mark" viewBox="0 0 41 25" fill="none" aria-hidden="true">
+          <path
+            d="M20.4663 0.5C22.668 0.500033 24.2571 2.43396 25.6738 5.18829C27.3203 8.41145 28.7562 12.6309 30.7473 16.3228C32.1066 18.7842 33.7339 21.0111 35.8399 22.4176C37.2309 23.326 38.8555 23.9044 40.7659 23.9396C37.334 23.9397 29.1331 25.8437 26.8334 22.5645C25.962 21.2936 25.2886 19.2813 24.7261 17.0572C23.9022 13.721 23.308 9.90829 22.6267 6.99578C22.0405 4.50691 21.3829 2.7594 20.4718 2.7594C19.5608 2.75945 18.9033 4.50695 18.3171 6.99578C17.6358 9.85533 17.0416 13.721 16.2177 17.0042C15.6473 19.2813 14.9739 21.2936 14.0945 22.5645C11.7775 25.8686 3.45945 23.9411 0 23.9413C1.9528 23.9413 3.6184 23.3552 5.05428 22.4176C7.1794 21.0111 8.80678 18.7842 10.1852 16.2642C12.1763 12.6308 13.6123 8.35286 15.2588 5.18829C16.6756 2.43394 18.2646 0.5 20.4663 0.5Z"
+            fill="currentColor" />
+        </svg>
+        <span>Tab&amp;Task</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle"
+          aria-controls="site-menu">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#quick-save">Quick Save</a></li>
+          <li><a href="/tabandtask/privacy" data-track-privacy="navbar">Privacy</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn" title="Switch page color theme">
+          <span class="icon-moon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <span class="sr-only">Switch to dark theme</span>
+          </span>
+          <span class="icon-sun">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="sr-only">Switch to light theme</span>
+          </span>
+        </button>
+
+        <a class="btn btn-primary header-cta"
+          href="https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf" target="_blank"
+          rel="noopener noreferrer" data-track-cta="navbar">
+          <span>Add to Chrome</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Section 1: Hero & Interactive Tab&Task v3 Preview -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy">
+          <h1 class="hero-title">Tabs, workspaces, and daily tasks in one New Tab.</h1>
+
+          <p class="hero-subtitle">
+            Group open Chrome tabs, Tab Groups, and bookmarks into dedicated workspaces beside your daily to-dos. Opens
+            in 0ms and works offline.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg"
+              href="https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf" target="_blank"
+              rel="noopener noreferrer" data-track-cta="hero">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="12" cy="12" r="3.6" fill="currentColor" />
+                <path d="M12 8.4h8.6M8.9 13.8L4.6 6.4M15.1 13.8l-4.3 7.4" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+              <span>Add to Chrome</span>
+            </a>
+
+            <a class="btn-text-link" href="#features">
+              See what's new in v3.0 →
+            </a>
+          </div>
+
+          <p class="hero-trust">
+            <span>Free for Chrome &amp; Chromium</span>
+            <span aria-hidden="true">·</span>
+            <span>No account required</span>
+            <span aria-hidden="true">·</span>
+            <span>Zero browsing-history tracking</span>
+          </p>
         </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <header class="hero-section">
-        <div class="container h-100">
-            <div class="row h-100 align-items-center">
-                <div class="col-lg-6">
-                    <h1 class="display-3 medium mb-4 xl-title">Focus more.
-                        <br>Search less.
-                    </h1>
-                    </h1>
-                    <p class="lead mb-5 opacity-75">Stop drowning in tabs. Tab&Task brings your workflow into one
-                        beautiful, organized space. Manage collections, track tasks, and stay in the flow.</p>
-                    <div class="d-flex gap-3">
-                        <a href="https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf"
-                            target="_blank"><img src="../asset/icon/Available Chrome Web Store.svg"
-                                onload="SVGInject(this)"></a>
-                    </div>
-                </div>
-                <div class="hero-image img-fluid col-lg-6 mt-5 mt-lg-0">
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Features Section -->
-    <section id="features" class="py-5">
-        <div class="container py-5">
-            <div class="text-center mb-5">
-                <h2 class="display-5 medium mb-3">Engineered for Deep Work</h2>
-                <p class="lead opacity-75">Every feature is designed to keep you focused and organized.</p>
+        <!-- Interactive 3-Column Browser Mockup -->
+        <div class="preview-stage">
+          <div class="browser-frame" id="heroPreviewFrame" data-preview-theme="light">
+            <!-- Clean macOS/Chrome Browser Chrome -->
+            <div class="browser-chrome">
+              <div class="chrome-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="chrome-tab-pill">
+                <svg width="15" height="9" viewBox="0 0 41 25" fill="none" aria-hidden="true">
+                  <path
+                    d="M20.4663 0.5C22.668 0.500033 24.2571 2.43396 25.6738 5.18829C27.3203 8.41145 28.7562 12.6309 30.7473 16.3228C32.1066 18.7842 33.7339 21.0111 35.8399 22.4176C37.2309 23.326 38.8555 23.9044 40.7659 23.9396C37.334 23.9397 29.1331 25.8437 26.8334 22.5645C25.962 21.2936 25.2886 19.2813 24.7261 17.0572C23.9022 13.721 23.308 9.90829 22.6267 6.99578C22.0405 4.50691 21.3829 2.7594 20.4718 2.7594C19.5608 2.75945 18.9033 4.50695 18.3171 6.99578C17.6358 9.85533 17.0416 13.721 16.2177 17.0042C15.6473 19.2813 14.9739 21.2936 14.0945 22.5645C11.7775 25.8686 3.45945 23.9411 0 23.9413C1.9528 23.9413 3.6184 23.3552 5.05428 22.4176C7.1794 21.0111 8.80678 18.7842 10.1852 16.2642C12.1763 12.6308 13.6123 8.35286 15.2588 5.18829C16.6756 2.43394 18.2646 0.5 20.4663 0.5Z"
+                    fill="currentColor" />
+                </svg>
+                <span>New Tab</span>
+              </div>
+              <div class="preview-mode-switch" role="group" aria-label="Preview color theme">
+                <button type="button" class="preview-mode-btn" data-preview-mode="light"
+                  aria-pressed="true">Light</button>
+                <button type="button" class="preview-mode-btn" data-preview-mode="dark"
+                  aria-pressed="false">Dark</button>
+              </div>
             </div>
 
-            <div class="row g-4">
-                <!-- Feature 1 -->
-                <div class="col-md-6 col-lg-3">
-                    <div class="feature-card">
-                        <div class="fs-1 mb-3" style="color: var(--main-color)"><i class="bi bi-folder2-open"></i>
-                        </div>
-                        <h3 class="h4 mb-3">Save Links</h3>
-                        <p class="opacity-75">Manage all links into collections by drag-and-drop. Save your
-                            workspace and restore it instantly.</p>
-                    </div>
-                </div>
-                <!-- Feature 2 -->
-                <div class="col-md-6 col-lg-3">
-                    <div class="feature-card">
-                        <div class="fs-1 mb-3" style="color: var(--main-color)"><i class="bi bi-share"></i></div>
-                        <h3 class="h4 mb-3">Share Collections</h3>
-                        <p class="opacity-75">Share your collections with your friends and colleagues for better
-                            collaboration.</p>
-                    </div>
-                </div>
+            <!-- Extension Top App Header -->
+            <div class="mock-app-header">
+              <div class="mock-brand-pill">
+                <svg width="20" height="12" viewBox="0 0 41 25" fill="none" aria-hidden="true">
+                  <path
+                    d="M20.4663 0.5C22.668 0.500033 24.2571 2.43396 25.6738 5.18829C27.3203 8.41145 28.7562 12.6309 30.7473 16.3228C32.1066 18.7842 33.7339 21.0111 35.8399 22.4176C37.2309 23.326 38.8555 23.9044 40.7659 23.9396C37.334 23.9397 29.1331 25.8437 26.8334 22.5645C25.962 21.2936 25.2886 19.2813 24.7261 17.0572C23.9022 13.721 23.308 9.90829 22.6267 6.99578C22.0405 4.50691 21.3829 2.7594 20.4718 2.7594C19.5608 2.75945 18.9033 4.50695 18.3171 6.99578C17.6358 9.85533 17.0416 13.721 16.2177 17.0042C15.6473 19.2813 14.9739 21.2936 14.0945 22.5645C11.7775 25.8686 3.45945 23.9411 0 23.9413C1.9528 23.9413 3.6184 23.3552 5.05428 22.4176C7.1794 21.0111 8.80678 18.7842 10.1852 16.2642C12.1763 12.6308 13.6123 8.35286 15.2588 5.18829C16.6756 2.43394 18.2646 0.5 20.4663 0.5Z"
+                    fill="currentColor" />
+                </svg>
+                <span>Tab&amp;Task</span>
+              </div>
 
-                <!-- Feature 3 -->
-                <div class="col-md-6 col-lg-3">
-                    <div class="feature-card">
-                        <div class="fs-1 mb-3" style="color: var(--main-color)"><i class="bi bi-check2-square"></i>
-                        </div>
-                        <h3 class="h4 mb-3">Task Management</h3>
-                        <p class="opacity-75">Integrated to-do list that lives where you work. Track your progress
-                            without switching contexts.</p>
-                    </div>
-                </div>
+              <label class="mock-search-box" aria-label="Filter preview tabs">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"
+                  aria-hidden="true">
+                  <circle cx="7" cy="7" r="4.8" />
+                  <path d="M10.7 10.7L14 14" stroke-linecap="round" />
+                </svg>
+                <input type="search" id="mockSearchInput" placeholder="Search saved tabs across workspaces...">
+              </label>
 
-                <!-- Feature 4 -->
-                <div class="col-md-6 col-lg-3">
-                    <div class="feature-card">
-                        <div class="fs-1 mb-3" style="color: var(--main-color)"><i class="bi bi-cloud-check"></i>
-                        </div>
-                        <h3 class="h4 mb-3">Global Sync</h3>
-                        <p class="opacity-75">Powered by Supabase. Your collections and tasks sync across all your
-                            devices in real-time.</p>
-                    </div>
-                </div>
+              <div class="mock-account-pill">
+                <span class="mock-sync-dot" aria-hidden="true"></span>
+                <span>Synced · Local-first</span>
+              </div>
             </div>
-        </div>
-    </section>
 
-    <!-- Dark Mode Showcase -->
-    <section class="py-5">
-        <div class="container py-5">
-            <div class="row align-items-center">
-                <div class="col-lg-5 order-2 order-lg-1">
-                    <img src="hero.png" class="hero-image img-fluid">
+            <!-- 3-Column Ergonomic Workspace -->
+            <div class="mock-workspace">
+              <aside class="mock-sidebar" aria-label="Open Tabs and Bookmarks preview">
+                <div class="mock-sidebar-tabs" role="tablist">
+                  <button type="button" class="mock-sidebar-tab is-active" role="tab" aria-selected="true"
+                    data-mock-sidebar="open">Open Tab</button>
+                  <button type="button" class="mock-sidebar-tab" role="tab" aria-selected="false"
+                    data-mock-sidebar="bookmarks">Bookmark</button>
                 </div>
-                <div class="col-lg-6 offset-lg-1 order-1 order-lg-2">
-                    <h2 class="display-5 medium mb-4">Easy on the eyes.</h2>
-                    <p class="lead mb-4 opacity-75">Tab&Task supports native dark mode. Whether you're working late at
-                        night or just prefer the aesthetic, we've got you covered.</p>
-                    <ul class="list-unstyled mb-5">
-                        <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color: var(--main-color)"></i>
-                            System theme detection</li>
-                        <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color: var(--main-color)"></i>
-                            High-contrast readability</li>
-                        <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color: var(--main-color)"></i>
-                            Beautiful dark UI tokens</li>
+
+                <div class="mock-sidebar-body" data-mock-sidebar-panel="open">
+                  <div class="mock-sidebar-hint">Drag tabs or Tab Groups into a folder</div>
+
+                  <div class="mock-open-tab">
+                    <span class="mock-fav" style="background:#18181b;">G</span>
+                    <span>GitHub · PR #142 Review</span>
+                  </div>
+                  <div class="mock-open-tab">
+                    <span class="mock-fav" style="background:#059669;">S</span>
+                    <span>Supabase · RLS Policies</span>
+                  </div>
+
+                  <div class="mock-tab-group">
+                    <div class="mock-tab-group-head">
+                      <span class="mock-cg-pill">Design Sprint</span>
+                      <span class="mock-cg-count">3</span>
+                    </div>
+                    <div class="mock-open-tab">
+                      <span class="mock-fav" style="background:#6d28d9;">F</span>
+                      <span>Figma · v3.0 Tokens</span>
+                    </div>
+                    <div class="mock-open-tab">
+                      <span class="mock-fav" style="background:#2563eb;">L</span>
+                      <span>Linear · Release 3.0</span>
+                    </div>
+                  </div>
+
+                  <div class="mock-tab-group is-green">
+                    <div class="mock-tab-group-head">
+                      <span class="mock-cg-pill">Research</span>
+                      <span class="mock-cg-count">2</span>
+                    </div>
+                    <div class="mock-open-tab">
+                      <span class="mock-fav" style="background:#15803d;">D</span>
+                      <span>Chrome MV3 Storage API</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mock-sidebar-body hidden" data-mock-sidebar-panel="bookmarks">
+                  <div class="mock-sidebar-hint">Filter &amp; drag entire Chrome folders</div>
+                  <div class="mock-bm-folder">
+                    <div class="mock-bm-row is-folder">▾ Bookmarks Bar</div>
+                    <div class="mock-bm-children">
+                      <div class="mock-bm-row is-folder">▾ Design Systems</div>
+                      <div class="mock-bm-children">
+                        <div class="mock-bm-row">
+                          <span class="mock-fav" style="background:#18181b;">W</span>
+                          <span>WCAG 2.2 Contrast</span>
+                        </div>
+                        <div class="mock-bm-row">
+                          <span class="mock-fav" style="background:#2563eb;">M</span>
+                          <span>MDN color-scheme</span>
+                        </div>
+                      </div>
+                      <div class="mock-bm-row is-folder">▸ Reading List (14)</div>
+                      <div class="mock-bm-row is-folder">▸ Engineering Docs (9)</div>
+                    </div>
+                  </div>
+                </div>
+              </aside>
+
+              <section class="mock-center" aria-label="Workspaces and folders preview">
+                <div class="mock-ws-strip" role="tablist">
+                  <button type="button" class="mock-ws-tab is-active" role="tab" aria-selected="true"
+                    data-mock-ws="work">Work</button>
+                  <button type="button" class="mock-ws-tab" role="tab" aria-selected="false"
+                    data-mock-ws="personal">Personal</button>
+                  <button type="button" class="mock-ws-tab" role="tab" aria-selected="false" data-mock-ws="side">Side
+                    Projects</button>
+                </div>
+
+                <div class="mock-canvas">
+                  <div class="mock-canvas-top">
+                    <h2 class="mock-canvas-title" id="mockWorkspaceTitle">Work</h2>
+                    <div class="mock-canvas-actions">
+                      <span class="mock-mini-btn">Collapse</span>
+                      <span class="mock-mini-btn is-solid">+ New Folder</span>
+                    </div>
+                  </div>
+
+                  <div data-mock-ws-panel="work">
+                    <div class="mock-folder-card" style="margin-block-end:10px;">
+                      <div class="mock-folder-head">
+                        <span class="mock-folder-name">
+                          <span>Product Launch v3</span>
+                          <span class="mock-folder-meta">6 tabs</span>
+                        </span>
+                        <span class="mock-share-pill">Shared · Public</span>
+                      </div>
+                      <div class="mock-saved-grid">
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#2563eb;">C</span><span>CWS Store Listing</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#6d28d9;">F</span><span>Onboarding Spec</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#059669;">S</span><span>Supabase Production</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#d97706;">M</span><span>Mixpanel Funnels</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#18181b;">G</span><span>Release Checklist</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#0891b2;">U</span><span>uxcamp.vn/tabandtask</span></div>
+                      </div>
+                    </div>
+
+                    <div class="mock-folder-card">
+                      <div class="mock-folder-head">
+                        <span class="mock-folder-name">
+                          <span>Weekly Reviews</span>
+                          <span class="mock-folder-meta">3 tabs</span>
+                        </span>
+                        <span class="mock-share-pill">Open as Group</span>
+                      </div>
+                      <div class="mock-saved-grid">
+                        <div class="mock-saved-card"><span class="mock-fav" style="background:#15803d;">N</span><span>Q4
+                            Metrics Sheet</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#2563eb;">D</span><span>Sprint Retro Doc</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#b45309;">C</span><span>Team Calendar</span></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="hidden" data-mock-ws-panel="personal">
+                    <div class="mock-folder-card" style="margin-block-end:10px;">
+                      <div class="mock-folder-head">
+                        <span class="mock-folder-name">
+                          <span>Weekend Reading</span>
+                          <span class="mock-folder-meta">3 tabs</span>
+                        </span>
+                        <span class="mock-share-pill">Private</span>
+                      </div>
+                      <div class="mock-saved-grid">
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#18181b;">S</span><span>Calm Software Essays</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#0891b2;">P</span><span>Typography Notes</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav" style="background:#15803d;">T</span><span>Da
+                            Lat Hiking Trail</span></div>
+                      </div>
+                    </div>
+                    <div class="mock-folder-card">
+                      <div class="mock-folder-head">
+                        <span class="mock-folder-name">
+                          <span>Finance &amp; Admin</span>
+                          <span class="mock-folder-meta">3 tabs</span>
+                        </span>
+                        <span class="mock-share-pill">Private</span>
+                      </div>
+                      <div class="mock-saved-grid">
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#2563eb;">B</span><span>Monthly Budget</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#ea580c;">R</span><span>Flight Booking</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#52525b;">I</span><span>Tax Receipts 2026</span></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="hidden" data-mock-ws-panel="side">
+                    <div class="mock-folder-card">
+                      <div class="mock-folder-head">
+                        <span class="mock-folder-name">
+                          <span>Extension Ideas</span>
+                          <span class="mock-folder-meta">3 tabs</span>
+                        </span>
+                        <span class="mock-share-pill">2 Collaborators</span>
+                      </div>
+                      <div class="mock-saved-grid">
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#18181b;">R</span><span>MV3 Manifest Docs</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#6d28d9;">F</span><span>Wireframe Sandbox</span></div>
+                        <div class="mock-saved-card"><span class="mock-fav"
+                            style="background:#059669;">C</span><span>Local-First Patterns</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <aside class="mock-tasks" aria-label="Grouped tasks preview">
+                <div class="mock-tasks-head">
+                  <span class="mock-tasks-title mock-tasks-content">Tasks</span>
+                  <button type="button" id="mockCollapseTasksBtn" class="mock-collapse-tasks-btn" aria-expanded="true"
+                    title="Collapse Tasks sidebar">›</button>
+                </div>
+
+                <div class="mock-tasks-content" style="display:flex;flex-direction:column;gap:9px;">
+                  <div class="mock-task-group">
+                    <div class="mock-task-group-title">
+                      <span>Today</span>
+                      <span class="mock-task-group-count">Global</span>
+                    </div>
+                    <div class="mock-add-task-pill">+ Add task</div>
+                    <ul class="mock-task-list">
+                      <li class="mock-task-item">
+                        <input type="checkbox" id="mt1">
+                        <label for="mt1"><span>Publish Privacy Policy &amp; Terms</span></label>
+                      </li>
+                      <li class="mock-task-item">
+                        <input type="checkbox" id="mt2">
+                        <label for="mt2"><span>Review v3.0 CWS screenshots</span></label>
+                      </li>
+                      <li class="mock-task-item is-done">
+                        <input type="checkbox" id="mt3" checked>
+                        <label for="mt3"><span>Test v2 → v3 migration script</span></label>
+                      </li>
                     </ul>
+                  </div>
+
+                  <div class="mock-task-group">
+                    <div class="mock-task-group-title">
+                      <span>Personal</span>
+                      <span class="mock-task-group-count">2</span>
+                    </div>
+                    <ul class="mock-task-list">
+                      <li class="mock-task-item">
+                        <input type="checkbox" id="mt4">
+                        <label for="mt4"><span>Book dentist appointment</span></label>
+                      </li>
+                      <li class="mock-task-item">
+                        <input type="checkbox" id="mt5">
+                        <label for="mt5"><span>Renew uxcamp.vn domain</span></label>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
+              </aside>
             </div>
+          </div>
+          <p class="preview-footnote">Interactive preview: switch Workspaces, toggle Bookmark view, filter tabs, or
+            check
+            off a task.</p>
         </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="py-4 mt-5 border-top" style="border-color: var(--border-color) !important;">
-        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
-            <span class="opacity-75 small">© Tab&Task. All rights reserved.</span>
-            <div class="d-flex gap-3 align-items-center">
-                <a href="termcondition.html" class="small opacity-75 text-decoration-underline">Terms & Conditions</a>
-            </div>
+    <!-- Section 2: Interactive 3-Tab Video Stage + 2-Column Bento (Quick Save & Cloud Sharing) -->
+    <section id="features" class="section-block" style="padding-block-start: 28px;">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <span class="section-kicker">What's new in v3.0</span>
+            <h2 class="section-title">Three core workflows in one New Tab.</h2>
+            <p class="section-desc">Version 3 replaces flat link lists with multi-workspaces, a dual Open Tabs &amp;
+              Bookmarks sidebar, and collapsible grouped tasks.</p>
+          </div>
+          <span class="section-header-meta">Recorded directly from Tab&amp;Task 3.0</span>
         </div>
-    </footer>
 
+        <!-- Interactive Feature Tabs with real v3 onboarding .webm videos -->
+        <div class="feature-tabs-stage" id="featureTabsStage">
+          <div class="feature-tablist" role="tablist" aria-label="Tab&amp;Task v3 core features">
+            <button type="button" class="feature-tab-btn is-active" role="tab" aria-selected="true"
+              data-feature-tab="workspaces">
+              <span class="feature-tab-num">01</span>
+              <span class="feature-tab-label">Multi-Workspaces</span>
+              <span class="feature-tab-sub">Separate Work, Personal, and Side Projects without switching Chrome
+                profiles.</span>
+            </button>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+            <button type="button" class="feature-tab-btn" role="tab" aria-selected="false" data-feature-tab="sidebar">
+              <span class="feature-tab-num">02</span>
+              <span class="feature-tab-label">Open Tabs, Tab Groups &amp; Bookmarks</span>
+              <span class="feature-tab-sub">Drag entire Chrome Tab Groups or nested bookmark folders into any
+                workspace.</span>
+            </button>
+
+            <button type="button" class="feature-tab-btn" role="tab" aria-selected="false" data-feature-tab="tasks">
+              <span class="feature-tab-num">03</span>
+              <span class="feature-tab-label">Grouped Daily Tasks</span>
+              <span class="feature-tab-sub">Global to-do groups stay pinned beside your tabs as you switch
+                workspaces.</span>
+            </button>
+          </div>
+
+          <!-- Panel 1: Workspaces -->
+          <div class="feature-panel" role="tabpanel" data-feature-panel="workspaces">
+            <div>
+              <h3>Separate contexts without juggling Chrome profiles.</h3>
+              <p>Switch contexts using folder-style workspace tabs along the top of your canvas. Drag tabs to reorder
+                workspaces, rename inline, or drop any saved link onto another workspace tab to move it.</p>
+              <ul class="feature-list">
+                <li>Reopen an entire folder as a named <strong>Chrome Tab Group</strong> in one click.</li>
+                <li>Collapse or expand every folder at once to scan large workspaces cleanly.</li>
+                <li>Search across all workspaces with typo-tolerant Levenshtein matching.</li>
+              </ul>
+            </div>
+            <div class="media-frame">
+              <video data-feature-video autoplay loop muted playsinline preload="none" width="1280" height="720"
+                poster="assets/onboarding/step02.png"
+                aria-label="Screen recording of Multi-Workspaces and bookmark importing in Tab&amp;Task v3">
+                <source src="assets/onboarding/bookmark-workspace.webm" type="video/webm">
+              </video>
+            </div>
+          </div>
+
+          <!-- Panel 2: Dual Left Sidebar -->
+          <div class="feature-panel hidden" role="tabpanel" data-feature-panel="sidebar">
+            <div>
+              <h3>Live open tabs, Tab Groups, and bookmarks in one sidebar.</h3>
+              <p>Flip between live Open Tabs and your nested Chrome Bookmarks tree inside the left column. Filter
+                bookmarks in real time, then drag a link, Tab Group, or entire bookmark folder straight into a
+                collection.</p>
+              <ul class="feature-list">
+                <li>Multi-select open tabs with <kbd>Shift</kbd>+Click or marquee drag-select.</li>
+                <li>Press <kbd>Ctrl+G</kbd> / <kbd>Cmd+G</kbd> to group selected tabs into a Chrome Tab Group.</li>
+                <li>Drag saved links back into Open Tabs to launch them right where you want.</li>
+              </ul>
+            </div>
+            <div class="media-frame">
+              <video data-feature-video loop muted playsinline preload="none" width="1280" height="720"
+                poster="assets/onboarding/step01.png"
+                aria-label="Screen recording of dragging Open Tabs and Chrome Tab Groups into folders">
+                <source src="assets/onboarding/save-tab.webm" type="video/webm">
+              </video>
+            </div>
+          </div>
+
+          <!-- Panel 3: Grouped Tasks -->
+          <div class="feature-panel hidden" role="tabpanel" data-feature-panel="tasks">
+            <div>
+              <h3>Daily tasks that stay visible across every workspace.</h3>
+              <p>Organize work into collapsible Task Groups instead of one endless list. Click <strong>+ Add
+                  task</strong> to draft inline with <kbd>Enter</kbd> to save and <kbd>Esc</kbd> to cancel, or drag
+                tasks between groups to reprioritize.</p>
+              <ul class="feature-list">
+                <li>Checked items automatically sink to the bottom so active work stays on top.</li>
+                <li>Global scope keeps your tasks intact when you switch or delete a workspace.</li>
+                <li>Collapse the Tasks column anytime you want maximum room for tab folders.</li>
+              </ul>
+            </div>
+            <div class="media-frame">
+              <video data-feature-video loop muted playsinline preload="none" width="1280" height="720"
+                poster="assets/onboarding/step03.png"
+                aria-label="Screen recording of Grouped Tasks with inline drafting and auto-sink completion">
+                <source src="assets/onboarding/todos.webm" type="video/webm">
+              </video>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2-Column Bento: Quick Save Anywhere + Cloud Sync & Folder Sharing -->
+        <div class="bento-duo">
+          <!-- Left Bento: Quick Save Anywhere -->
+          <article id="quick-save" class="bento-card">
+            <div>
+              <span class="feature-tag">Quick Save Anywhere</span>
+              <h3>Save any page or hyperlink without leaving your tab.</h3>
+              <p>Use the toolbar popup to rename a page, pick a workspace, or create <strong>+ New Folder</strong>
+                inline with duplicate protection. Or right-click any link on the web to Quick Save it straight into your
+                last-used folder.</p>
+            </div>
+
+            <div class="quicksave-stage" aria-label="Quick Save popup and right-click context menu preview">
+              <div class="qs-popup-card">
+                <div class="qs-popup-top">
+                  <span class="qs-popup-brand">
+                    <svg width="17" height="10" viewBox="0 0 41 25" fill="none" aria-hidden="true">
+                      <path
+                        d="M20.4663 0.5C22.668 0.500033 24.2571 2.43396 25.6738 5.18829C27.3203 8.41145 28.7562 12.6309 30.7473 16.3228C32.1066 18.7842 33.7339 21.0111 35.8399 22.4176C37.2309 23.326 38.8555 23.9044 40.7659 23.9396C37.334 23.9397 29.1331 25.8437 26.8334 22.5645C25.962 21.2936 25.2886 19.2813 24.7261 17.0572C23.9022 13.721 23.308 9.90829 22.6267 6.99578C22.0405 4.50691 21.3829 2.7594 20.4718 2.7594C19.5608 2.75945 18.9033 4.50695 18.3171 6.99578C17.6358 9.85533 17.0416 13.721 16.2177 17.0042C15.6473 19.2813 14.9739 21.2936 14.0945 22.5645C11.7775 25.8686 3.45945 23.9411 0 23.9413C1.9528 23.9413 3.6184 23.3552 5.05428 22.4176C7.1794 21.0111 8.80678 18.7842 10.1852 16.2642C12.1763 12.6308 13.6123 8.35286 15.2588 5.18829C16.6756 2.43394 18.2646 0.5 20.4663 0.5Z"
+                        fill="currentColor" />
+                    </svg>
+                    <span>Tab&amp;Task</span>
+                  </span>
+                  <span class="qs-tag">Quick Save</span>
+                </div>
+                <div class="qs-popup-body">
+                  <div class="qs-active-tab">
+                    <span class="mock-fav" style="background:#2563eb;">M</span>
+                    <span>MDN · CSS color-scheme</span>
+                  </div>
+                  <div class="qs-field">
+                    <div class="qs-field-label"><span>Workspace</span></div>
+                    <div class="qs-select-mock"><span>Work</span><span>▾</span></div>
+                  </div>
+                  <div class="qs-field">
+                    <div class="qs-field-label">
+                      <span>Folder</span>
+                      <span class="qs-inline-link">+ New Folder</span>
+                    </div>
+                    <div class="qs-select-mock"><span>Product Launch v3</span><span>▾</span></div>
+                  </div>
+                  <div class="qs-save-btn">Save Current Tab</div>
+                </div>
+              </div>
+
+              <div class="qs-context-stack">
+                <div class="qs-context-card">
+                  <div class="qs-ctx-caption">Right-click any link</div>
+                  <div class="qs-ctx-item"><span>Open link in new tab</span></div>
+                  <div class="qs-ctx-item is-highlighted">
+                    <span>Save link to Tab&amp;Task</span>
+                    <span>▸</span>
+                  </div>
+                  <div class="qs-ctx-sub">
+                    <div class="qs-ctx-item is-highlighted"><span>Quick Save (Last used)</span></div>
+                    <div class="qs-ctx-item"><span>Work</span><span>▸</span></div>
+                    <div class="qs-ctx-item"><span>Personal</span><span>▸</span></div>
+                  </div>
+                </div>
+                <div class="qs-badge-confirm">✓ Saved to Product Launch v3</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Bento: Optional Cloud Sync & Folder Sharing -->
+          <article class="bento-card">
+            <div>
+              <span class="feature-tag">Sync &amp; Folder Sharing</span>
+              <h3>Optional cloud sync and public or private folder sharing.</h3>
+              <p>Start locally with zero sign-up. Sign in with a free Supabase account whenever you want real-time sync
+                across devices, public read-only folder links, or email invites with <strong>Can View</strong> and
+                <strong>Can Edit</strong> access.
+              </p>
+            </div>
+
+            <div class="share-stage" aria-label="Share Collection modal and Cloud Sync preview">
+              <div class="share-modal-mock">
+                <div class="share-modal-head">
+                  <div>
+                    <strong>Share "Product Launch v3"</strong>
+                    <span>6 saved links · Work</span>
+                  </div>
+                  <span class="share-sync-badge">● Realtime Sync</span>
+                </div>
+
+                <div class="share-modal-sec">
+                  <div class="share-row-between">
+                    <div>
+                      <div class="share-row-title">Share with Link</div>
+                      <div class="share-row-sub">Anyone with this link can view</div>
+                    </div>
+                    <span class="share-toggle-pill">
+                      <span>Public</span>
+                      <span class="share-switch-track" aria-hidden="true"><span
+                          class="share-switch-thumb"></span></span>
+                    </span>
+                  </div>
+                  <div class="share-url-row">
+                    <div class="share-url-box">uxcamp.vn/tabandtask/public_collection.html?id=8f3c</div>
+                    <span class="share-copy-chip">Copy</span>
+                  </div>
+                </div>
+
+                <div class="share-modal-sec">
+                  <div class="share-people-list">
+                    <div class="share-person-row">
+                      <span class="share-person-email">linh.design@uxcamp.vn</span>
+                      <span class="share-role-pill">Can Edit ▾</span>
+                    </div>
+                    <div class="share-person-row">
+                      <span class="share-person-email">minh.pm@uxcamp.vn</span>
+                      <span class="share-role-pill">Can View ▾</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Engineering Spec Sheet & v2 -> v3 Upgrade Path -->
+    <section class="specs-section" aria-labelledby="specs-heading">
+      <div class="container">
+        <div class="specs-layout">
+          <div>
+            <span class="section-kicker">Architecture &amp; Upgrade</span>
+            <h2 id="specs-heading" class="section-title">Fast enough to replace Chrome's New Tab.</h2>
+            <p class="section-desc">Built on local browser storage with zero remote code and automatic v2-to-v3 data
+              migration.</p>
+          </div>
+
+          <div class="specs-table">
+            <div class="spec-row">
+              <div class="spec-metric">0 ms</div>
+              <div class="spec-body">
+                <h3>Local-first startup</h3>
+                <p>Reads workspaces, folders, and tasks straight from <code>chrome.storage.local</code> so every new tab
+                  opens immediately, even completely offline.</p>
+              </div>
+            </div>
+
+            <div class="spec-row">
+              <div class="spec-metric">Fuzzy</div>
+              <div class="spec-body">
+                <h3>Typo-tolerant cross-workspace search</h3>
+                <p>Matches titles and URLs across every workspace using Levenshtein distance and Vietnamese diacritic
+                  folding, with Google Search fallback on Enter.</p>
+              </div>
+            </div>
+
+            <div class="spec-row">
+              <div class="spec-metric">v2 → v3</div>
+              <div class="spec-body">
+                <h3>Automatic upgrade with zero data loss</h3>
+                <p>Existing v2 folders move into your default Workspace and v2 to-dos into a default Task Group. Mixed
+                  v2 and v3 devices sharing one Cloud Sync account stay compatible.</p>
+              </div>
+            </div>
+
+            <div class="spec-row">
+              <div class="spec-metric">MV3</div>
+              <div class="spec-body">
+                <h3>Chromium compatible, adaptive Light &amp; Dark</h3>
+                <p>Runs on Chrome, Brave, Microsoft Edge, and Arc. Follows your OS color scheme automatically across
+                  five neutral surface tiers.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Privacy & Manifest V3 Disclosure (Compact 4-card + permission bar) -->
+    <section id="privacy" class="privacy-audit" aria-labelledby="privacy-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <span class="section-kicker">Privacy &amp; Permissions</span>
+            <h2 id="privacy-heading" class="section-title">Local-first storage. Zero browsing-history tracking.</h2>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="/tabandtask/privacy" data-track-privacy="privacy_strip">
+            Full Privacy Policy →
+          </a>
+        </div>
+
+        <div class="privacy-cards-grid">
+          <div class="privacy-mini-card">
+            <h3>No account required</h3>
+            <p>Use Tab&amp;Task 100% locally in Chrome. Cloud Sync and Folder Sharing are strictly opt-in.</p>
+          </div>
+
+          <div class="privacy-mini-card">
+            <h3>Zero-PII telemetry</h3>
+            <p>Never logs URLs, tab titles, bookmark names, task text, search queries, or raw email addresses.</p>
+          </div>
+
+          <div class="privacy-mini-card">
+            <h3>On-device favicons</h3>
+            <p>Uses Chrome's local <code>/_favicon/</code> API so saved URLs are never sent to external icon servers.
+            </p>
+          </div>
+
+          <div class="privacy-mini-card">
+            <h3>No ads or data selling</h3>
+            <p>Cloud data is isolated via PostgreSQL Row Level Security under Chrome Web Store Limited Use rules.</p>
+          </div>
+        </div>
+
+        <div class="perm-strip">
+          <div class="perm-pills">
+            <span>Manifest V3 permissions:</span>
+            <code>tabs</code>
+            <code>tabGroups</code>
+            <code>bookmarks</code>
+            <code>storage</code>
+            <code>favicon</code>
+            <code>contextMenus</code>
+            <code>uxcamp.vn/*</code>
+          </div>
+          <a href="/tabandtask/privacy#chrome-permissions"
+            style="font-weight:600;color:var(--text-strong);text-decoration:underline;text-underline-offset:3px;"
+            data-track-privacy="permission_bar">
+            Why each permission is required →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: FAQ (2-column layout, right-aligned chevron indicators) -->
+    <section id="faq" class="section-block" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-sidebar">
+            <span class="section-kicker">FAQ</span>
+            <h2 id="faq-heading" class="section-title">Common questions</h2>
+            <p>Questions about v2 upgrades, bug reports, or cloud account deletion?</p>
+            <a href="mailto:hello@uxcamp.vn">Email hello@uxcamp.vn →</a>
+          </div>
+
+          <div class="faq-list">
+            <details>
+              <summary>Is Tab&amp;Task free?</summary>
+              <div class="faq-answer">
+                <p>Yes. Multi-Workspaces, Chrome Tab Groups, Bookmarks import, Grouped Tasks, Quick Save, Cloud Sync,
+                  and Folder Sharing are all free to install and use.</p>
+              </div>
+            </details>
+
+            <details>
+              <summary>Do I have to create an account?</summary>
+              <div class="faq-answer">
+                <p>No. Everything works locally in your browser right after install. An account is optional and only
+                  needed for cross-device Cloud Sync or Folder Sharing.</p>
+              </div>
+            </details>
+
+            <details>
+              <summary>Will switching or deleting a Workspace affect my Tasks?</summary>
+              <div class="faq-answer">
+                <p>No. Tasks and Task Groups have global scope across your dashboard. Switching or deleting a Workspace
+                  only affects the folders inside that workspace.</p>
+              </div>
+            </details>
+
+            <details>
+              <summary>Can I share a folder with someone who doesn't use Tab&amp;Task?</summary>
+              <div class="faq-answer">
+                <p>Yes. Turn on <strong>Share with Link</strong> on any folder to generate a public read-only page
+                  (<code>uxcamp.vn/tabandtask/public_collection.html</code>) anyone can view in their browser. Switch it
+                  back to Private anytime to revoke access.</p>
+              </div>
+            </details>
+
+            <details>
+              <summary>How do I delete my account or cloud data?</summary>
+              <div class="faq-answer">
+                <p>Uninstalling Tab&amp;Task removes all local browser data automatically. To permanently delete your
+                  Cloud Sync account and synced records, email <a href="mailto:hello@uxcamp.vn">hello@uxcamp.vn</a> from
+                  your registered address with the subject "Account Deletion Request: Tab&amp;Task". Requests are
+                  completed within 14 days.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Full-Width Architectural Closing Band -->
+    <section id="contact" class="closing-band">
+      <div class="container">
+        <div class="closing-inner">
+          <div class="closing-copy">
+            <h2>Install Tab&amp;Task 3.0 in Chrome.</h2>
+            <p>Ready on your very next new tab. Free, offline-first, and compatible with Chrome, Brave, Edge, and Arc.
+            </p>
+          </div>
+          <div class="closing-actions">
+            <a class="btn btn-lg closing-btn-primary"
+              href="https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf" target="_blank"
+              rel="noopener noreferrer" data-track-cta="bottom_cta">
+              Add to Chrome
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Balanced 4-Column Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-link" href="/tabandtask/">
+            <svg class="brand-mark" viewBox="0 0 41 25" fill="none" aria-hidden="true">
+              <path
+                d="M20.4663 0.5C22.668 0.500033 24.2571 2.43396 25.6738 5.18829C27.3203 8.41145 28.7562 12.6309 30.7473 16.3228C32.1066 18.7842 33.7339 21.0111 35.8399 22.4176C37.2309 23.326 38.8555 23.9044 40.7659 23.9396C37.334 23.9397 29.1331 25.8437 26.8334 22.5645C25.962 21.2936 25.2886 19.2813 24.7261 17.0572C23.9022 13.721 23.308 9.90829 22.6267 6.99578C22.0405 4.50691 21.3829 2.7594 20.4718 2.7594C19.5608 2.75945 18.9033 4.50695 18.3171 6.99578C17.6358 9.85533 17.0416 13.721 16.2177 17.0042C15.6473 19.2813 14.9739 21.2936 14.0945 22.5645C11.7775 25.8686 3.45945 23.9411 0 23.9413C1.9528 23.9413 3.6184 23.3552 5.05428 22.4176C7.1794 21.0111 8.80678 18.7842 10.1852 16.2642C12.1763 12.6308 13.6123 8.35286 15.2588 5.18829C16.6756 2.43394 18.2646 0.5 20.4663 0.5Z"
+                fill="currentColor" />
+            </svg>
+            <span>Tab&amp;Task</span>
+          </a>
+          <p class="footer-brand-desc">Workspaces, Chrome Tab Groups, bookmarks, and grouped daily tasks in every new
+            tab. Built by <a href="https://uxcamp.vn" style="text-decoration:underline;">UXCamp</a>.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul class="footer-links">
+            <li><a href="#features">What's New (v3.0)</a></li>
+            <li><a href="#quick-save">Quick Save</a></li>
+            <li><a href="#privacy">Permissions</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Chrome</h4>
+          <ul class="footer-links">
+            <li><a href="https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf"
+                target="_blank" rel="noopener noreferrer" data-track-cta="footer">Chrome Web Store</a></li>
+            <li><a href="/tabandtask/uninstalled">Uninstall Feedback</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal &amp; Support</h4>
+          <ul class="footer-links">
+            <li><a href="/tabandtask/privacy" data-track-privacy="footer">Privacy Policy</a></li>
+            <li><a href="/tabandtask/terms">Terms of Service</a></li>
+            <li><a href="mailto:hello@uxcamp.vn">hello@uxcamp.vn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 UXCamp. All rights reserved.</span>
+        <span>Tab&amp;Task v3.0 · Manifest V3</span>
+      </div>
+    </div>
+  </footer>
 </body>
 
 </html>

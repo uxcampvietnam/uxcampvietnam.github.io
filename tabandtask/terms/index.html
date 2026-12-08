@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch {}
+  </script>
+
+  <title>Terms of Service — Tab&amp;Task Chrome Extension</title>
+  <meta name="description"
+    content="Terms of Service for Tab&amp;Task v3.0 Chrome Extension by UXCamp, covering local-first storage, optional Cloud Sync, Folder Sharing, acceptable use, and ownership.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://uxcamp.vn/tabandtask/terms">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/brand-mark.svg">
+  <link rel="alternate icon" type="image/png" sizes="48x48" href="../assets/icons/icon48.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+  <script src="../../script/libs/mixpanel.js" defer></script>
+  <script src="../app.js" defer></script>
+</head>
+
+<body data-page-type="terms">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="/tabandtask/" aria-label="Tab&amp;Task home">
+        <svg class="brand-mark" viewBox="0 0 41 25" fill="none" aria-hidden="true">
+          <path
+            d="M20.4663 0.5C22.668 0.500033 24.2571 2.43396 25.6738 5.18829C27.3203 8.41145 28.7562 12.6309 30.7473 16.3228C32.1066 18.7842 33.7339 21.0111 35.8399 22.4176C37.2309 23.326 38.8555 23.9044 40.7659 23.9396C37.334 23.9397 29.1331 25.8437 26.8334 22.5645C25.962 21.2936 25.2886 19.2813 24.7261 17.0572C23.9022 13.721 23.308 9.90829 22.6267 6.99578C22.0405 4.50691 21.3829 2.7594 20.4718 2.7594C19.5608 2.75945 18.9033 4.50695 18.3171 6.99578C17.6358 9.85533 17.0416 13.721 16.2177 17.0042C15.6473 19.2813 14.9739 21.2936 14.0945 22.5645C11.7775 25.8686 3.45945 23.9411 0 23.9413C1.9528 23.9413 3.6184 23.3552 5.05428 22.4176C7.1794 21.0111 8.80678 18.7842 10.1852 16.2642C12.1763 12.6308 13.6123 8.35286 15.2588 5.18829C16.6756 2.43394 18.2646 0.5 20.4663 0.5Z"
+            fill="currentColor" />
+        </svg>
+        <span>Tab&amp;Task</span>
+        <span class="brand-version">v3.0</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle"
+          aria-controls="site-menu">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="/tabandtask/#features">Features</a></li>
+          <li><a href="/tabandtask/#quick-save">Quick Save</a></li>
+          <li><a href="/tabandtask/privacy">Privacy</a></li>
+          <li><a href="/tabandtask/terms" aria-current="page">Terms</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn" title="Switch color theme">
+          <span class="icon-moon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <span class="sr-only">Switch to dark theme</span>
+          </span>
+          <span class="icon-sun">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="sr-only">Switch to light theme</span>
+          </span>
+        </button>
+
+        <a class="btn btn-primary header-cta"
+          href="https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf" target="_blank"
+          rel="noopener noreferrer" data-track-cta="navbar">
+          <span>Add to Chrome<span class="cta-suffix"> — Free</span></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="legal-shell">
+    <div class="container">
+      <div class="legal-layout">
+        <!-- Sticky Table of Contents -->
+        <aside class="legal-toc" aria-label="On this page">
+          <p class="legal-toc-title">On this page</p>
+          <ul>
+            <li><a href="#service-description" class="is-active">1. Description of Service</a></li>
+            <li><a href="#accounts-security">2. Accounts &amp; Security</a></li>
+            <li><a href="#folder-sharing">3. Sharing &amp; Acceptable Use</a></li>
+            <li><a href="#ownership-ip">4. Ownership &amp; IP</a></li>
+            <li><a href="#local-storage-backups">5. Local Storage &amp; Backups</a></li>
+            <li><a href="#third-party-links">6. Third-Party Links</a></li>
+            <li><a href="#updates-availability">7. Updates &amp; Availability</a></li>
+            <li><a href="#disclaimer">8. Disclaimers &amp; Liability</a></li>
+            <li><a href="#termination">9. Termination</a></li>
+            <li><a href="#privacy-contact">10. Privacy &amp; Contact</a></li>
+          </ul>
+        </aside>
+
+        <!-- Main Terms Document -->
+        <article class="legal-article">
+          <nav class="legal-doc-nav" aria-label="Legal documents">
+            <a href="/tabandtask/privacy">Privacy Policy</a>
+            <a href="/tabandtask/terms" aria-current="page">Terms of Service</a>
+          </nav>
+
+          <h1>Terms of Service — Tab&amp;Task</h1>
+
+          <dl class="legal-meta">
+            <div>
+              <dt>Effective Date</dt>
+              <dd>December 8, 2026</dd>
+            </div>
+            <div>
+              <dt>Last Updated</dt>
+              <dd>December 8, 2026</dd>
+            </div>
+            <div>
+              <dt>Applies To</dt>
+              <dd>Tab&amp;Task Chrome Extension (v3.0+) &amp; uxcamp.vn/tabandtask</dd>
+            </div>
+            <div>
+              <dt>Publisher</dt>
+              <dd>UXCamp (<a href="https://uxcamp.vn">uxcamp.vn</a>)</dd>
+            </div>
+          </dl>
+
+          <p>
+            By installing or using the <strong>Tab&amp;Task</strong> Chrome Extension or visiting any page under
+            <code>https://uxcamp.vn/tabandtask</code> (collectively, the <strong>"Service"</strong>), you agree to these
+            Terms of Service (<strong>"Terms"</strong>). If you do not agree, please uninstall the extension and stop
+            using the Service.
+          </p>
+
+          <h2 id="service-description">1. Description of the Service</h2>
+          <p>
+            Tab&amp;Task is a Chromium Manifest V3 productivity extension provided by <strong>UXCamp</strong> that
+            replaces your browser's default New Tab page and provides a toolbar Quick Save popup and right-click context
+            menu so you can:
+          </p>
+          <ul>
+            <li>Organize open browser tabs, Chrome Tab Groups, and bookmarks into Multi-Workspaces and Folders.</li>
+            <li>Manage daily tasks inside collapsible Task Groups with global scope across workspaces.</li>
+            <li>Optionally synchronize your data in real time across devices using a free Cloud Sync account and share
+              folders via public links or email collaborator invitations.</li>
+          </ul>
+
+          <h2 id="accounts-security">2. Accounts &amp; Security</h2>
+          <ul>
+            <li><strong>Optional registration:</strong> You can use Tab&amp;Task locally without creating an account.
+            </li>
+            <li><strong>Account responsibility:</strong> If you create an optional account for Cloud Sync or Folder
+              Sharing, you agree to provide a valid email address and keep your password confidential. You are
+              responsible for activity occurring under your account.</li>
+            <li><strong>Password recovery:</strong> Email verification and password reset links are sent to your
+              registered email address and redirected via <code>https://uxcamp.vn/</code> back into the Tab&amp;Task
+              extension. If you suspect unauthorized access, reset your password immediately or contact
+              <a href="mailto:hello@uxcamp.vn">hello@uxcamp.vn</a>.
+            </li>
+          </ul>
+
+          <h2 id="folder-sharing">3. Folder Sharing &amp; Acceptable Use</h2>
+          <p>
+            Signed-in users can share folders via a <strong>Public Link</strong>
+            (<code>uxcamp.vn/tabandtask/public_collection.html</code>) or by inviting collaborators by email
+            (<code>Can View</code> / <code>Can Edit</code>). When using sharing or any part of the Service, you agree
+            <strong>not</strong> to:
+          </p>
+          <ul>
+            <li>Publish or distribute links leading to malware, phishing pages, illegal content, hate speech,
+              harassment, or materials that infringe third-party intellectual property or privacy rights.</li>
+            <li>Attempt to bypass PostgreSQL Row Level Security, scrape other users' private or unlisted collections,
+              probe, reverse-engineer, overload, or disrupt our backend infrastructure (Supabase or
+              <code>uxcamp.vn</code>).
+            </li>
+            <li>Use automated scripts to abuse account registration, password reset emails, collaborator invitations, or
+              cloud storage limits.</li>
+          </ul>
+          <p>
+            You are solely responsible for the links and content you choose to publish publicly. UXCamp reserves the
+            right to disable public access to any shared collection or suspend accounts that violate these rules or pose
+            a security risk to other users.
+          </p>
+
+          <h2 id="ownership-ip">4. Ownership &amp; Intellectual Property</h2>
+          <ul>
+            <li><strong>Your Content:</strong> You retain 100% ownership of all workspaces, folder names, saved links,
+              and task text (<strong>"User Content"</strong>) you create in Tab&amp;Task. When you enable Cloud Sync or
+              Folder Sharing, you grant UXCamp only the limited, non-exclusive technical license required to store,
+              transmit, synchronize, and display your User Content to you and the recipients you authorize.</li>
+            <li><strong>Our Property:</strong> The Tab&amp;Task name, brand mark, UI design system, source code, and
+              website content are owned by UXCamp and protected by applicable intellectual property laws. Installing the
+              extension grants you a personal, non-exclusive, revocable license to use it for lawful personal or
+              professional productivity. You may not copy, resell, or redistribute the extension as your own product
+              without prior written permission.</li>
+          </ul>
+
+          <h2 id="local-storage-backups">5. Local Storage, Sync &amp; Backups</h2>
+          <ul>
+            <li><strong>Local-Only Data Notice:</strong> Tab&amp;Task runs <strong>Local-First</strong>. If you choose
+              not to enable Cloud Sync, your data resides exclusively inside your local browser storage. Clearing
+              browser data, resetting your Chrome profile, or uninstalling the extension may permanently remove unsynced
+              local data that UXCamp cannot recover.</li>
+            <li>While we take reasonable engineering measures to maintain reliable Cloud Sync and backward compatibility
+              across versions (including v2 to v3 upgrades), you remain responsible for keeping independent backups of
+              critical links or notes.</li>
+          </ul>
+
+          <h2 id="third-party-links">6. Third-Party Links &amp; Services</h2>
+          <p>
+            Tab&amp;Task stores and opens links to third-party websites that you choose to save. UXCamp does not
+            control, endorse, or assume responsibility for the content, availability, security, or privacy practices of
+            any external website you save or visit through Tab&amp;Task.
+          </p>
+
+          <h2 id="updates-availability">7. Service Availability &amp; Updates</h2>
+          <p>
+            We continually improve Tab&amp;Task and may release updates, refine features, or migrate data schemas (such
+            as upgrading from v2 to v3) automatically via the Chrome Web Store. While we aim for high availability of
+            Cloud Sync and public collection pages, we do not guarantee 100% uptime or uninterrupted, error-free
+            operation.
+          </p>
+
+          <h2 id="disclaimer">8. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+          <p>
+            THE SERVICE IS PROVIDED <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> WITHOUT WARRANTIES OF
+            ANY KIND, EXPRESS OR IMPLIED, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+            PURPOSE, OR NON-INFRINGEMENT.
+          </p>
+          <p>
+            TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, UXCAMP SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+            SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS, OR PRODUCTIVITY ARISING FROM YOUR
+            USE OF OR INABILITY TO USE THE SERVICE.
+          </p>
+
+          <h2 id="termination">9. Termination &amp; Changes to These Terms</h2>
+          <p>
+            You may stop using Tab&amp;Task at any time by uninstalling the extension from Chrome and, if desired,
+            requesting permanent cloud account deletion via <a href="mailto:hello@uxcamp.vn">hello@uxcamp.vn</a>. We may
+            suspend or terminate cloud accounts that materially breach these Terms or engage in abusive activity.
+          </p>
+          <p>
+            We may revise these Terms from time to time. Updated Terms will be posted on this page with a revised
+            <strong>Last Updated</strong> date. Continued use of Tab&amp;Task after changes take effect means you accept
+            the updated Terms.
+          </p>
+
+          <h2 id="privacy-contact">10. Privacy &amp; Contact</h2>
+          <p>
+            Your use of Tab&amp;Task is also governed by our <a href="/tabandtask/privacy">Privacy Policy</a>. For
+            questions about these Terms, abuse reports, or support requests, contact us:
+          </p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:hello@uxcamp.vn">hello@uxcamp.vn</a></li>
+            <li><strong>Website:</strong> <a href="https://uxcamp.vn/tabandtask">https://uxcamp.vn/tabandtask</a></li>
+            <li><strong>Privacy Policy:</strong> <a href="/tabandtask/privacy">https://uxcamp.vn/tabandtask/privacy</a>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-block-start: 0;">
+        <span>© 2026 UXCamp. All rights reserved.</span>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;">
+          <a href="/tabandtask/">Landing Page</a>
+          <a href="/tabandtask/privacy">Privacy Policy</a>
+          <a href="/tabandtask/terms">Terms of Service</a>
+          <a href="mailto:hello@uxcamp.vn">hello@uxcamp.vn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

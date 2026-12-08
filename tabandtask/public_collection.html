@@ -2,259 +2,327 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shared Collection - Tab & Task</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch {}
+  </script>
 
-    <link rel="stylesheet" href="../style/style.css">
-    <link rel="stylesheet" href="../style/definition.css">
-    <link rel="icon" href="../asset/icon/tab-task-favicon.svg">
-    <script src="../script/libs/svg-inject.min.js"></script>
+  <title>Shared Collection — Tab&amp;Task</title>
+  <meta name="description" content="View a publicly shared Tab&amp;Task folder collection.">
+  <meta name="robots" content="noindex, nofollow">
 
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script src="config.js"></script>
-    <style>
-        .hidden {
-            display: none;
-        }
+  <link rel="icon" type="image/svg+xml" href="assets/brand-mark.svg">
+  <link rel="alternate icon" type="image/png" sizes="48x48" href="assets/icons/icon48.png">
 
-        .favicon {
-            width: 24px;
-            height: 24px;
-        }
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
 
-        body {
-            display: flex;
-            justify-content: center;
-            align-items: flex-start;
-            padding-top: 50px;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 800px;
-            padding: 24px;
-            margin-bottom: 120px;
-        }
-
-        .collection-header {
-            width: 100%;
-            margin-bottom: 12px;
-            text-align: left;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex-direction: row;
-        }
-
-        .savedTabList {
-            display: flex;
-            align-items: center;
-            align-content: center;
-            gap: 4px;
-            align-self: stretch;
-            padding-inline-start: 0px !important;
-            margin: 0px;
-            padding-top: 12px;
-            overflow: hidden;
-            flex-direction: column;
-        }
-
-        .savedTabItem span {
-            @supports (-webkit-line-clamp: 1) {
-                overflow: hidden;
-                text-overflow: ellipsis;
-                white-space: initial;
-                display: -webkit-box;
-                -webkit-line-clamp: 1;
-                -webkit-box-orient: vertical;
-            }
-        }
-
-        .error-message {
-            background-color: var(--alternative-foreground-red);
-            padding: 20px;
-            color: var(--main-colors-background-b100);
-            border-radius: 8px;
-        }
-
-        /* Override styles for standalone page */
-        .savedTabItem {
-            display: flex;
-            box-sizing: border-box;
-            width: 100%;
-            padding: 12px;
-            align-items: center;
-            gap: 8px;
-            /* flex: 1 0 0; */
-            border: 1px solid var(--transparent-foreground-main-color-10);
-            background-color: var(--saved-tab-item-background);
-            overflow: hidden;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-
-        .savedTabItem:hover {
-            background-color: var(--saved-tab-item-background-hover);
-        }
-
-        .shared-tag-view {
-            background: var(--transparent-foreground-main-color-10);
-            color: var(--main-colors-foreground-f800);
-        }
-
-        .shared-tag {
-            padding: 2px 8px;
-            border-radius: 20px;
-            color: var(--main-colors-foreground-f-500-main);
-            border: 0.5px solid var(--main-colors-background-b500);
-        }
-
-        .bootcamp-title-full {
-            margin-bottom: 32px;
-            border-bottom: 0.5px solid var(--main-colors-background-b500, #262A35);
-            padding-bottom: 32px;
-        }
-    </style>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="../script/libs/mixpanel.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 
-<body>
-    <div class="container">
-        <div class="row bootcamp-title-full">
-            <div class="col-9">
-                <div class="h6 text-logo"><a href="../index.html">UXCAMP VIETNAM</a></div>
-                <div class="title medium" style="color: var(--main-colors-foreground-f300);">Tab & Task</div>
-                <div class="h6 extralight sub-title"><i>Managing your tab and todos</i></div>
-            </div>
-            <a href=" https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf" target="_blank"
-                class="col-3 d-flex justify-content-end">
-                <img class="download-on-store" style="width: 100%;" src="../asset/icon/Available Chrome Web Store.svg"
-                    onload="SVGInject(this)">
-            </a>
-        </div>
-        <div class="row">
-            <p id="loading" class="col-12">Loading collection...</p>
-            <div id="content" class="hidden col-12">
-                <div class="collection-header">
-                    <span class="collection-title font-sans-h4" id="folderTitle"></span>
-                    <div class="shared-tag-view shared-tag font-sans-x-small">public</div>
-                    <p class="collection-meta font-sans-x-small" id="folderMeta"></p>
-                </div>
-                <ul class="savedTabList col-12" id="tabList"></ul>
-            </div>
-            <p id="error" class="hidden error-message col-12"></p>
-        </div>
+<body data-page-type="public_collection">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="/tabandtask/" aria-label="Tab&amp;Task home">
+        <svg class="brand-mark" viewBox="0 0 41 25" fill="none" aria-hidden="true">
+          <path
+            d="M20.4663 0.5C22.668 0.500033 24.2571 2.43396 25.6738 5.18829C27.3203 8.41145 28.7562 12.6309 30.7473 16.3228C32.1066 18.7842 33.7339 21.0111 35.8399 22.4176C37.2309 23.326 38.8555 23.9044 40.7659 23.9396C37.334 23.9397 29.1331 25.8437 26.8334 22.5645C25.962 21.2936 25.2886 19.2813 24.7261 17.0572C23.9022 13.721 23.308 9.90829 22.6267 6.99578C22.0405 4.50691 21.3829 2.7594 20.4718 2.7594C19.5608 2.75945 18.9033 4.50695 18.3171 6.99578C17.6358 9.85533 17.0416 13.721 16.2177 17.0042C15.6473 19.2813 14.9739 21.2936 14.0945 22.5645C11.7775 25.8686 3.45945 23.9411 0 23.9413C1.9528 23.9413 3.6184 23.3552 5.05428 22.4176C7.1794 21.0111 8.80678 18.7842 10.1852 16.2642C12.1763 12.6308 13.6123 8.35286 15.2588 5.18829C16.6756 2.43394 18.2646 0.5 20.4663 0.5Z"
+            fill="currentColor" />
+        </svg>
+        <span>Tab&amp;Task</span>
+        <span class="brand-version">Shared Folder</span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn" title="Switch color theme">
+          <span class="icon-moon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <span class="sr-only">Switch to dark theme</span>
+          </span>
+          <span class="icon-sun">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="sr-only">Switch to light theme</span>
+          </span>
+        </button>
+
+        <a class="btn btn-primary header-cta"
+          href="https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf" target="_blank"
+          rel="noopener noreferrer" data-track-cta="public_collection_header">
+          <span>Add to Chrome<span class="cta-suffix"> — Free</span></span>
+        </a>
+      </div>
     </div>
+  </header>
 
+  <main id="main-content" class="collection-shell">
+    <div class="container">
+      <div class="collection-wrap">
 
-    <script>
-        if (!window.SUPABASE_CONFIG) {
-            console.warn("SUPABASE_CONFIG not found. Please ensure config.js is present or keys are set.");
+        <!-- Loading state -->
+        <div id="loading" class="state-panel" role="status" aria-live="polite">
+          <h2>Loading shared collection…</h2>
+          <p>Fetching links from Tab&amp;Task Cloud Sync.</p>
+        </div>
+
+        <!-- Loaded Collection Content -->
+        <div id="content" class="hidden">
+          <div class="collection-top-bar">
+            <div class="collection-title-group">
+              <h1 id="folderTitle">Shared Collection</h1>
+              <div class="collection-meta-row">
+                <span class="badge-public">Public link</span>
+                <span id="folderMeta">0 tabs</span>
+              </div>
+            </div>
+          </div>
+
+          <ul class="shared-tab-list" id="tabList"></ul>
+        </div>
+
+        <!-- Private / Not Found / Error state -->
+        <div id="error" class="state-panel hidden" role="alert">
+          <h2 id="errorTitle">Collection unavailable</h2>
+          <p id="errorMessage">This collection is private or no longer available.</p>
+          <a class="btn btn-secondary" href="/tabandtask/">Back to Tab&amp;Task</a>
+        </div>
+
+        <!-- Editorial Tab&Task v3 Promo Showcase Card -->
+        <aside class="promo-showcase-card" aria-label="Try Tab&amp;Task Chrome Extension">
+          <div class="promo-showcase-copy">
+            <div class="promo-brand-row">
+              <svg class="promo-brand-mark" viewBox="0 0 41 25" fill="none" aria-hidden="true">
+                <path
+                  d="M20.4663 0.5C22.668 0.500033 24.2571 2.43396 25.6738 5.18829C27.3203 8.41145 28.7562 12.6309 30.7473 16.3228C32.1066 18.7842 33.7339 21.0111 35.8399 22.4176C37.2309 23.326 38.8555 23.9044 40.7659 23.9396C37.334 23.9397 29.1331 25.8437 26.8334 22.5645C25.962 21.2936 25.2886 19.2813 24.7261 17.0572C23.9022 13.721 23.308 9.90829 22.6267 6.99578C22.0405 4.50691 21.3829 2.7594 20.4718 2.7594C19.5608 2.75945 18.9033 4.50695 18.3171 6.99578C17.6358 9.85533 17.0416 13.721 16.2177 17.0042C15.6473 19.2813 14.9739 21.2936 14.0945 22.5645C11.7775 25.8686 3.45945 23.9411 0 23.9413C1.9528 23.9413 3.6184 23.3552 5.05428 22.4176C7.1794 21.0111 8.80678 18.7842 10.1852 16.2642C12.1763 12.6308 13.6123 8.35286 15.2588 5.18829C16.6756 2.43394 18.2646 0.5 20.4663 0.5Z"
+                  fill="currentColor" />
+              </svg>
+              <span>Tab&amp;Task 3.0</span>
+            </div>
+
+            <h2>Keep your own tabs this organized.</h2>
+            <p>Turn every Chrome new tab into dedicated workspaces for open tabs, Chrome Tab Groups, bookmarks, and
+              daily tasks. Opens in 0ms and works offline.</p>
+
+            <ul class="promo-chips" aria-label="Key features">
+              <li>Multi-Workspaces</li>
+              <li>Chrome Tab Groups</li>
+              <li>Grouped Tasks</li>
+            </ul>
+
+            <div class="promo-actions">
+              <a class="btn promo-btn-primary"
+                href="https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf" target="_blank"
+                rel="noopener noreferrer" data-track-cta="public_collection_footer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="12" r="3.6" fill="currentColor" />
+                  <path d="M12 8.4h8.6M8.9 13.8L4.6 6.4M15.1 13.8l-4.3 7.4" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+                <span>Add to Chrome — Free</span>
+              </a>
+              <a class="promo-link-secondary" href="/tabandtask/">Explore v3.0 →</a>
+            </div>
+          </div>
+
+          <div class="promo-showcase-visual">
+            <img src="assets/promo-showcase.jpg" width="1280" height="720" loading="lazy"
+              alt="3D illustration of Tab&amp;Task workspaces with open tabs, Chrome Tab Groups, folder collections, and grouped tasks">
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-block-start: 0;">
+        <span>© 2026 UXCamp. All rights reserved.</span>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;">
+          <a href="/tabandtask/">Tab&amp;Task</a>
+          <a href="/tabandtask/privacy">Privacy Policy</a>
+          <a href="/tabandtask/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const FALLBACK_ICON = "assets/icons/icon48.png";
+
+      function getSafeUrl(rawUrl) {
+        if (!rawUrl || typeof rawUrl !== "string") return null;
+        try {
+          const parsed = new URL(rawUrl);
+          if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+            return parsed;
+          }
+          return null;
+        } catch {
+          return null;
+        }
+      }
+
+      function showError(message) {
+        document.getElementById("loading").classList.add("hidden");
+        document.getElementById("content").classList.add("hidden");
+        const errPanel = document.getElementById("error");
+        const errMsg = document.getElementById("errorMessage");
+        if (errMsg) errMsg.textContent = message;
+        errPanel.classList.remove("hidden");
+      }
+
+      function renderCollection(folder, tabs) {
+        document.getElementById("loading").classList.add("hidden");
+        document.getElementById("error").classList.add("hidden");
+        document.getElementById("content").classList.remove("hidden");
+
+        const title = folder.name || "Untitled Collection";
+        document.getElementById("folderTitle").textContent = title;
+        document.title = `${title} — Shared Tab&Task Collection`;
+
+        const list = document.getElementById("tabList");
+        list.textContent = "";
+
+        const safeTabs = Array.isArray(tabs) ? tabs : [];
+        document.getElementById("folderMeta").textContent =
+          safeTabs.length === 1 ? "1 saved tab" : `${safeTabs.length} saved tabs`;
+
+        if (safeTabs.length === 0) {
+          const empty = document.createElement("li");
+          empty.className = "state-panel";
+          const p = document.createElement("p");
+          p.style.margin = "0 auto";
+          p.textContent = "This folder does not have any saved tabs yet.";
+          empty.appendChild(p);
+          list.appendChild(empty);
+          return;
         }
 
-        async function loadPublicCollection() {
-            const params = new URLSearchParams(window.location.search);
-            const folderId = params.get('id');
+        safeTabs.forEach((tab) => {
+          const parsedUrl = getSafeUrl(tab.url);
+          if (!parsedUrl) return;
 
-            if (!folderId) {
-                showError("No collection ID specified.");
-                return;
-            }
+          const li = document.createElement("li");
+          const a = document.createElement("a");
+          a.className = "shared-tab-link";
+          a.href = parsedUrl.href;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
 
-            if (!window.SUPABASE_CONFIG) {
-                showError("Configuration missing. Please checking console.");
-                return;
-            }
+          const img = document.createElement("img");
+          img.className = "shared-tab-favicon";
+          img.alt = "";
+          img.loading = "lazy";
+          const safeFavicon = getSafeUrl(tab.favicon);
+          img.src = safeFavicon ? safeFavicon.href : FALLBACK_ICON;
+          img.addEventListener("error", () => {
+            img.src = FALLBACK_ICON;
+          });
 
-            const supabase = window.supabase.createClient(window.SUPABASE_CONFIG.url, window.SUPABASE_CONFIG.anonKey);
+          const info = document.createElement("div");
+          info.className = "shared-tab-info";
 
-            try {
-                // 1. Fetch Folder
-                // Use maybeSingle() so that when RLS returns 0 rows (private/non-existent folder)
-                // we get null instead of a hard PGRST116 error.
-                const { data: folder, error: folderError } = await supabase
-                    .from('folders')
-                    .select('*')
-                    .eq('id', folderId)
-                    .eq('is_deleted', false)
-                    .maybeSingle();
+          const titleSpan = document.createElement("span");
+          titleSpan.className = "shared-tab-title";
+          titleSpan.textContent = tab.title || parsedUrl.hostname;
 
-                if (folderError) throw folderError;
-                if (!folder) throw new Error("Collection not found or is not publicly accessible.");
-                if (!folder.is_public) {
-                    // Check if we are logged in? 
-                    // For public view, if is_public is false, we try to see if user has access via share?
-                    // But this page is "Public Access Page". If it's private and user is not logged in, it fails.
-                    // If user IS logged in, they might see it.
-                    const { data: { session } } = await supabase.auth.getSession();
-                    if (!session) {
-                        throw new Error("This collection is private.");
-                    }
-                    // If logged in, RLS will handle visibility.
-                }
+          const domainSpan = document.createElement("span");
+          domainSpan.className = "shared-tab-domain";
+          domainSpan.textContent = parsedUrl.hostname.replace(/^www\./, "");
 
-                // 2. Fetch Tabs
-                const { data: tabs, error: tabsError } = await supabase
-                    .from('tabs')
-                    .select('*')
-                    .eq('folder_id', folderId)
-                    .eq('is_deleted', false)
-                    .order('position');
+          info.appendChild(titleSpan);
+          info.appendChild(domainSpan);
+          a.appendChild(img);
+          a.appendChild(info);
+          li.appendChild(a);
+          list.appendChild(li);
+        });
+      }
 
-                if (tabsError) throw tabsError;
+      async function loadPublicCollection() {
+        const params = new URLSearchParams(window.location.search);
+        const folderId = params.get("id");
 
-                renderCollection(folder, tabs);
-
-            } catch (err) {
-                console.error(err);
-                if (err.message.toString().includes("invalid input syntax for type uuid")) {
-                    showError("Collection not found. Invalid ID format.");
-                } else {
-                    showError(err.message || "Failed to load collection.");
-                }
-            }
+        if (!folderId) {
+          showError("This collection link is missing a collection ID.");
+          return;
         }
 
-        function renderCollection(folder, tabs) {
-            document.getElementById('loading').classList.add('hidden');
-            document.getElementById('content').classList.remove('hidden');
+        if (!window.SUPABASE_CONFIG || !window.supabase) {
+          showError("Unable to connect right now. Please refresh and try again.");
+          return;
+        }
 
-            document.getElementById('folderTitle').textContent = folder.name || "Untitled Collection";
-            document.title = "Shared folder: " + (folder.name || "Untitled Collection");
-            document.getElementById('folderMeta').textContent = `${tabs.length} items`; // • Created ${new Date(folder.created_at).toLocaleDateString()}
+        const supabase = window.supabase.createClient(
+          window.SUPABASE_CONFIG.url,
+          window.SUPABASE_CONFIG.anonKey
+        );
 
-            const list = document.getElementById('tabList');
-            list.innerHTML = '';
+        try {
+          const { data: folder, error: folderError } = await supabase
+            .from("folders")
+            .select("*")
+            .eq("id", folderId)
+            .eq("is_deleted", false)
+            .maybeSingle();
 
-            if (tabs.length === 0) {
-                list.innerHTML = '<li style="color: var(--main-colors-foreground-f700);">No tabs in this collection.</li>';
-                return;
+          if (folderError) throw folderError;
+          if (!folder) {
+            showError("This collection is private or no longer available.");
+            return;
+          }
+
+          if (!folder.is_public) {
+            const { data: { session } } = await supabase.auth.getSession();
+            if (!session) {
+              showError("This collection is private or no longer available.");
+              return;
             }
+          }
 
-            tabs.forEach(tab => {
-                const li = document.createElement('li');
-                li.className = 'savedTabItem';
-                li.onclick = () => window.open(tab.url, '_blank');
+          const { data: tabs, error: tabsError } = await supabase
+            .from("tabs")
+            .select("*")
+            .eq("folder_id", folderId)
+            .eq("is_deleted", false)
+            .order("position", { ascending: true });
 
-                li.innerHTML = `
-                    <img class="favicon" src="${tab.favicon || '../asset/icon/eye.svg'}" alt="icon" onerror="this.src='../asset/icon/eye.svg'">
-                    <span class="font-sans-paragraph">${tab.title}</span>
-                `;
-                list.appendChild(li);
-            });
+          if (tabsError) throw tabsError;
+
+          renderCollection(folder, tabs);
+        } catch (err) {
+          console.error("Error loading public collection:", err);
+          showError("This collection is private or no longer available.");
         }
+      }
 
-        function showError(msg) {
-            document.getElementById('loading').classList.add('hidden');
-            const errDiv = document.getElementById('error');
-            errDiv.textContent = msg;
-            errDiv.classList.remove('hidden');
-        }
-
-        document.addEventListener('DOMContentLoaded', loadPublicCollection);
-    </script>
+      document.addEventListener("DOMContentLoaded", loadPublicCollection);
+    })();
+  </script>
 </body>
 
 </html>

@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch {}
+  </script>
+
+  <title>Privacy Policy — Tab&amp;Task Chrome Extension</title>
+  <meta name="description"
+    content="Privacy Policy for Tab&amp;Task v3.0 Chrome Extension by UXCamp. Learn about our Local-First storage, Zero-PII telemetry, Chrome permissions, Supabase Cloud Sync, and your data deletion rights.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://uxcamp.vn/tabandtask/privacy">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/brand-mark.svg">
+  <link rel="alternate icon" type="image/png" sizes="48x48" href="../assets/icons/icon48.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+  <script src="../../script/libs/mixpanel.js" defer></script>
+  <script src="../app.js" defer></script>
+</head>
+
+<body data-page-type="privacy">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="/tabandtask/" aria-label="Tab&amp;Task home">
+        <svg class="brand-mark" viewBox="0 0 41 25" fill="none" aria-hidden="true">
+          <path
+            d="M20.4663 0.5C22.668 0.500033 24.2571 2.43396 25.6738 5.18829C27.3203 8.41145 28.7562 12.6309 30.7473 16.3228C32.1066 18.7842 33.7339 21.0111 35.8399 22.4176C37.2309 23.326 38.8555 23.9044 40.7659 23.9396C37.334 23.9397 29.1331 25.8437 26.8334 22.5645C25.962 21.2936 25.2886 19.2813 24.7261 17.0572C23.9022 13.721 23.308 9.90829 22.6267 6.99578C22.0405 4.50691 21.3829 2.7594 20.4718 2.7594C19.5608 2.75945 18.9033 4.50695 18.3171 6.99578C17.6358 9.85533 17.0416 13.721 16.2177 17.0042C15.6473 19.2813 14.9739 21.2936 14.0945 22.5645C11.7775 25.8686 3.45945 23.9411 0 23.9413C1.9528 23.9413 3.6184 23.3552 5.05428 22.4176C7.1794 21.0111 8.80678 18.7842 10.1852 16.2642C12.1763 12.6308 13.6123 8.35286 15.2588 5.18829C16.6756 2.43394 18.2646 0.5 20.4663 0.5Z"
+            fill="currentColor" />
+        </svg>
+        <span>Tab&amp;Task</span>
+        <span class="brand-version">v3.0</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle"
+          aria-controls="site-menu">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="/tabandtask/#features">Features</a></li>
+          <li><a href="/tabandtask/#quick-save">Quick Save</a></li>
+          <li><a href="/tabandtask/privacy" aria-current="page">Privacy</a></li>
+          <li><a href="/tabandtask/terms">Terms</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn" title="Switch color theme">
+          <span class="icon-moon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <span class="sr-only">Switch to dark theme</span>
+          </span>
+          <span class="icon-sun">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="sr-only">Switch to light theme</span>
+          </span>
+        </button>
+
+        <a class="btn btn-primary header-cta"
+          href="https://chromewebstore.google.com/detail/tabtask/ldeceampkbbeigojeglgajnceomfohlf" target="_blank"
+          rel="noopener noreferrer" data-track-cta="navbar">
+          <span>Add to Chrome<span class="cta-suffix"> — Free</span></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="legal-shell">
+    <div class="container">
+      <div class="legal-layout">
+        <!-- Sticky Table of Contents -->
+        <aside class="legal-toc" aria-label="On this page">
+          <p class="legal-toc-title">On this page</p>
+          <ul>
+            <li><a href="#at-a-glance" class="is-active">Privacy at a Glance</a></li>
+            <li><a href="#information-we-collect">1. Information We Collect</a></li>
+            <li><a href="#chrome-permissions">2. Chrome Permissions &amp; Hosts</a></li>
+            <li><a href="#folder-sharing">3. Folder Sharing &amp; Public Links</a></li>
+            <li><a href="#third-party-providers">4. Third-Party Providers</a></li>
+            <li><a href="#limited-use">5. CWS Limited Use Compliance</a></li>
+            <li><a href="#security-retention">6. Security &amp; Retention</a></li>
+            <li><a href="#your-rights">7. Your Rights &amp; Data Deletion</a></li>
+            <li><a href="#childrens-privacy">8. Children's Privacy</a></li>
+            <li><a href="#policy-changes">9. Changes to This Policy</a></li>
+            <li><a href="#contact-us">10. Contact Us</a></li>
+          </ul>
+        </aside>
+
+        <!-- Main Privacy Policy Document -->
+        <article class="legal-article">
+          <nav class="legal-doc-nav" aria-label="Legal documents">
+            <a href="/tabandtask/privacy" aria-current="page">Privacy Policy</a>
+            <a href="/tabandtask/terms">Terms of Service</a>
+          </nav>
+
+          <h1>Privacy Policy — Tab&amp;Task</h1>
+
+          <dl class="legal-meta">
+            <div>
+              <dt>Effective Date</dt>
+              <dd>December 8, 2026</dd>
+            </div>
+            <div>
+              <dt>Last Updated</dt>
+              <dd>December 8, 2026</dd>
+            </div>
+            <div>
+              <dt>Applies To</dt>
+              <dd>Tab&amp;Task Chrome Extension (v3.0.0+) &amp; uxcamp.vn/tabandtask</dd>
+            </div>
+            <div>
+              <dt>Publisher</dt>
+              <dd>UXCamp (<a href="https://uxcamp.vn">uxcamp.vn</a>)</dd>
+            </div>
+          </dl>
+
+          <p>
+            Tab&amp;Task is a Chrome productivity extension that replaces your browser's New Tab page so you can
+            organize open tabs, Chrome Tab Groups, and bookmarks into workspaces and manage daily tasks. We designed
+            Tab&amp;Task with a <strong>Local-First, Privacy-First</strong> architecture. This Privacy Policy explains
+            what information is processed, where it is stored, why each browser permission is required, and how you
+            control or delete your data.
+          </p>
+
+          <section id="at-a-glance" class="glance-box">
+            <h2>Privacy at a Glance</h2>
+            <ul>
+              <li><strong>Works locally without an account:</strong> Use Tab&amp;Task completely offline. Your
+                workspaces, folders, saved tabs, and tasks stay in your browser's local storage unless you opt in to
+                Cloud Sync.</li>
+              <li><strong>No browsing-history tracking:</strong> We never send your personal URLs, tab titles, bookmark
+                contents, task text, search queries, or raw email address to analytics services.</li>
+              <li><strong>No ads, no data selling:</strong> We do not show ads, sell your data, or transfer user data to
+                third parties for advertising, data brokering, or creditworthiness purposes.</li>
+              <li><strong>Full user control:</strong> Revoke public folder links, remove collaborators, clear local
+                storage, or request permanent deletion of your cloud account and synced records at any time.</li>
+            </ul>
+          </section>
+
+          <h2 id="information-we-collect">1. Information We Collect and How It Is Used</h2>
+          <p>
+            Tab&amp;Task follows a <strong>Local-First</strong> architecture. What data is processed depends on whether
+            you use the extension in <strong>Local-Only (Guest) Mode</strong> or <strong>Signed-In (Cloud Sync)
+              Mode</strong>.
+          </p>
+
+          <h3>1.1. Data Stored Locally on Your Device (Guest &amp; Signed-In Users)</h3>
+          <p>
+            When you use Tab&amp;Task, the following data is stored locally inside your Chrome browser
+            (<code>chrome.storage.local</code> and <code>localStorage</code>) so the New Tab dashboard and Quick Save
+            popup load in milliseconds and work offline:
+          </p>
+          <ul>
+            <li>Workspaces, folder collections, and saved tab titles, URLs, domains, and sort order.</li>
+            <li>Task groups, task text, completion status, timestamps, and sort order.</li>
+            <li>UI preferences (collapsed sidebar or folder states, active workspace, onboarding status, and last-used
+              Quick Save folder).</li>
+            <li>Cached authentication session and sync state (only if signed in).</li>
+          </ul>
+          <p>
+            In <strong>Local-Only Mode</strong>, none of your workspace, tab, bookmark, or task data leaves your
+            browser.
+          </p>
+
+          <h3>1.2. Account &amp; Cloud Sync Data (Optional — Only When You Sign Up or Log In)</h3>
+          <p>
+            Creating an account is completely optional. If you choose to create an account to enable cross-device Cloud
+            Sync or Folder Sharing, we collect and store the following on <strong>Supabase</strong>:
+          </p>
+          <ul>
+            <li><strong>Account &amp; authentication information:</strong> Your email address and authentication
+              credentials/session tokens, managed by Supabase Auth to register your account, authenticate sessions, and
+              deliver email verification or password reset links. Passwords are salted and hashed by Supabase and are
+              never stored in plain text or readable by UXCamp.</li>
+            <li><strong>Synced user content:</strong> Workspaces, folders (collections), saved tab titles/URLs/domains,
+              task groups, and tasks that you explicitly save inside Tab&amp;Task so they synchronize in real time across
+              your signed-in devices.</li>
+            <li><strong>Folder sharing metadata (only when you share a folder):</strong> When you invite collaborators by
+              email, we store the recipient email address and assigned permission role (<code>Can View</code> or
+              <code>Can Edit</code>). When you turn on <strong>Public</strong> sharing for a folder, that folder's title
+              and saved links become viewable to anyone holding its generated public link until you switch it back to
+              <strong>Private</strong>.
+            </li>
+          </ul>
+
+          <h3>1.3. Anonymized Product Telemetry (Zero-PII Analytics)</h3>
+          <p>
+            To monitor extension stability, diagnose install/upgrade issues, and measure general feature adoption,
+            Tab&amp;Task sends strictly anonymized, aggregated interaction events to <strong>Google Analytics 4
+              (Measurement Protocol)</strong> and <strong>Mixpanel</strong>:
+          </p>
+          <ul>
+            <li><strong>What telemetry MAY include:</strong> A randomly generated anonymous client ID
+              (<code>ga4_client_id</code>) or anonymous Supabase user UUID (when signed in); high-level interaction
+              events (for example: workspace created, folder created, tab saved via context menu, onboarding step
+              completed); extension version (<code>3.0.0</code>), surface (<code>dashboard</code>, <code>popup</code>,
+              <code>background</code>), UI theme (<code>light</code> / <code>dark</code>), aggregate item counts (such
+              as total folder or task count), character length only where needed for UX metrics, technical error codes,
+              and masked email domain only (for example, <code>@gmail.com</code>) for authentication diagnostics.
+            </li>
+            <li><strong>What telemetry NEVER collects (Zero-PII Commitment):</strong>
+              <ul>
+                <li>Never your raw email address, collaborator email addresses, or passwords.</li>
+                <li>Never saved URLs, open tab URLs, favicon URLs, or web browsing history.</li>
+                <li>Never tab titles, bookmark names, bookmark contents, folder names, or workspace names.</li>
+                <li>Never task/to-do text contents or search query keywords.</li>
+                <li>Never form inputs or content from third-party websites you browse.</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h2 id="chrome-permissions">2. Chrome Browser Permissions &amp; Host Access</h2>
+          <p>
+            Tab&amp;Task requests only the minimum Chrome Manifest V3 permissions and host endpoints necessary for its
+            core tab-organization and task-management features:
+          </p>
+
+          <div class="table-scroll">
+            <table class="legal-table">
+              <thead>
+                <tr>
+                  <th>Permission / Host</th>
+                  <th>Why Tab&amp;Task Needs It</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>tabs</code></td>
+                  <td>Displays your currently open browser tabs in the left sidebar and toolbar Quick Save popup so you
+                    can switch, close, multi-select, reorder, drag tabs into folders, and reopen saved folders from your
+                    New Tab page.</td>
+                </tr>
+                <tr>
+                  <td><code>tabGroups</code></td>
+                  <td>Reads Chrome Tab Groups (title, color, and grouped tabs) so you can view them in the sidebar,
+                    rename or ungroup them, drag an entire Chrome Tab Group into a saved folder, or reopen any saved
+                    folder as a named Chrome Tab Group.</td>
+                </tr>
+                <tr>
+                  <td><code>bookmarks</code></td>
+                  <td>Reads your Chrome Bookmarks tree (<code>chrome.bookmarks.getTree</code>) locally in the Bookmark
+                    sidebar tab so you can filter and drag individual bookmarks or entire bookmark folders into
+                    Tab&amp;Task workspaces. Bookmarks are read locally on demand and are never uploaded unless you
+                    explicitly import them into a synced folder.</td>
+                </tr>
+                <tr>
+                  <td><code>storage</code></td>
+                  <td>Persists your workspaces, folders, saved tabs, task groups, tasks, preferences, and offline cache
+                    locally via <code>chrome.storage.local</code> so the New Tab dashboard, Quick Save popup, and
+                    background service worker stay synchronized instantaneously.</td>
+                </tr>
+                <tr>
+                  <td><code>favicon</code></td>
+                  <td>Renders website favicons locally using Chrome's built-in <code>/_favicon/</code> API on saved tab
+                    cards and the Quick Save popup—without sending your saved URLs to external third-party favicon
+                    servers.</td>
+                </tr>
+                <tr>
+                  <td><code>contextMenus</code></td>
+                  <td>Adds the <strong>"Save link to Tab&amp;Task"</strong> option to Chrome's right-click menu on web
+                    hyperlinks so you can save links straight into a workspace folder without leaving your current page.
+                  </td>
+                </tr>
+                <tr>
+                  <td><code>https://*.supabase.co/*</code></td>
+                  <td>Connects to Supabase Auth, REST, and Realtime endpoints for optional account sign-in, Cloud Sync,
+                    and Folder Sharing.</td>
+                </tr>
+                <tr>
+                  <td><code>https://uxcamp.vn/*</code><br><small>(Content Script: <code>redirect.js</code>)</small></td>
+                  <td>Official authentication callback host for Tab&amp;Task. When you click an email confirmation or
+                    password reset link, <code>redirect.js</code> detects the Supabase authentication hash
+                    (<code>#access_token=</code> or <code>#type=recovery</code>) on <code>uxcamp.vn</code> and securely
+                    forwards it back to the extension popup. It does not run on any other website and does not read
+                    page content.</td>
+                </tr>
+                <tr>
+                  <td><code>https://www.google-analytics.com/*</code> &amp;<br><code>https://api.mixpanel.com/*</code>
+                  </td>
+                  <td>Sends the strictly anonymized, Zero-PII usage metrics and crash/error telemetry described in
+                    Section 1.3 from the extension and background service worker.</td>
+                </tr>
+                <tr>
+                  <td><code>fonts.googleapis.com</code> &amp;<br><code>fonts.gstatic.com</code></td>
+                  <td>Loads the <code>Google Sans Flex</code> typeface stylesheet used in the extension interface.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            Tab&amp;Task bundles all application JavaScript locally inside the signed Chrome Web Store package and
+            <strong>does not load or execute remotely hosted code</strong>.
+          </p>
+
+          <h2 id="folder-sharing">3. Folder Sharing &amp; Public Collections</h2>
+          <ul>
+            <li>Every folder you create is <strong>Private</strong> by default.</li>
+            <li>If you enable <strong>Share with Link (Public)</strong> on a folder, a public URL
+              (<code>https://uxcamp.vn/tabandtask/public_collection.html?id=...</code>) is generated so anyone with that
+              link can view the folder title and the links inside it. Switching sharing back to <strong>Private</strong>
+              immediately revokes public visibility.</li>
+            <li>If you invite collaborators via <strong>Share with People</strong>, only the invited accounts receive
+              <code>Can View</code> or <code>Can Edit</code> access to that specific folder, and you can remove their
+              access at any time.
+            </li>
+            <li>Please do not place private credentials, secret tokens, or sensitive personal URLs inside folders you
+              make public.</li>
+          </ul>
+
+          <h2 id="third-party-providers">4. Third-Party Service Providers (Subprocessors)</h2>
+          <p>We rely on a minimal set of infrastructure providers solely to operate Tab&amp;Task:</p>
+          <ul>
+            <li><strong>Supabase Inc. (<code>supabase.co</code>):</strong> Optional user authentication, PostgreSQL
+              cloud database hosting, and Realtime sync. Protected by HTTPS/TLS encryption in transit and PostgreSQL Row
+              Level Security (RLS) so each authenticated user can access only their own data or folders explicitly
+              shared with them.</li>
+            <li><strong>Google LLC (Google Analytics 4 &amp; Google Fonts):</strong> Aggregated, Zero-PII product
+              telemetry (Measurement Protocol) and loading the <code>Google Sans Flex</code> font.</li>
+            <li><strong>Mixpanel Inc. (<code>mixpanel.com</code>):</strong> Aggregated, Zero-PII product analytics and
+              stability monitoring.</li>
+          </ul>
+          <p>We do not integrate advertising networks, data brokers, or third-party cross-site behavioral trackers.</p>
+
+          <h2 id="limited-use">5. Chrome Web Store User Data Policy Compliance (Limited Use)</h2>
+          <p>
+            Tab&amp;Task's use and transfer of information received from Google Chrome APIs strictly adheres to the
+            <strong>Chrome Web Store User Data Policy</strong>, including the <strong>Limited Use</strong>
+            requirements:
+          </p>
+          <ol>
+            <li>We <strong>do not sell</strong> or rent user data to any third party.</li>
+            <li>We <strong>do not use or transfer</strong> user data for purposes unrelated to Tab&amp;Task's single
+              purpose (organizing browser tabs into workspaces/folders and managing daily tasks).</li>
+            <li>We <strong>do not use or transfer</strong> user data for personalized advertising, retargeting, data
+              brokering, creditworthiness determination, or lending purposes.</li>
+            <li>We <strong>do not allow</strong> humans to read your saved tabs or tasks except with your explicit
+              consent for support troubleshooting, to investigate security or abuse reports on publicly shared links, or
+              as required by applicable law.</li>
+          </ol>
+
+          <h2 id="security-retention">6. Data Security &amp; Retention</h2>
+          <ul>
+            <li><strong>Security:</strong> All communication with Supabase, GA4, and Mixpanel uses encrypted HTTPS
+              (TLS). Cloud database tables enforce PostgreSQL Row Level Security (RLS) scoped to your authenticated user
+              ID (<code>auth.uid()</code>).</li>
+            <li><strong>Local Data Retention:</strong> Local data stays on your device until you delete items inside
+              Tab&amp;Task, clear browser extension storage, or uninstall the extension.</li>
+            <li><strong>Cloud Data Retention:</strong> Cloud-synced data is retained while your account remains active.
+              Deleted items may remain marked as soft-deleted briefly to keep multi-device synchronization consistent
+              before permanent cleanup.</li>
+            <li><strong>Public Links:</strong> Publicly shared folder links remain viewable until you toggle sharing
+              back to <strong>Private</strong> or delete the folder.</li>
+          </ul>
+
+          <h2 id="your-rights">7. Your Privacy Rights &amp; Data Deletion</h2>
+          <p>
+            Regardless of where you live—including under the EU/UK GDPR, California CCPA/CPRA, and Vietnam's Personal
+            Data Protection Decree 13/2023/ND-CP—you have the right to:
+          </p>
+          <ul>
+            <li><strong>Use without an account:</strong> Keep all workspace, tab, and task data strictly local on your
+              device.</li>
+            <li><strong>Access &amp; edit your data:</strong> View, rename, reorganize, or delete any workspace, folder,
+              saved tab, task group, or task directly inside Tab&amp;Task at any time.</li>
+            <li><strong>Control sharing:</strong> Disable any Public Link or remove any invited collaborator immediately
+              from the Share modal.</li>
+            <li><strong>Request account &amp; cloud data deletion (or data export):</strong> Email
+              <a href="mailto:hello@uxcamp.vn">hello@uxcamp.vn</a> from your registered account email address with the
+              subject <strong>"Account Deletion Request — Tab&amp;Task"</strong>. We will permanently delete your
+              Supabase account and all associated cloud records (workspaces, folders, saved tabs, task groups, tasks,
+              and share records) within <strong>14 days</strong> and confirm once completed.
+            </li>
+            <li><strong>Clear local data:</strong> Uninstalling Tab&amp;Task from Chrome automatically removes its local
+              extension storage on your device. When you uninstall, Chrome opens
+              <code>https://uxcamp.vn/tabandtask/uninstalled</code> where submitting feedback is completely optional.
+            </li>
+          </ul>
+
+          <h2 id="childrens-privacy">8. Children's Privacy</h2>
+          <p>
+            Tab&amp;Task is a general-purpose productivity tool and is not directed to children under the age of 13 (or
+            the minimum digital consent age in your jurisdiction). We do not knowingly collect personal information from
+            children. If you believe a child has created an account with us, contact
+            <a href="mailto:hello@uxcamp.vn">hello@uxcamp.vn</a> so we can promptly delete the account and associated
+            data.
+          </p>
+
+          <h2 id="policy-changes">9. Changes to This Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy when we add new features, change permissions, or respond to legal or
+            Chrome Web Store requirements. Any update will be posted on this page with a revised <strong>Last
+              Updated</strong> date. Continued use of Tab&amp;Task after an update takes effect constitutes acceptance
+            of the revised policy.
+          </p>
+
+          <h2 id="contact-us">10. Contact Us</h2>
+          <p>If you have questions about this Privacy Policy, Chrome permissions, or a data deletion request, reach us
+            at:</p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:hello@uxcamp.vn">hello@uxcamp.vn</a></li>
+            <li><strong>Website:</strong> <a href="https://uxcamp.vn/tabandtask">https://uxcamp.vn/tabandtask</a></li>
+            <li><strong>Terms of Service:</strong> <a href="/tabandtask/terms">https://uxcamp.vn/tabandtask/terms</a>
+            </li>
+            <li><strong>Publisher:</strong> UXCamp</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-block-start: 0;">
+        <span>© 2026 UXCamp. All rights reserved.</span>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;">
+          <a href="/tabandtask/">Landing Page</a>
+          <a href="/tabandtask/privacy">Privacy Policy</a>
+          <a href="/tabandtask/terms">Terms of Service</a>
+          <a href="mailto:hello@uxcamp.vn">hello@uxcamp.vn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

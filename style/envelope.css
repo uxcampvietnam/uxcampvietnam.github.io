@@ -637,6 +637,8 @@ body.envelope-modal-open {
   flex-direction: column;
   gap: 20px;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   box-sizing: border-box;
 }
 
@@ -858,24 +860,22 @@ body.envelope-modal-open {
   }
 }
 
-/* Custom Scrollbar for letter */
-.letter-3d-card::-webkit-scrollbar,
-.letter-3d-container::-webkit-scrollbar,
-.letter-content-scroll::-webkit-scrollbar {
-  width: 4px;
+/* Hide scrollbar for letter while preserving vertical scrolling */
+.letter-3d-card,
+.letter-3d-container,
+.letter-content-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
-.letter-3d-card::-webkit-scrollbar-track,
-.letter-3d-container::-webkit-scrollbar-track,
-.letter-content-scroll::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-.letter-3d-card::-webkit-scrollbar-thumb,
-.letter-3d-container::-webkit-scrollbar-thumb,
-.letter-content-scroll::-webkit-scrollbar-thumb {
-  background: var(--transparent-foreground-main-color-30, rgba(255, 255, 255, 0.2));
-  border-radius: 4px;
+@supports not (scrollbar-width: none) {
+  .letter-3d-card::-webkit-scrollbar,
+  .letter-3d-container::-webkit-scrollbar,
+  .letter-content-scroll::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
 }
 
 /* ==========================================================================

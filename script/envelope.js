@@ -610,6 +610,46 @@
   }
 
   /**
+   * Ẩn toàn bộ thẻ khi section rời khỏi vùng nhìn để không tràn layout hoặc giữ layer GPU
+   */
+  function hideAllCards() {
+    if (!cardElements || cardElements.length === 0) return;
+    for (let i = 0; i < cardElements.length; i++) {
+      const card = cardElements[i];
+      if (!card) continue;
+      const state = cardDomStates[i] || (cardDomStates[i] = {
+        visible: null,
+        transform: "",
+        filter: "",
+        pointerEvents: "",
+        faces: Array.from(card.querySelectorAll('.envelope-card-front, .envelope-card-liner, .envelope-card-back, .envelope-card-cover-flap'))
+      });
+      if (state.visible !== false) {
+        card.style.display = "none";
+        state.visible = false;
+      }
+    }
+  }
+
+  /**
+   * Đồng bộ vị trí cuộn 3D từ tiến độ ScrollTrigger hiện tại
+   */
+  function syncScrollFromAnimTrigger(snapCurrent = false) {
+    if (!window._animTriggerInstance || filteredFeedbacks.length === 0) return false;
+    const physics = ENVELOPE_SCROLL_CONFIG.physics;
+    const initialScrollOffset = physics.initialScrollOffset !== undefined ? physics.initialScrollOffset : -5;
+    const finalScrollOffset = physics.finalScrollOffset !== undefined ? physics.finalScrollOffset : 3;
+    const maxScroll = Math.max(0, filteredFeedbacks.length - 1);
+    const scrollRange = (maxScroll + finalScrollOffset) - initialScrollOffset;
+
+    targetScroll = initialScrollOffset + (window._animTriggerInstance.progress * scrollRange);
+    if (snapCurrent) {
+      currentScroll = targetScroll;
+    }
+    return true;
+  }
+
+  /**
    * Đánh thức vòng lặp physics khi có tương tác người dùng
    */
   function wakeUpPhysicsLoop() {
@@ -650,9 +690,13 @@
         }
       }
 
-      // Nội suy chuyển động mượt mà (Lerp Damping)
+      // Nội suy chuyển động mượt mà (Lerp Damping + tăng tốc bắt kịp khi cuộn nhanh)
       const diff = targetScroll - currentScroll;
-      currentScroll += diff * cfg.physics.damping;
+      const absDiff = Math.abs(diff);
+      const effectiveDamping = absDiff > 4
+        ? Math.min(0.45, cfg.physics.damping + (absDiff - 4) * 0.03)
+        : cfg.physics.damping;
+      currentScroll += diff * effectiveDamping;
 
       // Cập nhật tọa độ 3D
       update3DPositions();
@@ -829,7 +873,7 @@
       onRefresh: (self) => {
         if (self.spacer) {
           self.spacer.style.pointerEvents = "none";
-          self.spacer.style.overflowX = "clip";
+          self.spacer.style.overflow = "clip";
           self.spacer.style.maxWidth = "100%";
         }
       },
@@ -847,12 +891,33 @@
       // Tổng quãng đường animation vẫn giữ nguyên (bằng totalPinDistance) kể từ điểm bắt đầu ghim
       end: () => scrollTriggerInstance.start + totalPinDistance,
       scrub: true,
+      fastScrollEnd: true,
       onUpdate: (self) => {
         targetScroll = initialScrollOffset + (self.progress * scrollRange);
         lastInteractionTime = Date.now();
         wakeUpPhysicsLoop();
         if (window._scrollCaseStudyShowcase && typeof window._scrollCaseStudyShowcase.updateFlowHUD === 'function') {
           window._scrollCaseStudyShowcase.updateFlowHUD();
+        }
+      },
+      onLeave: () => {
+        targetScroll = maxScroll + finalScrollOffset;
+        currentScroll = targetScroll;
+        update3DPositions();
+        if (!ENVELOPE_SCROLL_CONFIG.physics.autoFloat && rafId) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+          isPhysicsRunning = false;
+        }
+      },
+      onLeaveBack: () => {
+        targetScroll = initialScrollOffset;
+        currentScroll = targetScroll;
+        update3DPositions();
+        if (!ENVELOPE_SCROLL_CONFIG.physics.autoFloat && rafId) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+          isPhysicsRunning = false;
         }
       },
       onRefresh: (self) => {
@@ -874,6 +939,9 @@
     cardDomStates = [];
     updateCachedGeometry();
     update3DPositions();
+    if (!isSectionVisible) {
+      hideAllCards();
+    }
   }
 
   function initInteractionEvents() {
@@ -886,13 +954,24 @@
     if (typeof IntersectionObserver !== "undefined" && elements.gallerySection) {
       const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
+          const wasVisible = isSectionVisible;
           isSectionVisible = entry.isIntersecting;
           if (isSectionVisible) {
+            if (!wasVisible) {
+              syncScrollFromAnimTrigger(true);
+              update3DPositions();
+            }
             wakeUpPhysicsLoop();
           } else {
             if (rafId) {
               cancelAnimationFrame(rafId);
+              rafId = null;
               isPhysicsRunning = false;
+            }
+            syncScrollFromAnimTrigger(true);
+            const isModalOpen = elements.modal && elements.modal.classList.contains("active");
+            if (!isModalOpen && window._animTriggerInstance) {
+              hideAllCards();
             }
           }
         });
@@ -945,15 +1024,17 @@
       if (resizeTimer) clearTimeout(resizeTimer);
       resizeTimer = setTimeout(() => {
         updateCachedGeometry();
-        if (scrollTriggerInstance) {
-          scrollTriggerInstance.refresh();
-          const maxScroll = Math.max(0, filteredFeedbacks.length - 1);
-          targetScroll = scrollTriggerInstance.progress * maxScroll;
-          currentScroll = targetScroll;
-        }
         cardDomStates = []; // Xóa cache để vẽ lại thẻ với kích thước màn hình mới
-        update3DPositions();
-        wakeUpPhysicsLoop();
+        if (typeof ScrollTrigger !== "undefined" && (scrollTriggerInstance || window._animTriggerInstance)) {
+          ScrollTrigger.refresh();
+          syncScrollFromAnimTrigger(true);
+        }
+        if (isSectionVisible || !window._animTriggerInstance) {
+          update3DPositions();
+          wakeUpPhysicsLoop();
+        } else {
+          hideAllCards();
+        }
       }, 100);
     });
   }

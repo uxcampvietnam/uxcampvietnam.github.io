@@ -74,8 +74,7 @@ body[data-theme="light"],
   max-width: 100%;
   height: 100vh;
   min-height: 680px;
-  overflow-x: clip;
-  overflow-y: visible;
+  overflow: clip;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -85,7 +84,7 @@ body[data-theme="light"],
 
 .pin-spacer {
   max-width: 100% !important;
-  overflow-x: clip !important;
+  overflow: clip !important;
 }
 
 /* 3D Viewport with Deep Perspective */
@@ -532,21 +531,27 @@ body.envelope-modal-open {
 }
 
 .front-stamp {
+  position: relative;
   width: 22cqi;
+  height: 16.775cqi;
   aspect-ratio: 80 / 61;
   background: url('../asset/icon/stamp.svg') no-repeat center / 100% 100%;
-  padding: 1.1cqi 1.2cqi;
+  padding: 1.3cqi 1.3cqi 1.53cqi 1.3cqi;
   box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  overflow: hidden;
+  display: block;
 }
 
 .front-stamp img {
+  display: block;
   width: 100%;
   height: 100%;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: cover;
-  display: block;
+  object-position: center;
 }
 
 /* Front Cover: Bottom-Right Bootcamp & Cohort Block (Figma 3706:36662) */
@@ -710,15 +715,15 @@ body.envelope-modal-open {
 
 .letter-stamp-box,
 .letter-stamp-wrapper .letter-stamp {
+  position: relative;
   width: 72px;
-  height: 54px;
+  height: 55px;
   aspect-ratio: 80 / 61;
   background: url('../asset/icon/stamp.svg') no-repeat center / 100% 100%;
-  padding: 4px 5px;
+  padding: 4.5px 4.5px 5.5px 4.5px;
   box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  overflow: hidden;
+  display: block;
   filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.15));
   flex-shrink: 0;
 }
@@ -727,7 +732,12 @@ body.envelope-modal-open {
 .letter-stamp-wrapper .letter-stamp img {
   width: 100%;
   height: 100%;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: cover;
+  object-position: center;
   border-radius: 2px;
   display: block;
 }

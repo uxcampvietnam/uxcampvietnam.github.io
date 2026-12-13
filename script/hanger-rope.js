@@ -105,7 +105,7 @@
                 "id": "step-1",                     // ID duy nhất đại diện cho thẻ
                 "title": "Đăng ký",                 // Tiêu đề hiển thị trên thẻ
                 "imageUrl": "asset/icon/rope-img-01.webp", // Đường dẫn ảnh minh họa cho thẻ
-                "ropePosition": 0.1,                // Vị trí gắn thẻ trên dây (tỷ lệ từ 0.0 ở đầu dây đến 1.0 ở cuối dây)
+                "ropePosition": 0.14,               // Vị trí gắn thẻ trên dây (tỷ lệ từ 0.0 ở đầu dây đến 1.0 ở cuối dây)
                 "widthDesktop": 225,                // Chiều rộng thẻ trên màn hình Desktop (px)
                 "widthMobile": 50,                  // Chiều rộng thẻ trên màn hình Mobile (px)
                 "baseAngle": 5,                     // Góc xoay nghiêng tự nhiên ban đầu của thẻ (độ)
@@ -113,43 +113,33 @@
             },
             {
                 "id": "step-2",                     // ID duy nhất đại diện cho thẻ
-                "title": "Orientation",                 // Tiêu đề hiển thị trên thẻ
+                "title": "Orientation",             // Tiêu đề hiển thị trên thẻ
                 "imageUrl": "asset/icon/rope-img-02.webp", // Đường dẫn ảnh minh họa cho thẻ
-                "ropePosition": 0.3,                // Vị trí gắn thẻ trên dây (tỷ lệ từ 0.0 ở đầu dây đến 1.0 ở cuối dây)
+                "ropePosition": 0.38,               // Vị trí gắn thẻ trên dây (tỷ lệ từ 0.0 ở đầu dây đến 1.0 ở cuối dây)
                 "widthDesktop": 220,                // Chiều rộng thẻ trên màn hình Desktop (px)
                 "widthMobile": 50,                  // Chiều rộng thẻ trên màn hình Mobile (px)
-                "baseAngle": 3,                     // Góc xoay nghiêng tự nhiên ban đầu của thẻ (độ)
+                "baseAngle": 2.5,                   // Góc xoay nghiêng tự nhiên ban đầu của thẻ (độ)
                 "targetSelector": ".wrapper-2"      // Selector CSS của phần tử DOM liên kết
             },
             {
                 "id": "step-3",                     // ID duy nhất đại diện cho thẻ
-                "title": "Học hành",                 // Tiêu đề hiển thị trên thẻ
+                "title": "Học hành",                // Tiêu đề hiển thị trên thẻ
                 "imageUrl": "asset/icon/rope-img-03.webp", // Đường dẫn ảnh minh họa cho thẻ
-                "ropePosition": 0.5,                // Vị trí gắn thẻ trên dây (tỷ lệ từ 0.0 ở đầu dây đến 1.0 ở cuối dây)
+                "ropePosition": 0.62,               // Vị trí gắn thẻ trên dây (tỷ lệ từ 0.0 ở đầu dây đến 1.0 ở cuối dây)
                 "widthDesktop": 340,                // Chiều rộng thẻ trên màn hình Desktop (px)
                 "widthMobile": 70,                  // Chiều rộng thẻ trên màn hình Mobile (px)
-                "baseAngle": -4.86,                     // Góc xoay nghiêng tự nhiên ban đầu của thẻ (độ)
+                "baseAngle": -3,                    // Góc xoay nghiêng tự nhiên ban đầu của thẻ (độ)
                 "targetSelector": ".wrapper-3"      // Selector CSS của phần tử DOM liên kết
             },
             {
                 "id": "step-4",                     // ID duy nhất đại diện cho thẻ
-                "title": "Bảo vệ",                 // Tiêu đề hiển thị trên thẻ
+                "title": "Bảo vệ & Về bờ",          // Tiêu đề hiển thị trên thẻ
                 "imageUrl": "asset/icon/rope-img-04.webp", // Đường dẫn ảnh minh họa cho thẻ
-                "ropePosition": 0.71,                // Vị trí gắn thẻ trên dây (tỷ lệ từ 0.0 ở đầu dây đến 1.0 ở cuối dây)
+                "ropePosition": 0.86,               // Vị trí gắn thẻ trên dây (tỷ lệ từ 0.0 ở đầu dây đến 1.0 ở cuối dây)
                 "widthDesktop": 320,                // Chiều rộng thẻ trên màn hình Desktop (px)
                 "widthMobile": 70,                  // Chiều rộng thẻ trên màn hình Mobile (px)
-                "baseAngle": 0.12,                     // Góc xoay nghiêng tự nhiên ban đầu của thẻ (độ)
+                "baseAngle": -5,                    // Góc xoay nghiêng tự nhiên ban đầu của thẻ (độ)
                 "targetSelector": ".wrapper-4"      // Selector CSS của phần tử DOM liên kết
-            },
-            {
-                "id": "step-5",                     // ID duy nhất đại diện cho thẻ
-                "title": "Về bờ",                 // Tiêu đề hiển thị trên thẻ
-                "imageUrl": "asset/icon/rope-img-05.webp", // Đường dẫn ảnh minh họa cho thẻ
-                "ropePosition": 0.9,                // Vị trí gắn thẻ trên dây (tỷ lệ từ 0.0 ở đầu dây đến 1.0 ở cuối dây)
-                "widthDesktop": 355,                // Chiều rộng thẻ trên màn hình Desktop (px)
-                "widthMobile": 70,                  // Chiều rộng thẻ trên màn hình Mobile (px)
-                "baseAngle": -5,                     // Góc xoay nghiêng tự nhiên ban đầu của thẻ (độ)
-                "targetSelector": ".wrapper-5"      // Selector CSS của phần tử DOM liên kết
             }
         ]
     };

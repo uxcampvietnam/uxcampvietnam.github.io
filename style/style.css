@@ -1436,14 +1436,6 @@ body {
 	transform: rotate(1deg);
 }
 
-.wrapper-5 {
-	z-index: 14;
-}
-
-.wrapper-5 .admissions-sticky-card {
-	transform: rotate(-2deg);
-}
-
 /* Backgrounds from definition.css */
 .card-1,
 .hanger-tag[data-id="step-1"] {
@@ -1466,22 +1458,15 @@ body {
 	background: #F8C4AB;
 }
 
-.card-5,
-.hanger-tag[data-id="step-5"] {
-	background: #E2F4F0;
-}
-
 
 .card-1 *,
 .card-2 *,
 .card-3 *,
 .card-4 *,
-.card-5 *,
 .hanger-tag[data-id="step-1"] *,
 .hanger-tag[data-id="step-2"] *,
 .hanger-tag[data-id="step-3"] *,
-.hanger-tag[data-id="step-4"] *,
-.hanger-tag[data-id="step-5"] * {
+.hanger-tag[data-id="step-4"] * {
 	color: var(--fix-white---black-100) !important;
 }
 
@@ -1497,6 +1482,10 @@ body {
 
 .admissions-sticky-card .card-body ul {
 	padding-left: 20px;
+}
+
+.admissions-sticky-card .card-body ul + p {
+	margin-top: 12px;
 }
 
 .admissions-sticky-card .card-body ul li {

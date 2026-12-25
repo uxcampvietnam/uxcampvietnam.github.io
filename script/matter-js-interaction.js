@@ -58,7 +58,11 @@ const imageGraduationUrls = [
     'asset/image/graduation/44.webp',
     'asset/image/graduation/45.webp',
     'asset/image/graduation/46.webp',
-    'asset/image/graduation/47.webp'
+    'asset/image/graduation/47.webp',
+    'asset/image/graduation/48.webp',
+    'asset/image/graduation/49.webp',
+    'asset/image/graduation/50.webp',
+    'asset/image/graduation/51.webp'
 ];
 
 const imageBootcampUrls = [

@@ -22,7 +22,7 @@
 		},
 		// Cấu hình dải ảnh trưng bày (Gallery Items)
 		"gallery": {
-			"totalImg": 47               // Tổng số lượng ảnh tốt nghiệp hiển thị
+			"totalImg": 51               // Tổng số lượng ảnh tốt nghiệp hiển thị
 		},
 		// Hoạt ảnh xuất hiện GSAP ScrollTrigger (Intro Animation)
 		"animation": {

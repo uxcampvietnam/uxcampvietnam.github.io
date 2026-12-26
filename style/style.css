@@ -1467,7 +1467,7 @@ body {
 .hanger-tag[data-id="step-2"] *,
 .hanger-tag[data-id="step-3"] *,
 .hanger-tag[data-id="step-4"] * {
-	color: var(--fix-white---black-100) !important;
+	color: var(--fix-black---black-100) !important;
 }
 
 .admissions-sticky-card * {

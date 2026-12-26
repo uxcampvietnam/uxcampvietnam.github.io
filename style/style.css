@@ -1717,6 +1717,44 @@ body {
 	margin-bottom: 16px;
 }
 
+.cert-badge-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.cert-badge-item {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	padding: 18px 0;
+	border-bottom: 0.5px solid var(--transparent-foreground-main-color-20);
+}
+
+.cert-badge-item:first-child {
+	padding-top: 6px;
+}
+
+.cert-badge-item:last-child {
+	border-bottom: none;
+	padding-bottom: 0;
+}
+
+.cert-badge-img {
+	width: 112px;
+	height: auto;
+	flex-shrink: 0;
+	display: block;
+}
+
+.cert-badge-body {
+	min-width: 0;
+}
+
+.cert-badge-title {
+	margin-bottom: 4px;
+}
+
 .policy-note {
 	margin: 18px 0 0;
 	padding: 14px 16px;
@@ -1852,5 +1890,15 @@ body {
 
 	.policy-stat:nth-child(3) {
 		padding-left: 0;
+	}
+
+	.cert-badge-item {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 12px;
+	}
+
+	.cert-badge-img {
+		width: 96px;
 	}
 }

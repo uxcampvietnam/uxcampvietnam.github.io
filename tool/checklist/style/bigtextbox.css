@@ -355,6 +355,7 @@ body {
 #inputText {
 	background: transparent !important;
 	color: var(--text-main) !important;
+	caret-color: var(--text-main);
 	width: 100%;
 	min-height: 70vh;
 	outline: none !important;
@@ -363,10 +364,17 @@ body {
 	white-space: pre-wrap;
 }
 
+/* Neutralize browser-injected inline colors/backgrounds from contenteditable & paste */
+#inputText * {
+	color: var(--text-main) !important;
+	background-color: transparent !important;
+}
+
 #inputText,
 #inputText p,
 #inputText div,
-#inputText span {
+#inputText span,
+#inputText font {
 	font-family: var(--font-sans-family, system-ui, sans-serif) !important;
 	font-size: var(--font-sans-xl-title-size, 40px) !important;
 	line-height: var(--font-sans-xl-title-line, 48px) !important;
@@ -382,6 +390,8 @@ body {
 /* Custom Bold Formatting (Weight 600 & Yellow Color) */
 #inputText b,
 #inputText strong,
+#inputText b *,
+#inputText strong *,
 #inputText [style*="font-weight: bold"],
 #inputText [style*="font-weight:bold"],
 #inputText [style*="font-weight: 700"],
@@ -414,7 +424,8 @@ body {
 	color: var(--highlight-green) !important;
 }
 
-#inputText a {
+#inputText a,
+#inputText a * {
 	color: var(--highlight-blue) !important;
 	text-decoration: underline !important;
 	cursor: pointer;
@@ -497,33 +508,48 @@ body {
 }
 
 /* Rich Elements Typography inside #inputText */
-#inputText h1 {
+#inputText h1,
+#inputText h1 * {
 	font-size: 52px !important;
 	line-height: 60px !important;
 	font-weight: 700 !important;
 	color: var(--text-main) !important;
+}
+
+#inputText h1 {
 	margin: 16px 0 8px 0 !important;
 }
 
-#inputText h2 {
+#inputText h2,
+#inputText h2 * {
 	font-size: 42px !important;
 	line-height: 50px !important;
 	font-weight: 600 !important;
 	color: var(--accent-gold) !important;
+}
+
+#inputText h2 {
 	margin: 14px 0 6px 0 !important;
 }
 
-#inputText h3 {
+#inputText h3,
+#inputText h3 * {
 	font-size: 34px !important;
 	line-height: 42px !important;
 	font-weight: 600 !important;
 	color: var(--highlight-green) !important;
+}
+
+#inputText h3 {
 	margin: 12px 0 4px 0 !important;
 }
 
 #inputText s,
 #inputText del,
-#inputText strike {
+#inputText strike,
+#inputText s *,
+#inputText del *,
+#inputText strike * {
 	text-decoration: line-through !important;
 	opacity: 0.6;
 	color: var(--text-disabled) !important;
@@ -536,6 +562,10 @@ body {
 	padding: 2px 8px;
 }
 
+#inputText mark * {
+	color: var(--highlight-yellow) !important;
+}
+
 #inputText code {
 	font-family: monospace, monospace !important;
 	background: var(--transparent-foreground-main-color-10) !important;
@@ -543,6 +573,10 @@ body {
 	border-radius: 4px;
 	padding: 2px 8px;
 	font-size: 0.85em !important;
+}
+
+#inputText code * {
+	color: var(--highlight-green) !important;
 }
 
 #inputText pre {
@@ -596,10 +630,10 @@ body {
 	accent-color: var(--accent-gold);
 }
 
-.task-item.completed span {
+#inputText .task-item.completed span {
 	text-decoration: line-through;
 	opacity: 0.5;
-	color: var(--text-disabled);
+	color: var(--text-disabled) !important;
 }
 
 /* Embedded Images */

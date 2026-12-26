@@ -395,7 +395,12 @@
 			}
 
 			noteTitleInput.value = activeNote.title || '';
-			inputText.innerHTML = linkifyHtml(activeNote.content || '');
+			const cleanContent = linkifyHtml(sanitizeNoteHtml(activeNote.content || ''));
+			inputText.innerHTML = cleanContent;
+			if (cleanContent !== activeNote.content) {
+				activeNote.content = cleanContent;
+				saveData();
+			}
 		}
 
 		// Sync Title Input Changes
@@ -415,12 +420,8 @@
 		inputText.addEventListener('input', () => {
 			clearTimeout(autoSaveTimer);
 			autoSaveTimer = setTimeout(() => {
-				const activeNote = getActiveNote();
-				if (activeNote) {
-					activeNote.content = inputText.innerHTML;
-					activeNote.updatedAt = Date.now();
-					saveData();
-				}
+				stripInlineColorsInPlace(inputText);
+				triggerContentSave();
 			}, 300);
 		});
 
@@ -786,26 +787,57 @@
 			}
 		}
 
-		// Handle paste event in editor to automatically linkify URLs
+		// Strip browser-injected inline colors/backgrounds so Dark/Light mode always applies cleanly
+		function stripInlineColorsInPlace(rootEl) {
+			if (!rootEl) return;
+			rootEl.querySelectorAll('[style], font[color], font[face], font[size]').forEach(el => {
+				if (el.hasAttribute('style')) {
+					el.style.removeProperty('color');
+					el.style.removeProperty('background');
+					el.style.removeProperty('background-color');
+					el.style.removeProperty('-webkit-text-fill-color');
+					el.style.removeProperty('font-family');
+					el.style.removeProperty('font-size');
+					el.style.removeProperty('line-height');
+					el.style.removeProperty('letter-spacing');
+					if (!el.getAttribute('style') || !el.getAttribute('style').trim()) {
+						el.removeAttribute('style');
+					}
+				}
+				if (el.tagName === 'FONT') {
+					el.removeAttribute('color');
+					el.removeAttribute('face');
+					el.removeAttribute('size');
+				}
+			});
+		}
+
+		function sanitizeNoteHtml(html) {
+			if (!html) return '';
+			const temp = document.createElement('div');
+			temp.innerHTML = html;
+			stripInlineColorsInPlace(temp);
+			return temp.innerHTML;
+		}
+
+		// Handle paste event in editor: always insert clean text (no foreign inline colors) & auto-link URLs
 		inputText.addEventListener('paste', (e) => {
 			const text = e.clipboardData.getData('text/plain');
 			if (!text) return;
 
-			URL_REGEX.lastIndex = 0;
-			if (URL_REGEX.test(text)) {
+			e.preventDefault();
+
+			const html = text.replace(/\r\n?/g, '\n').split('\n').map(line => {
 				URL_REGEX.lastIndex = 0;
-				e.preventDefault();
+				return escapeHtml(line).replace(URL_REGEX, (url) => {
+					const href = formatUrlHref(url);
+					return `<a href="${href}" target="_blank" rel="noopener noreferrer">${url}</a>`;
+				});
+			}).join('<br>');
 
-				const html = text.split('\n').map(line => {
-					return escapeHtml(line).replace(URL_REGEX, (url) => {
-						const href = formatUrlHref(url);
-						return `<a href="${href}" target="_blank" rel="noopener noreferrer">${url}</a>`;
-					});
-				}).join('<br>');
-
-				document.execCommand('insertHTML', false, html);
-				triggerContentSave();
-			}
+			document.execCommand('insertHTML', false, html);
+			stripInlineColorsInPlace(inputText);
+			triggerContentSave();
 		});
 
 		// Listen for Space and Enter to trigger auto-linking on typed words
@@ -828,7 +860,13 @@
 
 		function applyInlineFormat(command) {
 			inputText.focus();
+			try {
+				document.execCommand('styleWithCSS', false, false);
+			} catch (err) {
+				// Ignore browsers that do not support styleWithCSS
+			}
 			document.execCommand(command, false, null);
+			stripInlineColorsInPlace(inputText);
 			triggerContentSave();
 		}
 
@@ -855,7 +893,7 @@
 		function triggerContentSave() {
 			const activeNote = getActiveNote();
 			if (activeNote) {
-				activeNote.content = inputText.innerHTML;
+				activeNote.content = sanitizeNoteHtml(inputText.innerHTML);
 				activeNote.updatedAt = Date.now();
 				saveData();
 			}

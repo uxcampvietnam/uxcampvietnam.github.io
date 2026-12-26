@@ -11,6 +11,7 @@ body {
   margin: 0px !important;
   max-width: 100vw !important;
   background-color: var(--body-background);
+  color: var(--main-colors-foreground-f-500-main);
 }
 
 .container-fluid {
@@ -113,6 +114,9 @@ h6,
 .font-sans-paragraph,
 .paragraph,
 p,
+li,
+td,
+th,
 span,
 .font-serif-caption,
 .font-sans-caption,

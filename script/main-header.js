@@ -19,6 +19,7 @@
       path.includes('/certificate/') ||
       path.includes('/applied-ux-analytic/') ||
       path.includes('/for-business/') ||
+      path.includes('/policy/') ||
       path.includes('/tabandtask/') ||
       path.includes('/today/') ||
       path.includes('/tool/')

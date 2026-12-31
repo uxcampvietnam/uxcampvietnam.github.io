@@ -69,22 +69,22 @@
                 </div>
                 <div class="col-12 mt-4">
                     <label class="question-label mono-caption primary-text">Năm sinh *</label>
-                    <input type="number" name="dob" required placeholder="vd: 1999" class="mono-caption primary-text"
+                    <input type="number" name="dob" required placeholder="" class="mono-caption primary-text"
                         autocomplete="bday-year">
                 </div>
                 <div class="col-12 mt-4">
                     <label class="question-label mono-caption primary-text">Email *</label>
-                    <input type="email" name="email" required placeholder="..." class="mono-caption primary-text"
+                    <input type="email" name="email" required placeholder="" class="mono-caption primary-text"
                         autocomplete="email">
                 </div>
                 <div class="col-12 mt-4">
                     <label class="question-label mono-caption primary-text">Số điện thoại *</label>
-                    <input type="tel" name="phone" required placeholder="..." class="mono-caption primary-text"
+                    <input type="tel" name="phone" required placeholder="" class="mono-caption primary-text"
                         autocomplete="tel">
                 </div>
                 <div class="col-12 mt-4">
                     <label class="question-label mono-caption primary-text">Link Facebook *</label>
-                    <input type="url" name="social_link" required placeholder="facebook.com/your_profile"
+                    <input type="url" name="social_link" required placeholder="facebook.com/..."
                         class="mono-caption primary-text" autocomplete="url">
                 </div>
                 <div class="col-12 mt-4">
@@ -110,16 +110,12 @@
                     <label class="question-label mono-caption">Vị trí công việc (Chọn đáp án phù hợp nhất) *</label>
                     <div class="row g-2">
                         <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">UI/UX Designer<input type="radio"
-                                    name="current_position" value="UI/UX Designer" required></div>
+                            <div class="option-item mono-caption">Designer<input type="radio" name="current_position"
+                                    value="Designer" required></div>
                         </div>
                         <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">Product Designer<input type="radio"
-                                    name="current_position" value="Product Designer"></div>
-                        </div>
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">UX Researcher<input type="radio"
-                                    name="current_position" value="UX Researcher"></div>
+                            <div class="option-item mono-caption">Researcher<input type="radio" name="current_position"
+                                    value="Researcher"></div>
                         </div>
                         <div class="col-6 col-md-4 col-lg-3">
                             <div class="option-item mono-caption">PO/PM<input type="radio" name="current_position"
@@ -130,78 +126,8 @@
                             <div class="option-item mono-caption">Business Analyst<input type="radio"
                                     name="current_position" value="Business Analyst"></div>
                         </div>
-
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">Freelancer<input type="radio" name="current_position"
-                                    value="Freelancer"></div>
-                        </div>
                         <div class="col-6 col-md-4 col-lg-3">
                             <div class="option-item mono-caption">Khác<input type="radio" name="current_position"
-                                    value="Khác">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-12 mt-4">
-                    <div class="col-12 mt-2"><label class="question-label mono-caption">Business Model của công ty (được
-                            chọn nhiều)
-                            *</label>
-                    </div>
-                    <div class="row g-2">
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">B2B<input type="checkbox" name="business_models[]"
-                                    value="B2B">
-                            </div>
-                        </div>
-
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">B2C<input type="checkbox" name="business_models[]"
-                                    value="B2C">
-                            </div>
-                        </div>
-
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">B2B2C<input type="checkbox" name="business_models[]"
-                                    value="B2B2C">
-                            </div>
-                        </div>
-
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">Khác<input type="checkbox" name="business_models[]"
-                                    value="Khác">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-12 mt-4">
-                    <label class="question-label mono-caption">Domain của công ty (được chọn nhiều) *</label>
-                    <div class="row g-2">
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">Edtech<input type="checkbox" name="domains[]"
-                                    value="Edtech"></div>
-                        </div>
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">FinTech<input type="checkbox" name="domains[]"
-                                    value="FinTech"></div>
-                        </div>
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">SaaS<input type="checkbox" name="domains[]"
-                                    value="SaaS">
-                            </div>
-                        </div>
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">Health<input type="checkbox" name="domains[]"
-                                    value="Health">
-                            </div>
-                        </div>
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">Ecommerce<input type="checkbox" name="domains[]"
-                                    value="Ecommerce"></div>
-                        </div>
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">Khác<input type="checkbox" name="domains[]"
                                     value="Khác">
                             </div>
                         </div>
@@ -221,22 +147,6 @@
                         <div class="col-6 col-md-4 col-lg-3">
                             <div class="option-item mono-caption">Web Apps<input type="checkbox" name="product_types[]"
                                     value="Web Apps"></div>
-                        </div>
-
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">Extensions<input type="checkbox"
-                                    name="product_types[]" value="Extensions"></div>
-                        </div>
-
-
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">AI / Automation<input type="checkbox"
-                                    name="product_types[]" value="AI / Automation"></div>
-                        </div>
-
-                        <div class="col-6 col-md-4 col-lg-3">
-                            <div class="option-item mono-caption">Mini App<input type="checkbox" name="product_types[]"
-                                    value="Mini App"></div>
                         </div>
 
                         <div class="col-6 col-md-4 col-lg-3">
@@ -279,23 +189,18 @@
                                 <td>3</td>
                             </tr>
                             <tr>
-                                <td>Define product goal</td>
-                                <td class="matrix-option"><input type="radio" name="phase_product_goal" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_product_goal" value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="phase_product_goal" value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Define customer journey hoặc user flow</td>
-                                <td class="matrix-option"><input type="radio" name="phase_customer_journey" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_customer_journey" value="2">
+                                <td>Đặt mục tiêu sản phẩm &amp; luồng người dùng</td>
+                                <td class="matrix-option"><input type="radio" name="phase_product_goal_journey"
+                                        value="1" required></td>
+                                <td class="matrix-option"><input type="radio" name="phase_product_goal_journey"
+                                        value="2">
                                 </td>
-                                <td class="matrix-option"><input type="radio" name="phase_customer_journey" value="3">
+                                <td class="matrix-option"><input type="radio" name="phase_product_goal_journey"
+                                        value="3">
                                 </td>
                             </tr>
                             <tr>
-                                <td>Define key metrics</td>
+                                <td>Xác định chỉ số cốt lõi (KPI / North Star)</td>
                                 <td class="matrix-option"><input type="radio" name="phase_key_metrics" value="1"
                                         required></td>
                                 <td class="matrix-option"><input type="radio" name="phase_key_metrics" value="2"></td>
@@ -309,7 +214,7 @@
                                 <td>3</td>
                             </tr>
                             <tr>
-                                <td>Define tracking plan (event, property)</td>
+                                <td>Xây dựng tracking plan (event, property)</td>
                                 <td class="matrix-option"><input type="radio" name="phase_event_tracking_plan" value="1"
                                         required></td>
                                 <td class="matrix-option"><input type="radio" name="phase_event_tracking_plan"
@@ -318,32 +223,13 @@
                                         value="3"></td>
                             </tr>
                             <tr>
-                                <td>Implement tracking vào codebase</td>
-                                <td class="matrix-option"><input type="radio" name="phase_tracking_implementation"
+                                <td>Cài đặt &amp; kiểm tra dữ liệu (implement, debug, setup)</td>
+                                <td class="matrix-option"><input type="radio" name="phase_tracking_setup_debug"
                                         value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_tracking_implementation"
+                                <td class="matrix-option"><input type="radio" name="phase_tracking_setup_debug"
                                         value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="phase_tracking_implementation"
+                                <td class="matrix-option"><input type="radio" name="phase_tracking_setup_debug"
                                         value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Check data accuracy (debug)</td>
-                                <td class="matrix-option"><input type="radio" name="phase_data_validation" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_data_validation" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_data_validation" value="3">
-                                </td>
-                            </tr>
-
-                            <tr>
-                                <td>Setup event trong analytics tools</td>
-                                <td class="matrix-option"><input type="radio" name="phase_analytics_setup" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_analytics_setup" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_analytics_setup" value="3">
-                                </td>
                             </tr>
 
                             <tr class="matrix-section-header secondary-text">
@@ -352,63 +238,26 @@
                                 <td>2</td>
                                 <td>3</td>
                             </tr>
-
                             <tr>
-                                <td>Phân tích user cohort / segment</td>
-                                <td class="matrix-option"><input type="radio" name="phase_cohort_segment_analysis"
+                                <td>Phân tích biến động &amp; phễu (trend, conversion, adoption)</td>
+                                <td class="matrix-option"><input type="radio" name="phase_trend_funnel_analysis"
                                         value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_cohort_segment_analysis"
+                                <td class="matrix-option"><input type="radio" name="phase_trend_funnel_analysis"
                                         value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="phase_cohort_segment_analysis"
+                                <td class="matrix-option"><input type="radio" name="phase_trend_funnel_analysis"
                                         value="3"></td>
                             </tr>
                             <tr>
-                                <td>Phân tích trend</td>
-                                <td class="matrix-option"><input type="radio" name="phase_trend_analysis" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_trend_analysis" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_trend_analysis" value="3">
-                                </td>
+                                <td>Phân tích cohort / retention &amp; phân nhóm</td>
+                                <td class="matrix-option"><input type="radio" name="phase_cohort_retention_analysis"
+                                        value="1" required></td>
+                                <td class="matrix-option"><input type="radio" name="phase_cohort_retention_analysis"
+                                        value="2"></td>
+                                <td class="matrix-option"><input type="radio" name="phase_cohort_retention_analysis"
+                                        value="3"></td>
                             </tr>
                             <tr>
-                                <td>Phân tích adoption</td>
-                                <td class="matrix-option"><input type="radio" name="phase_adoption_analysis" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_adoption_analysis" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_adoption_analysis" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Phân tích conversion rate</td>
-                                <td class="matrix-option"><input type="radio" name="phase_cr_analysis" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_cr_analysis" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_cr_analysis" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Phân tích retention</td>
-                                <td class="matrix-option"><input type="radio" name="phase_retention_analysis" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_retention_analysis" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_retention_analysis" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Phân tích heatmap & session recording</td>
-                                <td class="matrix-option"><input type="radio" name="phase_heatmap_recording" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_heatmap_recording" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_heatmap_recording" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Build metrics dashboard</td>
+                                <td>Build product dashboard</td>
                                 <td class="matrix-option"><input type="radio" name="phase_build_dashboard" value="1"
                                         required></td>
                                 <td class="matrix-option"><input type="radio" name="phase_build_dashboard" value="2">
@@ -418,91 +267,47 @@
                             </tr>
 
                             <tr class="matrix-section-header secondary-text">
-                                <td>[Nghiên cứu giải thích]</td>
+                                <td>[Nghiên cứu]</td>
                                 <td>1</td>
                                 <td>2</td>
                                 <td>3</td>
                             </tr>
-
                             <tr>
-                                <td>User interview</td>
-                                <td class="matrix-option"><input type="radio" name="phase_user_interview" value="1"
+                                <td>Nghiên cứu / làm việc trực tiếp với người dùng</td>
+                                <td class="matrix-option"><input type="radio" name="phase_user_research" value="1"
                                         required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_user_interview" value="2">
+                                <td class="matrix-option"><input type="radio" name="phase_user_research" value="2">
                                 </td>
-                                <td class="matrix-option"><input type="radio" name="phase_user_interview" value="3">
+                                <td class="matrix-option"><input type="radio" name="phase_user_research" value="3">
                                 </td>
                             </tr>
                             <tr>
-                                <td>Focus group</td>
-                                <td class="matrix-option"><input type="radio" name="phase_focus_group" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_focus_group" value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="phase_focus_group" value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Correlation analysis</td>
-                                <td class="matrix-option"><input type="radio" name="phase_correlation_analysis"
+                                <td>Tìm nguyên nhân &amp; tương quan dữ liệu</td>
+                                <td class="matrix-option"><input type="radio" name="phase_root_cause_correlation"
                                         value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_correlation_analysis"
+                                <td class="matrix-option"><input type="radio" name="phase_root_cause_correlation"
                                         value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="phase_correlation_analysis"
+                                <td class="matrix-option"><input type="radio" name="phase_root_cause_correlation"
                                         value="3"></td>
                             </tr>
                             <tr>
-                                <td>Root cause analysis</td>
-                                <td class="matrix-option"><input type="radio" name="phase_root_cause_analysis" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_root_cause_analysis"
+                                <td>Stakeholder interview / Internal workshop / Expert opinion</td>
+                                <td class="matrix-option"><input type="radio" name="phase_stakeholder_workshop"
+                                        value="1" required></td>
+                                <td class="matrix-option"><input type="radio" name="phase_stakeholder_workshop"
                                         value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="phase_root_cause_analysis"
+                                <td class="matrix-option"><input type="radio" name="phase_stakeholder_workshop"
                                         value="3"></td>
                             </tr>
                             <tr>
-                                <td>Case study research</td>
-                                <td class="matrix-option"><input type="radio" name="phase_case_study" value="1"
+                                <td>Thiết kế thử nghiệm, A/B Testing</td>
+                                <td class="matrix-option"><input type="radio" name="phase_ab_testing" value="1"
                                         required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_case_study" value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="phase_case_study" value="3"></td>
+                                <td class="matrix-option"><input type="radio" name="phase_ab_testing" value="2"></td>
+                                <td class="matrix-option"><input type="radio" name="phase_ab_testing" value="3"></td>
                             </tr>
                             <tr>
-                                <td>Expert opinion</td>
-                                <td class="matrix-option"><input type="radio" name="phase_expert_opinion" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_expert_opinion" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_expert_opinion" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Secondary research</td>
-                                <td class="matrix-option"><input type="radio" name="phase_secondary_research" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_secondary_research" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_secondary_research" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Internal workshop</td>
-                                <td class="matrix-option"><input type="radio" name="phase_internal_workshop" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_internal_workshop" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_internal_workshop" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Thematic analysis</td>
-                                <td class="matrix-option"><input type="radio" name="phase_thematic_analysis" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="phase_thematic_analysis" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="phase_thematic_analysis" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Tổng hợp, kết luận, đề xuất</td>
+                                <td>Tổng hợp insight &amp; đề xuất hành động</td>
                                 <td class="matrix-option"><input type="radio" name="phase_solution_proposal" value="1"
                                         required></td>
                                 <td class="matrix-option"><input type="radio" name="phase_solution_proposal" value="2">
@@ -539,54 +344,22 @@
                                 <td>3</td>
                             </tr>
                             <tr>
-                                <td>Tôi không biết cần data gì để ra quyết định</td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_needed_data" value="1"
+                                <td>Event tracking khó phân tích, thiếu chuẩn hóa</td>
+                                <td class="matrix-option"><input type="radio" name="pain_track_hard_to_analyze"
+                                        value="1" required></td>
+                                <td class="matrix-option"><input type="radio" name="pain_track_hard_to_analyze"
+                                        value="2"></td>
+                                <td class="matrix-option"><input type="radio" name="pain_track_hard_to_analyze"
+                                        value="3"></td>
+                            </tr>
+                            <tr>
+                                <td>Khó kiểm chứng độ tin cậy dữ liệu &amp; đo hiệu quả sau cải tiến</td>
+                                <td class="matrix-option"><input type="radio" name="pain_track_trust_impact" value="1"
                                         required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_needed_data" value="2">
+                                <td class="matrix-option"><input type="radio" name="pain_track_trust_impact" value="2">
                                 </td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_needed_data" value="3">
+                                <td class="matrix-option"><input type="radio" name="pain_track_trust_impact" value="3">
                                 </td>
-                            </tr>
-                            <tr>
-                                <td>Event tracking hiện tại của tôi khó phân tích.</td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_hard_to_analyze"
-                                        value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_hard_to_analyze"
-                                        value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_hard_to_analyze"
-                                        value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Tôi cảm thấy team đang track quá nhiều thứ không cần thiết.</td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_bloat" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_bloat" value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_bloat" value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Tôi không biết data hiện tại có đáng tin không.</td>
-                                <td class="matrix-option"><input type="radio" name="pain_data_trust" value="1" required>
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="pain_data_trust" value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="pain_data_trust" value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Event naming của tôi chưa được chuẩn hóa.</td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_naming_standard"
-                                        value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_naming_standard"
-                                        value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_naming_standard"
-                                        value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Tôi không biết hiệu quả sau cải tiến của mình là gì.</td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_post_improvement_effect"
-                                        value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_post_improvement_effect"
-                                        value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="pain_track_post_improvement_effect"
-                                        value="3"></td>
                             </tr>
 
                             <tr class="matrix-section-header secondary-text">
@@ -596,57 +369,25 @@
                                 <td>3</td>
                             </tr>
                             <tr>
-                                <td>Tôi chưa có tư duy thống kê tốt</td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_stats_thinking" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_stats_thinking" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_stats_thinking" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Tôi không biết để quyết định cần dữ liệu từ nguồn nào?</td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_data_source" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_data_source" value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_data_source" value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Tôi không giải thích hành vi trước khi quyết định</td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_behavior_explanation"
+                                <td>Khó ra quyết định khi thiếu dữ liệu hoặc chưa có tư duy thống kê</td>
+                                <td class="matrix-option"><input type="radio" name="pain_dm_incomplete_data_stats"
                                         value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_behavior_explanation"
+                                <td class="matrix-option"><input type="radio" name="pain_dm_incomplete_data_stats"
                                         value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_behavior_explanation"
+                                <td class="matrix-option"><input type="radio" name="pain_dm_incomplete_data_stats"
                                         value="3"></td>
                             </tr>
                             <tr>
-                                <td>Tôi thường phải quyết định khi dữ liệu chưa đầy đủ.</td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_incomplete_data" value="1"
+                                <td>Khó giải thích hành vi và đánh đổi giữa các chỉ số</td>
+                                <td class="matrix-option"><input type="radio" name="pain_dm_behavior_tradeoff" value="1"
                                         required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_incomplete_data" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_incomplete_data" value="3">
-                                </td>
+                                <td class="matrix-option"><input type="radio" name="pain_dm_behavior_tradeoff"
+                                        value="2"></td>
+                                <td class="matrix-option"><input type="radio" name="pain_dm_behavior_tradeoff"
+                                        value="3"></td>
                             </tr>
                             <tr>
-                                <td>Tôi không biết đánh đổi giữa các chỉ số.</td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_metric_tradeoff" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_metric_tradeoff" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_metric_tradeoff" value="3">
-                                </td>
-                            </tr>
-
-                            <tr class="matrix-section-header secondary-text">
-                                <td>[Business Impact]</td>
-                                <td>1</td>
-                                <td>2</td>
-                                <td>3</td>
-                            </tr>
-                            <tr>
-                                <td>Tôi không biết connect user behavior với business outcome.</td>
+                                <td>Khó nối hành vi người dùng với mục tiêu kinh doanh</td>
                                 <td class="matrix-option"><input type="radio" name="pain_user_behavior_business_impact"
                                         value="1" required></td>
                                 <td class="matrix-option"><input type="radio" name="pain_user_behavior_business_impact"
@@ -655,23 +396,16 @@
                                         value="3"></td>
                             </tr>
                             <tr>
-                                <td>Tôi phân tích nhiều nhưng không ra actionable insight.</td>
-                                <td class="matrix-option"><input type="radio" name="pain_impact_actionable_insight"
+                                <td>Phân tích xong nhưng khó ra insight hành động &amp; ưu tiên</td>
+                                <td class="matrix-option"><input type="radio" name="pain_impact_actionable_priority"
                                         value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_impact_actionable_insight"
+                                <td class="matrix-option"><input type="radio" name="pain_impact_actionable_priority"
                                         value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="pain_impact_actionable_insight"
+                                <td class="matrix-option"><input type="radio" name="pain_impact_actionable_priority"
                                         value="3"></td>
                             </tr>
                             <tr>
-                                <td>Tôi không biết nên priority vấn đề nào trước.</td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_priority" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_priority" value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="pain_dm_priority" value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Tôi gặp khó khăn khi qualitative và quantitative conflict.</td>
+                                <td>Khó xử lý khi dữ liệu định tính và định lượng mâu thuẫn</td>
                                 <td class="matrix-option"><input type="radio" name="pain_data_qual_quant_conflict"
                                         value="1" required></td>
                                 <td class="matrix-option"><input type="radio" name="pain_data_qual_quant_conflict"
@@ -687,25 +421,16 @@
                                 <td>3</td>
                             </tr>
                             <tr>
-                                <td>Tổ chức của tôi không cho tôi tiếp cận vào số liệu</td>
-                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_access" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_access" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_access" value="3">
-                                </td>
+                                <td>Khó tiếp cận dữ liệu hoặc thiếu quy trình chung trong team</td>
+                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_access_process"
+                                        value="1" required></td>
+                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_access_process"
+                                        value="2"></td>
+                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_access_process"
+                                        value="3"></td>
                             </tr>
                             <tr>
-                                <td>Tổ chức của tôi không có văn hóa data-driven decision</td>
-                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_culture" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_culture" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_culture" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Stakeholder không buy in vào số liệu tôi cung cấp</td>
+                                <td>Khó thuyết phục stakeholder tin và dùng số liệu</td>
                                 <td class="matrix-option"><input type="radio" name="pain_stakeholder_buyin" value="1"
                                         required></td>
                                 <td class="matrix-option"><input type="radio" name="pain_stakeholder_buyin" value="2">
@@ -714,13 +439,13 @@
                                 </td>
                             </tr>
                             <tr>
-                                <td>Team tôi thiếu framework ra quyết định</td>
-                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_framework"
-                                        value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_framework"
-                                        value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_framework"
-                                        value="3"></td>
+                                <td>Tổ chức thiếu văn hóa ra quyết định dựa trên dữ liệu</td>
+                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_culture" value="1"
+                                        required></td>
+                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_culture" value="2">
+                                </td>
+                                <td class="matrix-option"><input type="radio" name="pain_stakeholder_culture" value="3">
+                                </td>
                             </tr>
                         </tbody>
                     </table>
@@ -730,308 +455,21 @@
 
             <div class="question-block col-12 mt-4">
                 <label class="question-label mono-caption">Bạn cảm thấy mình đang thiếu nhất điều gì?</label>
-                <textarea name="lacking_skills_detail"
-                    placeholder="ví dụ: thiếu tư duy UX, thiếu product mindset, thiếu data thinking, không biết áp dụng lý thuyết vào thực tế..."
-                    class="mono-caption primary-text"></textarea>
+                <textarea name="lacking_skills_detail" placeholder="..." class="mono-caption primary-text"></textarea>
             </div>
 
         </div>
-        <!-- section 3 - goals -->
-        <div class="form-step active" data-title="V. KỲ VỌNG & RÀO CẢN THAM GIA BOOTCAMP">
-
-            <p class="mono-caption section-title">V. KỲ VỌNG & RÀO CẢN THAM GIA BOOTCAMP</p>
-
-            <div class="question-block matrix-question col-12 mt-4">
-                <label class="question-label mono-caption">Kỳ vọng của bạn về bootcamp này * </label>
-                <div class="matrix-legend mono-caption secondary-text">
-                    1: Không quan trọng, 2: Bình thường, 3: Quan trọng <br>
-                </div>
-                <div class="table-responsive">
-                    <table class="likert-matrix mono-caption">
-                        <tbody>
-                            <tr class="matrix-section-header secondary-text">
-                                <td>[Tư duy & Framework]</td>
-                                <td>1</td>
-                                <td>2</td>
-                                <td>3</td>
-                            </tr>
-                            <tr>
-                                <td>Framework và tư duy rõ ràng</td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_framework_mindset" value="1"
-                                        required>
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_framework_mindset" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_framework_mindset" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Được challenge về mindset và tư duy</td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_mindset_challenge" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_mindset_challenge" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_mindset_challenge" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Cải thiện khả năng product thinking</td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_product_thinking" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_product_thinking" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_product_thinking" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Biết cách quyết định khi mọi thứ vẫn mơ hồ</td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_ambiguous_decision" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_ambiguous_decision"
-                                        value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_tf_ambiguous_decision"
-                                        value="3">
-                                </td>
-                            </tr>
-
-                            <tr class="matrix-section-header secondary-text">
-                                <td>[Hiểu người dùng & Product Behavior]</td>
-                                <td>1</td>
-                                <td>2</td>
-                                <td>3</td>
-                            </tr>
-                            <tr>
-                                <td>Hiểu hành vi người dùng qua analytics</td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_user_behavior_analytics"
-                                        value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_user_behavior_analytics"
-                                        value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_user_behavior_analytics"
-                                        value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Biết cách đọc signal từ data</td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_data_signal" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_data_signal" value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_data_signal" value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Biết cách diagnose nguyên nhân product issues</td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_diagnose_issues" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_diagnose_issues" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_diagnose_issues" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Biết cách đánh giá trade-off giữa metrics</td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_metric_tradeoff" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_metric_tradeoff" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_upb_metric_tradeoff" value="3">
-                                </td>
-                            </tr>
-
-                            <tr class="matrix-section-header secondary-text">
-                                <td>[Measurement & Tracking]</td>
-                                <td>1</td>
-                                <td>2</td>
-                                <td>3</td>
-                            </tr>
-                            <tr>
-                                <td>Hiểu rõ hơn về product metrics và measurement</td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_metrics_measurement"
-                                        value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_metrics_measurement"
-                                        value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_metrics_measurement"
-                                        value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Hiểu quy trình tracking phục vụ decision-making</td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_tracking_process" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_tracking_process" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_tracking_process" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Biết cách validate hypothesis</td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_validate_hypothesis"
-                                        value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_validate_hypothesis"
-                                        value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_validate_hypothesis"
-                                        value="3"></td>
-                            </tr>
-                            <tr>
-                                <td>Biết cách connect UX với business impact</td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_ux_business_impact" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_ux_business_impact"
-                                        value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_mt_ux_business_impact"
-                                        value="3">
-                                </td>
-                            </tr>
-
-                            <tr class="matrix-section-header secondary-text">
-                                <td>[Insight & Decision-making]</td>
-                                <td>1</td>
-                                <td>2</td>
-                                <td>3</td>
-                            </tr>
-                            <tr>
-                                <td>Học cách ra quyết định bằng data</td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_data_decision" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_data_decision" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_data_decision" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Biết cách prioritize UX/Product issues</td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_prioritize_issues" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_prioritize_issues"
-                                        value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_prioritize_issues"
-                                        value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Biết cách xử lý khi data conflict</td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_data_conflict" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_data_conflict" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_data_conflict" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Biết cách biến data thành actionable insight</td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_actionable_insight"
-                                        value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_actionable_insight"
-                                        value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="exp_idm_actionable_insight"
-                                        value="3"></td>
-                            </tr>
-
-                            <tr class="matrix-section-header secondary-text">
-                                <td>[Communication & Stakeholder]</td>
-                                <td>1</td>
-                                <td>2</td>
-                                <td>3</td>
-                            </tr>
-                            <tr>
-                                <td>Biết cách defend insight với stakeholder</td>
-                                <td class="matrix-option"><input type="radio" name="exp_cs_defend_insight" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_cs_defend_insight" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_cs_defend_insight" value="3">
-                                </td>
-                            </tr>
-
-                            <tr>
-                                <td>Cải thiện kỹ năng presentation và storytelling</td>
-                                <td class="matrix-option"><input type="radio" name="exp_cs_presentation_storytelling"
-                                        value="1" required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_cs_presentation_storytelling"
-                                        value="2"></td>
-                                <td class="matrix-option"><input type="radio" name="exp_cs_presentation_storytelling"
-                                        value="3">
-                                </td>
-                            </tr>
-
-                            <tr class="matrix-section-header secondary-text">
-                                <td>[Learning Experience & Application]</td>
-                                <td>1</td>
-                                <td>2</td>
-                                <td>3</td>
-                            </tr>
-                            <tr>
-                                <td>Case study từ sản phẩm thật</td>
-                                <td class="matrix-option"><input type="radio" name="exp_lea_real_case_study" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_lea_real_case_study" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_lea_real_case_study" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Được feedback trực tiếp từ giảng viên</td>
-                                <td class="matrix-option"><input type="radio" name="exp_lea_mentor_feedback" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_lea_mentor_feedback" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_lea_mentor_feedback" value="3">
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Áp dụng được ngay vào công việc</td>
-                                <td class="matrix-option"><input type="radio" name="exp_lea_work_application" value="1"
-                                        required></td>
-                                <td class="matrix-option"><input type="radio" name="exp_lea_work_application" value="2">
-                                </td>
-                                <td class="matrix-option"><input type="radio" name="exp_lea_work_application" value="3">
-                                </td>
-                            </tr>
-
-                        </tbody>
-                    </table>
+        <!-- select bootcamp (preserved) -->
+        <div class="form-step active">
+            <p class="mono-caption section-title">V. ĐĂNG KÝ THAM GIA</p>
+            <div class="radio-group form-group question-block ">
+                <label class="question-label mono-caption">Bạn đăng ký bootcamp nào? *</label>
+                <div id="signUp_ux_analytic_bootcamp_list">
                 </div>
             </div>
+        </div>
 
-            <div class="question-block">
-                <label class="question-label mono-caption">Ngoài ra, bạn còn có kỳ vọng nào khác không?</label>
-                <textarea name="other_expectations" placeholder="mô tả mong muốn của bạn..."
-                    class="mono-caption primary-text"></textarea>
-            </div>
-
-
-            <!-- section 5 - matching -->
-            <div class="form-step active" data-title="phần 5 - filter & matching">
-                <div class="question-block multi-select">
-                    <label class="question-label mono-caption">Điều bạn lo ngại khi tham gia bootcamp</label>
-                    <div class="row g-2">
-                        <div class="col-6 col-md-4">
-                            <div class="option-item mono-caption">Sợ nhiều kiến thức<input type="checkbox"
-                                    name="concerns[]" value="Sợ nhiều kiến thức"></div>
-                        </div>
-                        <div class="col-6 col-md-4">
-                            <div class="option-item mono-caption">Sợ nặng lý thuyết<input type="checkbox"
-                                    name="concerns[]" value="Sợ nặng lý thuyết"></div>
-                        </div>
-                        <div class="col-6 col-md-4">
-                            <div class="option-item mono-caption">Sợ nhiều thực hành<input type="checkbox"
-                                    name="concerns[]" value="Sợ nhiều thực hành"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
-            <!-- select bootcamp (preserved) -->
-            <div class="form-step active">
-                <p class="mono-caption section-title">VI. ĐĂNG KÝ THAM GIA</p>
-                <div class="radio-group form-group question-block ">
-                    <label class="question-label mono-caption">Bạn đăng ký bootcamp nào? *</label>
-                    <div id="signUp_ux_analytic_bootcamp_list">
-                    </div>
-                </div>
-            </div>
-
-            <button type="submit" class="btn-terminal mono-caption" id="submit-btn">Submit ›</button>
+        <button type="submit" class="btn-terminal mono-caption" id="submit-btn">Submit ›</button>
     </form>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

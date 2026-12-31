@@ -50,7 +50,6 @@
                 environment: 0,
                 characteristics: 0,
                 problem: 0,
-                expectations: 0,
                 registration: 0
             },
             registrationStats: null, // frozen stats at time of registration
@@ -92,7 +91,6 @@
             environment: 0,
             characteristics: 0,
             problem: 0,
-            expectations: 0,
             registration: 0
         };
         saveState();
@@ -459,10 +457,9 @@
         { key: 'click_cta', label: 'click_cta' },
         { key: 'start_form', label: 'start_form' },
         { key: 'form_general_section_completion', label: 'form_general_section_completion', isFormSection: true, total: 6, secKey: 'general' },
-        { key: 'form_environment_section_completion', label: 'form_environment_section_completion', isFormSection: true, total: 5, secKey: 'environment' },
-        { key: 'form_characteristics_section_completion', label: 'form_characteristics_section_completion', isFormSection: true, total: 24, secKey: 'characteristics' },
-        { key: 'form_problem_section_completion', label: 'form_problem_section_completion', isFormSection: true, total: 20, secKey: 'problem' },
-        { key: 'form_expectations_section_completion', label: 'form_expectations_section_completion', isFormSection: true, total: 23, secKey: 'expectations' },
+        { key: 'form_environment_section_completion', label: 'form_environment_section_completion', isFormSection: true, total: 3, secKey: 'environment' },
+        { key: 'form_characteristics_section_completion', label: 'form_characteristics_section_completion', isFormSection: true, total: 12, secKey: 'characteristics' },
+        { key: 'form_problem_section_completion', label: 'form_problem_section_completion', isFormSection: true, total: 11, secKey: 'problem' },
         { key: 'form_registration_section_completion', label: 'form_registration_section_completion', isFormSection: true, total: 1, secKey: 'registration' },
         { key: 'submit_form', label: 'submit_form' },
     ];

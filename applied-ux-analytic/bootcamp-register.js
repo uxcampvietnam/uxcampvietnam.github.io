@@ -100,47 +100,32 @@ document.addEventListener('DOMContentLoaded', () => {
         environment: {
             title: "II. MÔI TRƯỜNG LÀM VIỆC",
             eventKey: "form_environment_section_completion",
-            fields: ["company_website", "current_position", "business_models[]", "domains[]", "product_types[]"]
+            fields: ["company_website", "current_position", "product_types[]"]
         },
         characteristics: {
             title: "III. ĐẶC THÙ CÔNG VIỆC",
             eventKey: "form_characteristics_section_completion",
             fields: [
-                "phase_product_goal", "phase_customer_journey", "phase_key_metrics",
-                "phase_event_tracking_plan", "phase_tracking_implementation", "phase_data_validation", "phase_analytics_setup",
-                "phase_cohort_segment_analysis", "phase_trend_analysis", "phase_adoption_analysis",
-                "phase_cr_analysis", "phase_retention_analysis", "phase_heatmap_recording", "phase_build_dashboard",
-                "phase_user_interview", "phase_focus_group", "phase_correlation_analysis", "phase_root_cause_analysis",
-                "phase_case_study", "phase_expert_opinion", "phase_secondary_research", "phase_internal_workshop",
-                "phase_thematic_analysis", "phase_solution_proposal"
+                "phase_product_goal_journey", "phase_key_metrics",
+                "phase_event_tracking_plan", "phase_tracking_setup_debug",
+                "phase_trend_funnel_analysis", "phase_cohort_retention_analysis", "phase_build_dashboard",
+                "phase_user_research", "phase_root_cause_correlation", "phase_stakeholder_workshop",
+                "phase_ab_testing", "phase_solution_proposal"
             ]
         },
         problem: {
             title: "IV. ĐÁNH GIÁ VẤN ĐỀ",
             eventKey: "form_problem_section_completion",
             fields: [
-                "pain_track_needed_data", "pain_track_hard_to_analyze", "pain_track_bloat", "pain_data_trust", "pain_track_naming_standard", "pain_track_post_improvement_effect",
-                "pain_dm_stats_thinking", "pain_dm_data_source", "pain_dm_behavior_explanation", "pain_dm_incomplete_data", "pain_dm_metric_tradeoff",
-                "pain_user_behavior_business_impact", "pain_impact_actionable_insight", "pain_dm_priority", "pain_data_qual_quant_conflict",
-                "pain_stakeholder_access", "pain_stakeholder_culture", "pain_stakeholder_buyin", "pain_stakeholder_framework",
+                "pain_track_hard_to_analyze", "pain_track_trust_impact",
+                "pain_dm_incomplete_data_stats", "pain_dm_behavior_tradeoff", "pain_user_behavior_business_impact",
+                "pain_impact_actionable_priority", "pain_data_qual_quant_conflict",
+                "pain_stakeholder_access_process", "pain_stakeholder_buyin", "pain_stakeholder_culture",
                 "lacking_skills_detail"
             ]
         },
-        expectations: {
-            title: "V. KỲ VỌNG & RÀO CẢN THAM GIA BOOTCAMP",
-            eventKey: "form_expectations_section_completion",
-            fields: [
-                "exp_tf_framework_mindset", "exp_tf_mindset_challenge", "exp_tf_product_thinking", "exp_tf_ambiguous_decision",
-                "exp_upb_user_behavior_analytics", "exp_upb_data_signal", "exp_upb_diagnose_issues", "exp_upb_metric_tradeoff",
-                "exp_mt_metrics_measurement", "exp_mt_tracking_process", "exp_mt_validate_hypothesis", "exp_mt_ux_business_impact",
-                "exp_idm_data_decision", "exp_idm_prioritize_issues", "exp_idm_data_conflict", "exp_idm_actionable_insight",
-                "exp_cs_defend_insight", "exp_cs_presentation_storytelling",
-                "exp_lea_real_case_study", "exp_lea_mentor_feedback", "exp_lea_work_application",
-                "other_expectations", "concerns[]"
-            ]
-        },
         registration: {
-            title: "VI. ĐĂNG KÝ THAM GIA",
+            title: "V. ĐĂNG KÝ THAM GIA",
             eventKey: "form_registration_section_completion",
             fields: ["bootcamp_name"]
         }
@@ -215,7 +200,6 @@ document.addEventListener('DOMContentLoaded', () => {
                         environment: 0,
                         characteristics: 0,
                         problem: 0,
-                        expectations: 0,
                         registration: 0
                     };
                 }
